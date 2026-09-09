@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+title: >-
+  ODRA-Harmonization: a harmonised collection of public wrist- and forearm-worn
+  datasets containing repetitive tasks
+message: >-
+  ODRA is a harmonisation of datasets published by other research groups and is not an
+  original data collection. Twenty-four of its twenty-five datasets remain the work of
+  their original authors; only RehabSimUCI is introduced here. Please cite the original
+  authors of every dataset you use, and cite this work if the harmonisation was useful.
+type: software
+authors:
+  - given-names: "Guillem"
+    family-names: "Cornella-Barba"
+    affiliation: "University of California Irvine"
+    orcid: "https://orcid.org/0009-0000-1300-7533"
+version: 1.0.0
+date-released: "2026-01-01"
+license: MIT
+license-url: "https://github.com/gcornella/ODRA-Harmonization/blob/main/LICENSE"
+repository-code: "https://github.com/gcornella/ODRA-Harmonization"
+url: "https://gcornella.github.io/ODRA-Harmonization/"
+keywords:
+  - repetition counting
+  - wearable sensors
+  - inertial measurement unit
+  - accelerometer
+  - human activity recognition
+  - exercise
+  - rehabilitation
+  - activities of daily living
+  - benchmark
+  - data harmonisation
+abstract: >-
+  Repetition counting from wrist-worn sensors is evaluated on scattered datasets in
+  scattered formats, which makes results hard to compare and raises the cost of adding a
+  second corpus to an evaluation. ODRA collects twenty-five public datasets that record
+  repetitive tasks at the wrist or forearm, with usable repetition- or set-level ground
+  truth and time-resolved signals in which individual repetitions are resolvable, and
+  rewrites them into a single JSON layout with one stream-naming convention. Every change
+  made to every dataset is documented so the conversion can be reproduced or disputed.
+  Eleven datasets are redistributed under their own permissive licences; the remaining
+  fourteen carry licences that do not permit redistribution of a modified version, and for
+  those a rebuild script reproduces the identical file from the user's own download.
+references:
+  - type: data
+    title: "The twenty-four source datasets harmonised by ODRA"
+    notes: >-
+      Each dataset's full reference, DOI, licence and source URL is recorded in
+      datasets.yaml, and the changes made to it in docs/dataset-cleaning-instructions.md.
+      Cite the dataset authors directly; ODRA does not replace their releases.
+    authors:
+      - name: "See datasets.yaml for the authors of each source dataset"

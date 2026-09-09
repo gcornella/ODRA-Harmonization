@@ -1,0 +1,561 @@
+# ODRA dataset registry.
+#
+# ODRA is a harmonisation of 25 datasets. Twenty-four were collected and published by other
+# research groups and are their work, not ours; one, RehabSimUCI, is introduced with this
+# work. Nothing here replaces an original release. Always cite the original authors.
+#
+# redistribution:
+#   included   - licence permits modification and resharing; the ODRA JSON pair ships on Zenodo
+#   script     - no licence is attached to the source, so rights to reshare were never granted;
+#                the repo ships processing/build/<key>.py to rebuild the identical pair locally
+#   prohibited - the licence forbids or encumbers redistribution of derivatives; script only
+#
+# n / tasks / reps are the published source figures; *_used are what the ODRA pair contains.
+# n_from_streams is false where the stream keys do not carry participant identity, in which
+# case participants cannot be counted from the JSON and n_used below is the authority.
+
+meta:
+  version: "1.0.0"
+  classes: [Fitness, Rehab, ADL]
+  # A second, independent axis. Domain says what the movement is; population says who
+  # performed it. The two do not nest: ODRA-Rehab is mostly unimpaired people performing
+  # rehabilitation movements, which is exactly the gap this axis exposes.
+  populations: [unimpaired, impaired]
+
+datasets:
+
+  REALDISP:
+    display: REALDISP
+    year: 2014
+    odra_class: Fitness
+    population: unimpaired
+    fs: 50
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: CC BY 4.0
+    redistribution: included
+    doi: 10.24432/C5GP6D
+    source_url: https://archive.ics.uci.edu/dataset/305/realdisp+activity+recognition+dataset
+    legacy_name: REALDISP
+    n: 17
+    n_used: 17
+    tasks: 33
+    tasks_used: 27
+    reps: 23480
+    reps_used: 21860
+    # Task keys are "<movement> - <placement scenario>"; the movement count is 27.
+    movement_split: " - "
+    sides: 2
+
+  MHEALTH:
+    display: MHEALTH
+    year: 2014
+    odra_class: Fitness
+    population: unimpaired
+    fs: 50
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: CC BY 4.0
+    redistribution: included
+    doi: 10.24432/C5TW22
+    source_url: https://archive.ics.uci.edu/dataset/319/mhealth+dataset
+    legacy_name: MHealth
+    n: 10
+    n_used: 10
+    tasks: 12
+    tasks_used: 4
+    reps: 800
+    reps_used: 800
+    reps_note: "source total is reported as greater than 800; 800 is the counted subset"
+    sides: 1
+
+  BodyWeight:
+    display: "“BodyWeight”"
+    year: 2017
+    odra_class: Fitness
+    population: unimpaired
+    fs: 40
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: none stated
+    redistribution: script
+    doi: null
+    source_url: https://github.com/andrebert/body-weight-exercises
+    legacy_name: BodyWeight
+    n: 26
+    n_used: 23
+    tasks: 8
+    tasks_used: 6
+    reps: 11087
+    reps_used: 7473
+    sides: 2
+
+  MyoGym:
+    display: MyoGym
+    year: 2017
+    odra_class: Fitness
+    population: unimpaired
+    fs: 50
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: none stated
+    redistribution: script
+    doi: 10.1145/3123024.3124400
+    source_url: https://github.com/lok63/HAR-for-fitness-data
+    legacy_name: MyoGym
+    n: 10
+    n_used: 10
+    tasks: 30
+    tasks_used: 30
+    reps: 3000
+    reps_used: 3000
+    sides: 1
+
+  SPAR:
+    display: SPAR
+    year: 2018
+    odra_class: Rehab
+    population: unimpaired
+    fs: 50
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: GPL-3.0
+    redistribution: prohibited
+    redistribution_reason: >-
+      GPL-3.0 is copyleft. Redistributing a derived file would impose GPL obligations on
+      everything distributed with it, so ODRA ships a rebuild script instead.
+    doi: 10.1088/1361-6579/aacfd9
+    source_url: https://github.com/dmbee/SPAR-dataset
+    legacy_name: SPAR
+    n: 20
+    n_used: 20
+    tasks: 7
+    tasks_used: 7
+    reps: 5600
+    reps_used: 5600
+    # Each shoulder is exercised in turn, so the two sides are separate executions.
+    sides: 1
+
+  RecoFit:
+    display: RecoFit
+    year: 2018
+    odra_class: Fitness
+    population: unimpaired
+    fs: 50
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: CDLA-Permissive-2.0
+    redistribution: included
+    doi: 10.1145/2556288.2557116
+    source_url: https://github.com/microsoft/Exercise-Recognition-from-Wearable-Sensors
+    legacy_name: recofit
+    n: 94
+    n_used: 94
+    tasks: 73
+    tasks_used: 35
+    reps: 28807
+    reps_used: 20654
+    sides: 1
+
+  CrossFit:
+    display: CrossFit
+    year: 2019
+    odra_class: Fitness
+    population: unimpaired
+    fs: 100
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: none stated
+    redistribution: script
+    doi: 10.3390/s19030714
+    source_url: https://drive.google.com/drive/folders/16nTxPOIrvc_9mST9FaizMYjh2fhdrtHc
+    legacy_name: crossfit
+    n: 54
+    n_used: 54
+    tasks: 10
+    tasks_used: 10
+    reps: 5470
+    reps_used: 5461
+    # Stream keys are recording identifiers, not participants.
+    n_from_streams: false
+    sides: 1
+
+  MM-Fit:
+    display: MM-Fit
+    year: 2020
+    odra_class: Fitness
+    population: unimpaired
+    fs: 100
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: none stated for the inertial data
+    redistribution: script
+    doi: 10.1145/3432701
+    source_url: https://mmfit.github.io
+    legacy_name: mmfit
+    n: 10
+    n_used: 10
+    tasks: 10
+    tasks_used: 9
+    reps: 6160
+    reps_used: 5238
+    # Streams are workout sessions w00-w20 crossed with the two wrists, not participants.
+    n_from_streams: false
+    sides: 2
+
+  uLimb-UZH-C:
+    display: uLimb-UZH-C
+    year: 2021
+    odra_class: ADL
+    population: unimpaired
+    fs: 60
+    channels: [ax, ay, az]
+    licence: CC0 1.0
+    redistribution: included
+    doi: 10.7910/DVN/FU3QZ9
+    source_url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FU3QZ9
+    legacy_name: uLimb-UZH-C
+    n: 5
+    n_used: 5
+    tasks: 30
+    tasks_used: 10
+    reps: 900
+    reps_note: "source total is approximate"
+    reps_used: 302
+    # Both arms perform each task, so the two sides are separate executions
+    sides: 1
+
+  uLimb-UZH-alpha:
+    display: "uLimb-UZH-α"
+    year: 2021
+    odra_class: ADL
+    population: impaired
+    condition: chronic post-stroke hemiparesis
+    fs: 60
+    channels: [ax, ay, az]
+    licence: CC0 1.0
+    redistribution: included
+    doi: 10.7910/DVN/FU3QZ9
+    source_url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FU3QZ9
+    legacy_name: uLimb-UZH-alpha
+    n: 20
+    n_used: 19
+    tasks: 30
+    tasks_used: 10
+    reps: 3600
+    reps_note: "source total is approximate"
+    reps_used: 1139
+    # Both arms perform each task, so the two sides are separate executions
+    sides: 1
+
+  PTExercises:
+    display: "“PTExercises”"
+    year: 2022
+    odra_class: Rehab
+    population: unimpaired
+    fs: 25
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: CC BY 4.0
+    redistribution: included
+    doi: 10.24432/C5JK60
+    source_url: https://archive.ics.uci.edu/dataset/730/physical+therapy+exercises+dataset
+    legacy_name: PTExercises
+    n: 5
+    n_used: 5
+    tasks: 8
+    tasks_used: 8
+    reps: 1200
+    reps_used: 1200
+    # Task keys are "<movement>_<execution type>"; the movement count is 8.
+    movement_split: "_"
+    sides: 1
+
+  VIDIMU:
+    display: VIDIMU
+    year: 2023
+    odra_class: Rehab
+    population: unimpaired
+    fs: 50
+    channels: [roll, pitch, yaw]
+    licence: CC BY 4.0
+    redistribution: included
+    doi: 10.5281/zenodo.8210563
+    source_url: https://zenodo.org/records/15075076
+    legacy_name: VIDIMU
+    n: 16
+    n_used: 16
+    tasks: 13
+    tasks_used: 7
+    reps: 800
+    reps_note: "source total is approximate"
+    reps_used: 640
+    sides: 2
+
+  SmartLift:
+    display: SmartLift
+    year: 2023
+    odra_class: Fitness
+    population: unimpaired
+    fs: 12.5
+    fs_gyro: 25
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: none stated
+    redistribution: script
+    doi: null
+    source_url: https://github.com/EfthimiosVlahos/SmartLift-Analysis-Project
+    legacy_name: SmartLift
+    n: 5
+    n_used: 5
+    tasks: 10
+    tasks_used: 10
+    reps: 560
+    reps_used: 560
+    # The repository's own processed output reports 85 exercise sets, but seven of those are
+    # the same recording entered twice with the date shifted by a day. The raw exports hold 78
+    # recordings, which is what ODRA uses; 560 is 78 sets at their protocol counts.
+    sides: 1
+
+  JU-IMU-ROM-ND:
+    display: JU-IMU-ROM-ND
+    year: 2023
+    odra_class: Rehab
+    population: unimpaired
+    fs: 80
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: CC BY-NC-ND 4.0
+    redistribution: prohibited
+    redistribution_reason: >-
+      The NoDerivatives term forbids sharing a modified version, and a reformatted file is a
+      modification, so ODRA ships a rebuild script instead.
+    doi: 10.3390/s24010210
+    source_url: https://github.com/youngminoh7/JU-IMU
+    legacy_name: JU-IMU-ROM-ND
+    n: 27
+    n_used: 27
+    tasks: 14
+    tasks_used: 14
+    reps: 1890
+    reps_used: 1890
+    sides: 1
+
+  JU-IMU-ROM-Stroke:
+    display: JU-IMU-ROM-Stroke
+    year: 2023
+    odra_class: Rehab
+    population: impaired
+    condition: hemiparetic stroke
+    fs: 80
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: CC BY-NC-ND 4.0
+    redistribution: prohibited
+    redistribution_reason: >-
+      The NoDerivatives term forbids sharing a modified version, and a reformatted file is a
+      modification, so ODRA ships a rebuild script instead.
+    doi: 10.3390/s24010210
+    source_url: https://github.com/youngminoh7/JU-IMU
+    legacy_name: JU-IMU-ROM-Stroke
+    n: 14
+    n_used: 14
+    tasks: 14
+    tasks_used: 14
+    reps: 980
+    reps_used: 980
+    sides: 1
+
+  uLift:
+    display: uLift
+    year: 2024
+    odra_class: Fitness
+    population: unimpaired
+    fs: 60
+    channels: [ax, ay, az]
+    licence: none stated
+    redistribution: script
+    doi: 10.1109/ACCESS.2024.3363437
+    source_url: https://github.com/JeiKeiLim/uLift-dataset
+    legacy_name: uLift
+    n: 35
+    n_used: 35
+    tasks: 15
+    tasks_used: 13
+    reps: 23738
+    reps_used: 23738
+    sides: 1
+
+  IMU-Exercise-Prediction:
+    display: IMU-Exercise-Prediction
+    year: 2024
+    odra_class: Fitness
+    population: unimpaired
+    fs: 100
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: MIT
+    redistribution: included
+    doi: null
+    source_url: https://simtk.org/projects/imu-exercise
+    legacy_name: IMU-Exercise-Prediction
+    n: 19
+    n_used: 19
+    tasks: 37
+    tasks_used: 37
+    reps: 3212
+    reps_used: 3212
+    sides: 2
+
+  DWC-Fitness:
+    display: DWC-Fitness
+    year: 2024
+    odra_class: Fitness
+    population: unimpaired
+    fs: 100
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: none stated
+    redistribution: script
+    doi: 10.1609/aaai.v38i9.28869
+    source_url: https://github.com/cvlab-stonybrook/ExRAC
+    legacy_name: DWC-Fitness
+    n: 37
+    n_used: 37
+    tasks: 13
+    tasks_used: 11
+    reps: 9384
+    reps_used: 8671
+    sides: 1
+
+  DWC-Rehab:
+    display: DWC-Rehab
+    year: 2024
+    odra_class: Rehab
+    population: unimpaired
+    fs: 100
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: none stated
+    redistribution: script
+    doi: 10.1609/aaai.v38i9.28869
+    source_url: https://github.com/cvlab-stonybrook/ExRAC
+    legacy_name: DWC-Rehab
+    n: 31
+    n_used: 31
+    tasks: 5
+    tasks_used: 5
+    reps: 4035
+    reps_used: 4035
+    sides: 1
+
+  DWC-ADL:
+    display: DWC-ADL
+    year: 2024
+    odra_class: ADL
+    population: unimpaired
+    fs: 100
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: none stated
+    redistribution: script
+    doi: 10.1609/aaai.v38i9.28869
+    source_url: https://github.com/cvlab-stonybrook/ExRAC
+    legacy_name: DWC-ADL
+    n: 37
+    n_used: 34
+    tasks: 32
+    tasks_used: 26
+    reps: 35839
+    reps_used: 29506
+    sides: 1
+
+  HGAG-DATA:
+    display: HGAG-DATA
+    year: 2025
+    odra_class: ADL
+    population: unimpaired
+    fs: 200
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: CC BY 4.0
+    redistribution: included
+    doi: 10.17632/mkhn7kxjvy.3
+    source_url: https://data.mendeley.com/datasets/mkhn7kxjvy/3
+    legacy_name: HGAG
+    n: 43
+    n_used: 43
+    tasks: 11
+    tasks_used: 11
+    reps: 23648
+    reps_used: 23648
+    sides: 1
+
+  GymRep-IMU:
+    display: "“GymRep-IMU”"
+    year: 2025
+    odra_class: Fitness
+    population: unimpaired
+    fs: 100
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: MIT
+    redistribution: included
+    doi: null
+    source_url: https://www.kaggle.com/datasets/shakthisairam123/gym-workout-imu-dataset
+    legacy_name: GymRep-IMU
+    n: 1
+    n_used: 1
+    tasks: 21
+    tasks_used: 21
+    reps: 1896
+    reps_used: 1896
+    sides: 1
+
+  CaRa-Fitness:
+    display: CaRa-Fitness
+    year: 2025
+    odra_class: Fitness
+    population: unimpaired
+    fs: 100
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: none stated
+    redistribution: script
+    doi: null
+    source_url: https://github.com/bbvisual/CaRaCount
+    legacy_name: CaRa-Fitness
+    n: 10
+    n_used: 10
+    tasks: 11
+    tasks_used: 11
+    reps: 6336
+    reps_used: 6321
+    sides: 1
+
+  CaRa-ADL:
+    display: CaRa-ADL
+    year: 2025
+    odra_class: ADL
+    population: unimpaired
+    fs: 100
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: none stated
+    redistribution: script
+    doi: null
+    source_url: https://github.com/bbvisual/CaRaCount
+    legacy_name: CaRa-ADL
+    n: 10
+    n_used: 10
+    tasks: 39
+    tasks_used: 24
+    reps: 29107
+    reps_used: 19460
+    sides: 1
+
+  RehabSimUCI:
+    display: RehabSimUCI
+    year: 2026
+    odra_class: Rehab
+    population: unimpaired
+    fs: 50
+    channels: [ax, ay, az, gx, gy, gz]
+    licence: CC BY 4.0
+    redistribution: included
+    doi: null
+    source_url: null
+    introduced_here: true
+    legacy_name: RehabSimUCI
+    n: 20
+    n_used: 20
+    tasks: 12
+    tasks_used: 12
+    reps: 6310
+    reps_used: 6310
+    # Four wrist-only activities, H1, H4, H7 and H10, plus C10, were recorded but are not
+    # released: a watch on the forearm barely moves during them, so the signal is dominated
+    # by noise and no repetition is resolvable. The release is 6 A activities and 6 C.
+    # A10's counter registers half-cycles, so its raw counts are odd multiples of 15 that
+    # halve to fractions; those 14 labels are rounded up to whole go-and-return cycles.
+    sides: 1

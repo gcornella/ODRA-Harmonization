@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ODRA — harmonised wearable repetition datasets</title>
+<style>
+  :root{
+    --bg:#fbfaf8; --panel:#ffffff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e3e1dc;
+    --fitness:#3f6fb5; --rehab:#c05b4d; --adl:#5c9e6a; --accent:#1d4e89;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#16171a; --panel:#1e2024; --ink:#e9e9ea; --muted:#9a9aa2; --line:#31343a;
+      --fitness:#6f9ede; --rehab:#e08878; --adl:#84c393; --accent:#8ab4e8;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:32px 20px 80px}
+  header h1{font-size:30px;margin:0 0 6px;letter-spacing:-.02em}
+  .sub{color:var(--muted);max-width:70ch;margin:0 0 4px}
+  .notice{margin:20px 0 28px;padding:14px 16px;border-left:3px solid var(--accent);
+          background:var(--panel);border-radius:0 8px 8px 0}
+  .notice strong{display:block;margin-bottom:4px}
+  .totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 28px}
+  .tot{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .tot b{display:block;font-size:26px;letter-spacing:-.02em}
+  .tot span{color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}
+  .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+  select,input{font:inherit;padding:9px 11px;border:1px solid var(--line);border-radius:8px;
+               background:var(--panel);color:var(--ink);min-width:210px}
+  .pill{font-size:12px;padding:3px 9px;border-radius:999px;color:#fff;white-space:nowrap}
+  .Fitness{background:var(--fitness)} .Rehab{background:var(--rehab)} .ADL{background:var(--adl)}
+  .tier{font-size:12px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+  .pop{font-size:11.5px;padding:3px 9px;border-radius:999px;border:1px solid currentColor}
+  .unimpaired{color:var(--muted)} .impaired{color:#b8443a;font-weight:600}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:20px}
+  .head{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:2px}
+  .head h2{margin:0;font-size:21px;letter-spacing:-.01em}
+  .meta{color:var(--muted);font-size:13.5px;margin:6px 0 16px}
+  .meta a{color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin-bottom:18px}
+  .cell{border:1px solid var(--line);border-radius:9px;padding:10px 12px}
+  .cell b{display:block;font-size:19px}
+  .cell span{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.05em}
+  .scroll{overflow-x:auto}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:620px}
+  th,td{text-align:right;padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+  th:first-child,td:first-child{text-align:left;white-space:normal}
+  th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em;
+     cursor:pointer;user-select:none}
+  tbody tr:hover{background:rgba(127,127,127,.07)}
+  .bar{display:inline-block;height:7px;border-radius:4px;background:var(--accent);vertical-align:middle;
+       margin-right:7px;opacity:.75}
+  .caveat{color:var(--muted);font-size:13px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+  footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}
+  footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>ODRA</h1>
+  <p class="sub">A harmonised collection of public wrist- and forearm-worn datasets containing
+  repetitive tasks. Inspect any dataset before you download it.</p>
+</header>
+
+<div class="notice">
+  <strong>ODRA is a harmonisation of datasets published by other research groups. It is not our data.</strong>
+  Twenty-four of the twenty-five datasets here were collected and released by other people and remain
+  their work; only <em>RehabSimUCI</em> is introduced with this work. Cite the original authors of any
+  dataset you use — every DOI is linked below. If the harmonisation itself was useful, please also cite
+  this work.
+</div>
+
+<div class="totals" id="totals"></div>
+
+<div class="controls">
+  <select id="pick"></select>
+  <select id="cls">
+    <option value="">All classes</option>
+    <option value="Fitness">ODRA-Fitness</option>
+    <option value="Rehab">ODRA-Rehab</option>
+    <option value="ADL">ODRA-ADL</option>
+  </select>
+  <select id="pop">
+    <option value="">All populations</option>
+    <option value="unimpaired">ODRA-Unimpaired</option>
+    <option value="impaired">ODRA-Impaired</option>
+  </select>
+  <select id="tier">
+    <option value="">All availability</option>
+    <option value="included">Included in the download</option>
+    <option value="script">Rebuild script provided</option>
+    <option value="prohibited">Licence forbids resharing</option>
+  </select>
+</div>
+
+<div id="detail"></div>
+
+<div class="panel">
+  <div class="head"><h2>All datasets</h2></div>
+  <p class="meta">Click a column heading to sort. Every dataset is included in the statistics,
+  including those whose files cannot be redistributed.</p>
+  <div class="scroll"><table id="all"><thead></thead><tbody></tbody></table></div>
+</div>
+
+<footer>
+  Generated from <code>site/summary.json</code>, which carries statistics only and never signal
+  samples. Code and full cleaning documentation:
+  <a href="https://github.com/gcornella/ODRA-Harmonization">ODRA-Harmonization</a>.
+  <span id="stamp"></span>
+</footer>
+
+</div>
+
+<!-- Loaded as a script, not fetched, so the page also works opened straight from disk. -->
+<script src="summary.js"></script>
+<script>
+const F = {
+  int: n => n === null || n === undefined ? "—" : n.toLocaleString("en-GB"),
+  num: (n, d = 2) => n === null || n === undefined ? "—" : n.toFixed(d),
+};
+const TIER = {
+  included: "included in the download",
+  script: "rebuild script provided",
+  prohibited: "licence forbids resharing",
+};
+let DB = null;
+
+function init(){
+  document.getElementById("stamp").textContent = DB.generated ? "Data generated " + DB.generated + "." : "";
+  renderTotals();
+  fillPicker();
+  renderAll();
+  document.getElementById("pick").addEventListener("change", renderDetail);
+  // Every filter also refreshes the detail panel: narrowing the list must not leave a
+  // dataset on screen that the filter has just excluded.
+  const refilter = () => { fillPicker(); renderAll(); renderDetail(); };
+  ["cls", "tier", "pop"].forEach(id =>
+    document.getElementById(id).addEventListener("change", refilter));
+  renderDetail();
+}
+
+function filtered(){
+  const c = document.getElementById("cls").value,
+        t = document.getElementById("tier").value,
+        p = document.getElementById("pop").value;
+  return DB.datasets.filter(d =>
+    (!c || d.odra_class === c) &&
+    (!t || d.redistribution === t) &&
+    (!p || d.population === p));
+}
+
+function renderTotals(){
+  const d = DB.datasets;
+  const sum = k => d.reduce((a, x) => a + (x[k] || 0), 0);
+  const cells = [
+    ["Datasets", d.length],
+    ["Participants", sum("participants")],
+    ["Distinct tasks", sum("tasks")],
+    ["Repetitions", sum("repetitions")],
+    ["Hours of signal", Math.round(sum("hours"))],
+  ];
+  const imp = d.filter(x => x.population === "impaired");
+  const impN = imp.reduce((a, x) => a + (x.participants || 0), 0);
+  const impR = imp.reduce((a, x) => a + (x.repetitions || 0), 0);
+  cells.push(["Impaired participants",
+              impN + " of " + sum("participants")]);
+  cells.push(["Impaired repetitions",
+              (100 * impR / sum("repetitions")).toFixed(1) + "%"]);
+  document.getElementById("totals").innerHTML = cells.map(
+    ([k, v]) => `<div class="tot"><b>${typeof v === "number" ? F.int(v) : v}</b>` +
+                `<span>${k}</span></div>`).join("");
+}
+
+function fillPicker(){
+  const sel = document.getElementById("pick"), keep = sel.value;
+  sel.innerHTML = filtered().map(d =>
+    `<option value="${d.key}">${d.display.replace(/[“”]/g, "")} (${d.year})</option>`).join("");
+  if ([...sel.options].some(o => o.value === keep)) sel.value = keep;
+}
+
+function renderDetail(){
+  const key = document.getElementById("pick").value;
+  const d = DB.datasets.find(x => x.key === key);
+  const box = document.getElementById("detail");
+  if (!d){ box.innerHTML = '<div class="panel">No dataset matches these filters.</div>'; return; }
+
+  const doi = d.doi ? `<a href="https://doi.org/${d.doi}">${d.doi}</a>`
+                    : (d.source_url ? `<a href="${d.source_url}">source</a>` : "no DOI");
+  const cells = [
+    ["Participants", F.int(d.participants)], ["Streams", F.int(d.streams)],
+    ["Tasks", F.int(d.tasks)], ["Task keys", F.int(d.task_keys)],
+    ["Entries", F.int(d.entries)], ["Repetitions", F.int(d.repetitions)],
+    ["Hours", F.num(d.hours, 1)], ["Sampling", d.fs_hz + " Hz"],
+    ["Cadence s/rep", F.num(d.median_cadence_s)],
+    ["Periodicity", F.num(d.median_periodicity, 3)],
+    ["Band SNR dB", F.num(d.median_snr_db, 1)],
+    ["Quality index", F.num(d.quality_index, 3)],
+  ];
+
+  const rows = (d.task_table || []).map(t => {
+    const w = Math.max(2, Math.round((t.quality_index || 0) * 70));
+    return `<tr><td>${t.task}</td><td>${F.int(t.entries)}</td><td>${F.int(t.repetitions)}</td>
+      <td>${F.num(t.median_cadence_s)}</td><td>${F.num(t.median_amplitude)}</td>
+      <td>${F.num(t.median_periodicity, 3)}</td>
+      <td><span class="bar" style="width:${w}px"></span>${F.num(t.quality_index, 3)}</td></tr>`;
+  }).join("");
+
+  const caveats = [];
+  if (!d.participants_from_streams)
+    caveats.push("Stream keys here are recordings or sessions, not people. The participant "
+      + "count comes from the dataset's documentation, so subject-wise splits cannot be made "
+      + "from the files alone.");
+  if (d.redistribution !== "included")
+    caveats.push("This dataset is not redistributed: " + d.licence + ". Download the original "
+      + "and rebuild it with <code>processing/build/</code>; the result is byte-identical to "
+      + "the file used for these statistics.");
+  if (d.channels && !d.channels.includes("ax"))
+    caveats.push("No accelerometer in the release: this dataset is stored as orientation ("
+      + d.channels.join(", ") + ").");
+  if (d.introduced_here)
+    caveats.push("This is the one dataset introduced with this work.");
+
+  box.innerHTML = `<div class="panel">
+    <div class="head">
+      <h2>${d.display.replace(/[“”]/g, "")}</h2>
+      <span class="pill ${d.odra_class}">ODRA-${d.odra_class}</span>
+      <span class="tier">${TIER[d.redistribution]}</span>
+      <span class="pop ${d.population}">ODRA-${d.population.charAt(0).toUpperCase() + d.population.slice(1)}</span>
+    </div>
+    <p class="meta">${d.year} · ${d.licence} · ${doi}
+      ${d.fs_gyro_hz ? " · gyroscope at " + d.fs_gyro_hz + " Hz" : ""}
+      · channels ${d.channels.join(", ")}${d.condition ? " · participants: " + d.condition : ""}</p>
+    <div class="grid">${cells.map(([k, v]) =>
+      `<div class="cell"><b>${v}</b><span>${k}</span></div>`).join("")}</div>
+    <div class="scroll"><table><thead><tr>
+      <th>Task</th><th>Entries</th><th>Reps</th><th>s/rep</th>
+      <th>Amplitude</th><th>Periodicity</th><th>Quality</th>
+    </tr></thead><tbody>${rows}</tbody></table></div>
+    ${caveats.length ? `<div class="caveat">${caveats.join("<br>")}</div>` : ""}
+  </div>`;
+}
+
+let sortKey = "year", sortDir = 1;
+const COLS = [
+  ["display", "Dataset"], ["year", "Year"], ["odra_class", "Class"],
+  ["population", "Population"],
+  ["participants", "N"], ["tasks", "Tasks"], ["repetitions", "Reps"],
+  ["hours", "Hours"], ["median_cadence_s", "s/rep"], ["quality_index", "Quality"],
+  ["redistribution", "Data"],
+];
+
+function renderAll(){
+  const t = document.getElementById("all");
+  t.querySelector("thead").innerHTML = "<tr>" + COLS.map(
+    ([k, label]) => `<th data-k="${k}">${label}</th>`).join("") + "</tr>";
+  t.querySelectorAll("th").forEach(th => th.addEventListener("click", () => {
+    const k = th.dataset.k;
+    sortDir = (k === sortKey) ? -sortDir : 1;
+    sortKey = k;
+    renderAll();
+  }));
+
+  const rows = filtered().slice().sort((a, b) => {
+    const x = a[sortKey], y = b[sortKey];
+    if (typeof x === "string") return sortDir * x.localeCompare(y);
+    return sortDir * ((x || 0) - (y || 0));
+  });
+
+  t.querySelector("tbody").innerHTML = rows.map(d => `<tr>
+    <td>${d.display.replace(/[“”]/g, "")}${d.introduced_here ? " ★" : ""}</td>
+    <td>${d.year}</td>
+    <td><span class="pill ${d.odra_class}">${d.odra_class}</span></td>
+    <td><span class="pop ${d.population}">${d.population}</span></td>
+    <td>${F.int(d.participants)}</td><td>${F.int(d.tasks)}</td>
+    <td>${F.int(d.repetitions)}</td><td>${F.num(d.hours, 1)}</td>
+    <td>${F.num(d.median_cadence_s)}</td><td>${F.num(d.quality_index, 3)}</td>
+    <td><span class="tier">${d.redistribution}</span></td>
+  </tr>`).join("");
+}
+// Bootstrap last: summary.js defines ODRA_SUMMARY synchronously, so init() must not run
+// until every const in this script has been initialised.
+if (window.ODRA_SUMMARY) {
+  DB = window.ODRA_SUMMARY;
+  init();
+} else {
+  fetch("summary.json").then(r => r.json()).then(db => { DB = db; init(); })
+    .catch(() => {
+      document.getElementById("detail").innerHTML =
+        '<div class="panel">Could not load the summary data. Run ' +
+        '<code>python processing/datasetCharacteristics.py</code> to generate ' +
+        '<code>site/summary.js</code> and <code>site/summary.json</code>.</div>';
+    });
+}
+</script>
+</body>
+</html>

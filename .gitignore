@@ -1,0 +1,50 @@
+# The dataset files live on Zenodo, not in git: the 25 pairs total about 2.4 GB and eight
+# single files exceed GitHub's 100 MB limit. Download the archive into data/, or rebuild a
+# dataset with processing/build/<script>.py.
+data/
+
+# The Zenodo package is built from data/ on demand and is ~545 MB. Never commit it.
+zenodo/upload/
+
+# Local paths to your own copies of the original downloads, used by verify_builds.py.
+# This file names directories on your own machine and must never be published.
+sources.json
+
+# ---------------------------------------------------------------------------
+# Anything below records something about the machine rather than the project.
+# ---------------------------------------------------------------------------
+
+# IDE and editor state. PyCharm's .idea/ stores absolute paths to your home directory.
+.idea/
+.vscode/
+*.iml
+*.sublime-workspace
+
+# Virtual environments and interpreter state.
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Credentials. No token, key or Zenodo secret should ever reach a commit.
+.env
+*.env
+secrets.json
+*token*.txt
+*.pem
+*.key
+
+# Operating system and cloud-sync droppings.
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+
+# results/ IS committed on purpose: the figures, the workbook and the text report are the
+# outputs a reader should be able to look at without installing anything or running Python.
+# Only scratch output is left out.
+results/**/*.tmp
