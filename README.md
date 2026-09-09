@@ -68,37 +68,39 @@ statistics cover all twenty-five — but their files are not shared. See
 
 ## The datasets
 
-`ODRA` columns are what the harmonised files contain. Source columns are the figures published
-by the original authors. Where they differ, the entry in
-[docs/dataset-cleaning-instructions.md](docs/dataset-cleaning-instructions.md) says why.
+Every number below is what the harmonised files actually contain, not what the original
+release published. Where the two differ, tasks or participants were removed, and the entry in
+[docs/dataset-cleaning-instructions.md](docs/dataset-cleaning-instructions.md) says which and
+why. The source figures are recorded per dataset in `datasets.yaml` as `n`, `tasks` and
+`reps`, alongside the `_used` values shown here.
 
-| Dataset | Year | N | N used | Tasks | Tasks used | Reps | Reps used | Class | Data |
-|---|---|---|---|---|---|---|---|---|---|
-| [REALDISP](https://doi.org/10.24432/C5GP6D) | 2014 | 17 | 17 | 33 | 27 | 23,480 | 21,860 | Fitness | included |
-| [MHEALTH](https://doi.org/10.24432/C5TW22) | 2014 | 10 | 10 | 12 | 4 | >800 | 800 | Fitness | included |
-| [“BodyWeight”](https://github.com/andrebert/body-weight-exercises) | 2017 | 26 | 23 | 8 | 6 | 11,087 | 7,473 | Fitness | script |
-| [MyoGym](https://doi.org/10.1145/3123024.3124400) | 2017 | 10 | 10 | 30 | 30 | 3,000 | 3,000 | Fitness | script |
-| [SPAR](https://doi.org/10.1088/1361-6579/aacfd9) | 2018 | 20 | 20 | 7 | 7 | 5,600 | 5,600 | Rehab | script |
-| [RecoFit](https://doi.org/10.1145/2556288.2557116) | 2018 | 94 | 94 | 73 | 35 | 28,807 | 20,654 | Fitness | included |
-| [CrossFit](https://doi.org/10.3390/s19030714) | 2019 | 54 | 54 | 10 | 10 | 5,470 | 5,461 | Fitness | script |
-| [MM-Fit](https://doi.org/10.1145/3432701) | 2020 | 10 | 10 | 10 | 9 | 6,160 | 5,238 | Fitness | script |
-| [uLimb-UZH-C](https://doi.org/10.7910/DVN/FU3QZ9) | 2021 | 5 | 5 | 30 | 10 | ~900 | 302 | ADL | included |
-| [uLimb-UZH-α](https://doi.org/10.7910/DVN/FU3QZ9) | 2021 | 20 | 19 | 30 | 10 | ~3,600 | 1,139 | ADL | included |
-| [“PTExercises”](https://doi.org/10.24432/C5JK60) | 2022 | 5 | 5 | 8 | 8 | 1,200 | 1,200 | Rehab | included |
-| [VIDIMU](https://doi.org/10.5281/zenodo.8210563) | 2023 | 16 | 16 | 13 | 7 | ~800 | 640 | Rehab | included |
-| [SmartLift](https://github.com/EfthimiosVlahos/SmartLift-Analysis-Project) | 2023 | 5 | 5 | 10 | 10 | 560 | 560 | Fitness | script |
-| [JU-IMU-ROM-ND](https://doi.org/10.3390/s24010210) | 2023 | 27 | 27 | 14 | 14 | 1,890 | 1,890 | Rehab | script |
-| [JU-IMU-ROM-Stroke](https://doi.org/10.3390/s24010210) | 2023 | 14 | 14 | 14 | 14 | 980 | 980 | Rehab | script |
-| [uLift](https://doi.org/10.1109/ACCESS.2024.3363437) | 2024 | 35 | 35 | 15 | 13 | 23,738 | 23,738 | Fitness | script |
-| [IMU-Exercise-Prediction](https://simtk.org/projects/imu-exercise) | 2024 | 19 | 19 | 37 | 37 | 3,212 | 3,212 | Fitness | included |
-| [DWC-Fitness](https://doi.org/10.1609/aaai.v38i9.28869) | 2024 | 37 | 37 | 13 | 11 | 9,384 | 8,671 | Fitness | script |
-| [DWC-Rehab](https://doi.org/10.1609/aaai.v38i9.28869) | 2024 | 31 | 31 | 5 | 5 | 4,035 | 4,035 | Rehab | script |
-| [DWC-ADL](https://doi.org/10.1609/aaai.v38i9.28869) | 2024 | 37 | 34 | 32 | 26 | 35,839 | 29,506 | ADL | script |
-| [HGAG-DATA](https://doi.org/10.17632/mkhn7kxjvy.3) | 2025 | 43 | 43 | 11 | 11 | 23,648 | 23,648 | ADL | included |
-| [“GymRep-IMU”](https://www.kaggle.com/datasets/shakthisairam123/gym-workout-imu-dataset) | 2025 | 1 | 1 | 21 | 21 | 1,896 | 1,896 | Fitness | included |
-| [CaRa-Fitness](https://github.com/bbvisual/CaRaCount) | 2025 | 10 | 10 | 11 | 11 | 6,336 | 6,321 | Fitness | script |
-| [CaRa-ADL](https://github.com/bbvisual/CaRaCount) | 2025 | 10 | 10 | 39 | 24 | 29,107 | 19,460 | ADL | script |
-| **RehabSimUCI** *(introduced in this work)* | 2026 | 20 | 20 | 12 | 12 | 6,310 | 6,310 | Rehab | included |
+| Dataset | Year | Participants | Tasks | Repetitions | Class | Data |
+|---|---|---|---|---|---|---|
+| [REALDISP](https://doi.org/10.24432/C5GP6D) | 2014 | 17 | 27 | 21,860 | Fitness | included |
+| [MHEALTH](https://doi.org/10.24432/C5TW22) | 2014 | 10 | 4 | 800 | Fitness | included |
+| [“BodyWeight”](https://github.com/andrebert/body-weight-exercises) | 2017 | 23 | 6 | 7,473 | Fitness | script |
+| [MyoGym](https://doi.org/10.1145/3123024.3124400) | 2017 | 10 | 30 | 3,000 | Fitness | script |
+| [SPAR](https://doi.org/10.1088/1361-6579/aacfd9) | 2018 | 20 | 7 | 5,600 | Rehab | script |
+| [RecoFit](https://doi.org/10.1145/2556288.2557116) | 2018 | 94 | 35 | 20,654 | Fitness | included |
+| [CrossFit](https://doi.org/10.3390/s19030714) | 2019 | 54 | 10 | 5,461 | Fitness | script |
+| [MM-Fit](https://doi.org/10.1145/3432701) | 2020 | 10 | 9 | 5,238 | Fitness | script |
+| [uLimb-UZH-C](https://doi.org/10.7910/DVN/FU3QZ9) | 2021 | 5 | 10 | 302 | ADL | included |
+| [uLimb-UZH-α](https://doi.org/10.7910/DVN/FU3QZ9) | 2021 | 19 | 10 | 1,139 | ADL | included |
+| [“PTExercises”](https://doi.org/10.24432/C5JK60) | 2022 | 5 | 8 | 1,200 | Rehab | included |
+| [VIDIMU](https://doi.org/10.5281/zenodo.8210563) | 2023 | 16 | 7 | 640 | Rehab | included |
+| [SmartLift](https://github.com/EfthimiosVlahos/SmartLift-Analysis-Project) | 2023 | 5 | 10 | 560 | Fitness | script |
+| [JU-IMU-ROM-ND](https://doi.org/10.3390/s24010210) | 2023 | 27 | 14 | 1,890 | Rehab | script |
+| [JU-IMU-ROM-Stroke](https://doi.org/10.3390/s24010210) | 2023 | 14 | 14 | 980 | Rehab | script |
+| [uLift](https://doi.org/10.1109/ACCESS.2024.3363437) | 2024 | 35 | 15 | 23,738 | Fitness | script |
+| [IMU-Exercise-Prediction](https://simtk.org/projects/imu-exercise) | 2024 | 19 | 37 | 3,212 | Fitness | included |
+| [DWC-Fitness](https://doi.org/10.1609/aaai.v38i9.28869) | 2024 | 37 | 11 | 8,671 | Fitness | script |
+| [DWC-Rehab](https://doi.org/10.1609/aaai.v38i9.28869) | 2024 | 31 | 5 | 4,035 | Rehab | script |
+| [DWC-ADL](https://doi.org/10.1609/aaai.v38i9.28869) | 2024 | 34 | 26 | 29,506 | ADL | script |
+| [HGAG-DATA](https://doi.org/10.17632/mkhn7kxjvy.3) | 2025 | 43 | 11 | 23,648 | ADL | included |
+| [“GymRep-IMU”](https://www.kaggle.com/datasets/shakthisairam123/gym-workout-imu-dataset) | 2025 | 1 | 21 | 1,896 | Fitness | included |
+| [CaRa-Fitness](https://github.com/bbvisual/CaRaCount) | 2025 | 10 | 11 | 6,321 | Fitness | script |
+| [CaRa-ADL](https://github.com/bbvisual/CaRaCount) | 2025 | 10 | 24 | 19,460 | ADL | script |
+| **RehabSimUCI** *(introduced in this work)* | 2026 | 20 | 12 | 6,310 | Rehab | included |
 
 Names in quotation marks are our labels: those releases carry no short name of their own.
 
@@ -262,23 +264,45 @@ python visualization/dataVisualizer.py MyoGym --plot
 ```
 
 Describe and rank every dataset, writing an Excel workbook, a text report, six figures into
-`results/`, and the dashboard's `site/summary.json`:
+`results/figures/`, and the dashboard's `site/summary.json`:
 
 ```bash
 python processing/datasetCharacteristics.py
 ```
 
-Test the domain and population differences in the quality index:
+Test the domain and population differences in the quality index, writing
+`results/quality_statistics.txt`. This one produces no figure: it reports Kruskal-Wallis and
+Mann-Whitney tests with effect sizes, at both dataset and recording level:
 
 ```bash
 python processing/qualityStatistics.py
 ```
 
-Render every figure to `results/figures/` without opening a window:
+Render one representative entry per dataset, plus a contact sheet per class, into
+`results/figures/signals/`:
 
 ```bash
 python visualization/makeFigures.py
 ```
+
+### Which script makes which figure
+
+Every figure below is committed, so you can look before you run anything. Click one to see it
+full size.
+
+| Figure | Run |
+|---|---|
+| [![](results/figures/odra_class_totals.png)](results/figures/odra_class_totals.png)<br>**`odra_class_totals.png`** — participants, tasks and repetitions split across the three movement domains | `processing/datasetCharacteristics.py` |
+| [![](results/figures/odra_population_totals.png)](results/figures/odra_population_totals.png)<br>**`odra_population_totals.png`** — the same quantities split by unimpaired against impaired | `processing/datasetCharacteristics.py` |
+| [![](results/figures/quality_index_by_group.png)](results/figures/quality_index_by_group.png)<br>**`quality_index_by_group.png`** — the primary outcome: data quality index by domain and by population | `processing/datasetCharacteristics.py` |
+| [![](results/figures/quality_by_dataset.png)](results/figures/quality_by_dataset.png)<br>**`quality_by_dataset.png`** — the full within-dataset distribution of the quality index, all 25 datasets | `processing/datasetCharacteristics.py` |
+| [![](results/figures/signal_descriptors.png)](results/figures/signal_descriptors.png)<br>**`signal_descriptors.png`** — supporting descriptors: cadence, excursion, periodicity and in-band SNR | `processing/datasetCharacteristics.py` |
+| [![](results/figures/dataset_rankings.png)](results/figures/dataset_rankings.png)<br>**`dataset_rankings.png`** — every dataset ranked on six quantities, three of contribution and three of signal behaviour | `processing/datasetCharacteristics.py` |
+| [![](results/figures/signals/overview_Fitness.png)](results/figures/signals/overview_Fitness.png)<br>**`signals/overview_<class>.png`** — contact sheet of one representative recording per dataset in a domain | `visualization/makeFigures.py` |
+| [![](results/figures/signals/MyoGym.png)](results/figures/signals/MyoGym.png)<br>**`signals/<dataset>.png`** — one representative entry per dataset, 25 of these | `visualization/makeFigures.py` |
+
+Regenerating the six analysis figures re-reads every dataset and recomputes the descriptors
+for all 13,869 recordings, so allow a few minutes. The signal previews are much faster.
 
 Check the release before publishing it — structure, key agreement, channels, labels, and that
 the tools actually run on the files alone:
