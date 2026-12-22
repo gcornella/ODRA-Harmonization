@@ -26,7 +26,7 @@ All numbers on the page are read from `summary.js`, so they follow the data.
 
 ## Links
 
-The buttons show "coming soon" until their link exists. The data link is added when the data are
+The buttons show "under review" until their link exists. The data link is added when the data are
 public:
 
 ```bash

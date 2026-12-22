@@ -7,7 +7,7 @@
   const people = sum("participants") - ["DWC-", "CaRa-"].reduce((a, p) => { const v = D.filter(d => d.key.startsWith(p)).map(d => d.participants); return a + v.reduce((x, y) => x + y, 0) - Math.max(...v); }, 0);
 
   $("links").innerHTML = [["Paper", L.paper], ["Code", L.code], ["Dataset", L.dataset]].map(([t, u]) =>
-    u ? `<a class="btn" href="${u}">${t}</a>` : `<span class="btn off">${t} <small>coming soon</small></span>`).join("");
+    u ? `<a class="btn" href="${u}">${t}</a>` : `<span class="btn off">${t} <small>under review</small></span>`).join("");
   document.querySelectorAll("[data-reps]").forEach(e => { e.textContent = n(sum("repetitions", d => d.odra_class === e.dataset.reps)) + " repetitions"; });
   $("totals").innerHTML = [[D.length, "datasets"], [people, "people"], [sum("tasks"), "tasks"], [sum("repetitions"), "repetitions"], [Math.round(sum("hours")), "hours of signal"]]
     .map(([v, t]) => `<div class="tot"><b>${n(v)}</b><span>${t}</span></div>`).join("");
@@ -19,7 +19,7 @@
       <div class="vals">${v.map(x => `<span style="flex:${x}">${Math.round(100 * x / all)}%</span>`).join("")}</div></div>`;
   }).join("") + keys + `<p class="note">Participants are added over datasets: the ${n(people)} people count ${n(sum("participants"))} times, because the DWC and CaRa people are in more than one.</p>`;
 
-  $("more").innerHTML = L.dataset ? `To explore ODRA in more depth, <a href="${L.dataset}">get the data</a>.` : `To explore ODRA in more depth, see the <a href="${L.code}">code and the cleaning of every dataset</a>. The data will be released after the paper has been reviewed.`;
+  $("more").innerHTML = L.dataset ? `To explore ODRA in more depth, <a href="${L.dataset}">get the data</a>.` : `To explore ODRA in more depth, see the <a href="${L.code}">code and the cleaning of every dataset</a>. The paper and the data are under review.`;
 
   // Same title and authors as the README, CITATION.cff and the data record.
   $("bib").textContent = [L.dataset ? "@dataset{odra," : "@misc{odra,", "  title     = {ODRA: a harmonized collection of public wrist-worn wearable IMU datasets containing repetitive tasks},", "  author    = {Cornella-Barba, Guillem and Hingarh, Shreyas and Kofman, Tobias and Reinkensmeyer, David J.},", "  year      = {2026},", ...(L.dataset ? ["  publisher = {Zenodo},"] : []), `  url       = {${L.dataset || L.code}}`, "}"].join("\n");

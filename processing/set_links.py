@@ -5,7 +5,7 @@ paper in the web page.
     python processing/set_links.py --doi none
     python processing/set_links.py --paper https://doi.org/10.1038/s41597-000-00000-0
 
-Until the data are public the README says so and the button of the page shows "coming soon".
+Until the data are public the README and the button of the page say "under review".
 `--doi none` goes back to that. Running it twice is safe, and running it with another DOI or link
 replaces the first one.
 """
@@ -21,8 +21,8 @@ README = re.compile(r"(?<=<!-- data link: written by processing/set_links\.py --
 PUBLIC = """**Download the data from the [ODRA record on Zenodo](https://doi.org/%s).** All 26 datasets can be
 explored on the [ODRA page](https://gcornella.github.io/ODRA-Harmonization/) before downloading
 anything."""
-NOT_PUBLIC = """**The ODRA files are not public yet.** They will be released after the paper has been reviewed,
-and the link will be added here. Until then, you can explore all 26 datasets on the
+NOT_PUBLIC = """**Under review.** The paper and the ODRA files are under review, and the link to the files will be
+added here afterwards. Until then, you can explore all 26 datasets on the
 [ODRA page](https://gcornella.github.io/ODRA-Harmonization/), read what was changed in each one in
 [docs/cleaning/](docs/cleaning/), and make the files of 15 datasets yourself with the scripts in
 [Rebuilding a dataset](#rebuilding-a-dataset)."""

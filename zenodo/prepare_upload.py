@@ -210,6 +210,8 @@ def main():
             text = set_links.readme(text, fh.read().strip())
     text = re.sub(r"!\[\]\(results/", "![](%s/results/" % (REPO + "/raw/main"), text)
     text = re.sub(r"\]\((results|docs)/", r"](%s/\1/" % (REPO + "/blob/main"), text)
+    text = text.replace("](zenodo/%s)" % os.path.basename(OVERVIEW),
+                        "](%s)" % os.path.basename(OVERVIEW))        # next to the README there
     with open(os.path.join(args.out, "README.md"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write(text)
     with open(os.path.join(args.out, "MANIFEST.json"), "w", encoding="utf-8") as fh:

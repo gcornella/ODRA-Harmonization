@@ -1,8 +1,13 @@
 # ODRA: a harmonized collection of public wrist-worn wearable IMU datasets containing repetitive tasks
 
-**Website: [gcornella.github.io/ODRA-Harmonization](https://gcornella.github.io/ODRA-Harmonization/)**
-
 Guillem Cornella-Barba, Shreyas Hingarh, Tobias Kofman, David J. Reinkensmeyer
+
+### 🔗 [gcornella.github.io/ODRA-Harmonization](https://gcornella.github.io/ODRA-Harmonization/)
+
+[![ODRA: fitness, rehabilitation and daily living movements with their wrist signals and counted repetitions](zenodo/ODRA_overview.png)](https://gcornella.github.io/ODRA-Harmonization/)
+
+*The numbers in the figure are for the 21 datasets that ODRA shares. All 26 datasets together have 497 people,
+374 tasks and 204,270 repetitions.*
 
 **ODRA is a harmonization of datasets published by other research groups. It is not our data.**
 
@@ -218,8 +223,8 @@ where each shoulder is exercised in turn, both are counted.
 ## Getting the data
 
 <!-- data link: written by processing/set_links.py -->
-**The ODRA files are not public yet.** They will be released after the paper has been reviewed,
-and the link will be added here. Until then, you can explore all 26 datasets on the
+**Under review.** The paper and the ODRA files are under review, and the link to the files will be
+added here afterwards. Until then, you can explore all 26 datasets on the
 [ODRA page](https://gcornella.github.io/ODRA-Harmonization/), read what was changed in each one in
 [docs/cleaning/](docs/cleaning/), and make the files of 15 datasets yourself with the scripts in
 [Rebuilding a dataset](#rebuilding-a-dataset).
@@ -528,7 +533,8 @@ data.
 ## Citation
 
 Cite the original authors of every dataset you use; their references are in the table above
-and in `datasets.yaml`. If ODRA itself was useful, please also cite this work.
+and in `datasets.yaml`. If ODRA itself was useful, please also cite this work. The paper is under
+review, and its reference will be added here.
 
 A `CITATION.cff` is included; GitHub renders it as a "Cite this repository" button.
 
