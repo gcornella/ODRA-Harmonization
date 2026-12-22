@@ -1,16 +1,16 @@
-# Publish the dashboard in site/ to GitHub Pages.
+# Publish the page in site/ to GitHub Pages.
 #
 # "Deploy from a branch" can only serve the repository root or a folder named docs/, so it
-# cannot serve site/. This workflow can serve any folder, which keeps the dashboard where it
+# cannot serve site/. This workflow can serve any folder, which keeps the page where it
 # belongs instead of moving it to satisfy the hosting.
 #
 # To enable it once: Settings -> Pages -> Source -> GitHub Actions.
-name: Deploy dashboard to Pages
+name: Deploy the ODRA page
 
 on:
   push:
     branches: [main]
-    # Only rebuild when the dashboard itself changes.
+    # Only rebuild when the page itself changes.
     paths:
       - "site/**"
       - ".github/workflows/pages.yml"
@@ -22,7 +22,7 @@ permissions:
   pages: write
   id-token: write
 
-# A queued run waits for the one in flight rather than cancelling it, so a deploy is never
+# A queued run waits for the one in flight rather than canceling it, so a deploy is never
 # interrupted half-way.
 concurrency:
   group: pages

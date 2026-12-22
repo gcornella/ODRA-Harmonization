@@ -1,7 +1,6 @@
 """Rebuild the ODRA pairs for CaRa-Fitness and CaRa-ADL.
 
-CaRa carries no licence, so rights to redistribute a reformatted copy were never granted.
-Download the original yourself and run this script; it reproduces the shared files exactly.
+CaRa is CC BY 4.0, so the pairs ship with ODRA. This script reproduces them exactly.
 One source release yields two ODRA datasets, so this one script builds both.
 
     Source: https://github.com/bbvisual/CaRaCount
@@ -13,13 +12,15 @@ differs from the folder name for seven actions and is the more specific of the t
 ordered by the leading timestamp within a participant-and-action pair, so trial1 is always the
 short Session 1 exemplar.
 
-Changes: the train and val folders are a modelling split over action classes, not a quality
+Changes: the train and val folders are a modeling split over action classes, not a quality
 split, so both are used. The folder under train/Swinging named after a person rather than a
 participant number is excluded: it cannot be attributed to P1-P10 and its name is a personal
 identifier. The 50 actions are partitioned by domain into the two subsets. Fifteen ADL actions
-are then removed on the criterion documented in docs/dataset-cleaning-instructions.md, and two
+are then removed on the criterion documented in docs/cleaning/, and two
 entries are removed because their label implies a rate above 3.3 repetitions per second, which
-no arm or whole-body movement sustains.
+no arm or whole-body movement sustains. One hammering recording of participant 10 is stored twice
+in the source, labeled 5 and 15; the copy labeled 5 is removed because the signal shows about
+15 blows.
 """
 import csv
 import os
@@ -30,6 +31,7 @@ from _common import CHANNELS, parse_args, write_pair
 
 FS = 100.0
 IMPOSSIBLE_S_PER_REP = 0.3
+MISLABELED_COPIES = {(10, 4, "Usingahammer")}      # participant, trial, action
 NAME = re.compile(r"^(\d+)_(P\d+)_(.+)_(\d+)\.csv$")
 
 # Physical training and sport. ODRA has no third bucket, so music, kitchen, office, tool-use
@@ -113,6 +115,8 @@ def main():
             if task in REMOVE:
                 dropped_actions[task][0] += 1
                 dropped_actions[task][1] += n
+                continue
+            if (person, idx + 1, task) in MISLABELED_COPIES:
                 continue
             payload = load(path)
             if (len(payload["ax"]) / FS) / n < IMPOSSIBLE_S_PER_REP:

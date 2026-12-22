@@ -9,7 +9,7 @@ Descriptors, all computed on the magnitude of the movement triplet:
   periodicity  height of the dominant autocorrelation peak after band-passing, in [0, 1].
                1 means a perfectly repeating waveform, 0 means no repeating structure.
   period_ratio dominant period divided by the period the label implies. 1 means the signal
-               repeats at exactly the labelled rate; 0.5 or 2 means the dominant peak is a
+               repeats at exactly the labeled rate; 0.5 or 2 means the dominant peak is a
                harmonic of it.
   amplitude    standard deviation of the magnitude, in the dataset's own units.
   p2p          robust peak-to-peak excursion of the magnitude, the 5th-to-95th percentile
@@ -18,7 +18,7 @@ Descriptors, all computed on the magnitude of the movement triplet:
   snr_db       ratio of in-band to out-of-band power, in decibels.
   cadence      seconds per repetition, duration divided by the label.
 
-The band is derived from the labelled cadence of each entry rather than fixed, because the
+The band is derived from the labeled cadence of each entry rather than fixed, because the
 datasets span two orders of magnitude in rate: GymRep-IMU sets run at about 0.16 Hz while
 DWC-ADL pen tapping runs near 1 Hz. A fixed 0.25-3 Hz band, which is the usual choice for
 gym data, misses the repetition rate entirely on most GymRep-IMU entries.
@@ -30,7 +30,7 @@ MIN_SAMPLES = 64
 
 
 def _band(cadence_s, fs):
-    """Search band around the labelled rate: a quarter of it to four times it."""
+    """Search band around the labeled rate: a quarter of it to four times it."""
     f0 = 1.0 / max(cadence_s, 1e-6)
     lo = max(f0 / 4.0, 0.01)
     hi = min(f0 * 4.0, 0.45 * fs)
@@ -100,11 +100,11 @@ def quality_index(periodicity, period_ratio, snr_db):
     geometric mean so that a failure in any one of them cannot be masked by the others:
 
       shape     how strongly the waveform repeats           = periodicity
-      agreement whether it repeats at the labelled rate      = 1 - |log2(period_ratio)| / 2
+      agreement whether it repeats at the labeled rate      = 1 - |log2(period_ratio)| / 2
       cleanliness how much power sits in the movement band   = snr_db mapped from -20..20 dB
 
     A geometric mean is the honest choice here: an entry that repeats beautifully at twice
-    the labelled rate is not two-thirds good, it is mislabelled or half-counted, and the
+    the labeled rate is not two-thirds good, it is mislabeled or half-counted, and the
     index should say so.
     """
     vals = []

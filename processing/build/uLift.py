@@ -1,6 +1,6 @@
 """Rebuild the ODRA pair for uLift.
 
-uLift carries no licence, so rights to redistribute a reformatted copy were never granted.
+uLift carries no license, so rights to redistribute a reformatted copy were never granted.
 Download the original yourself and run this script; it reproduces the shared file exactly.
 
     Source: https://github.com/JeiKeiLim/uLift-dataset

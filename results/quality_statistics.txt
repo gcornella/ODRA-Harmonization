@@ -7,7 +7,7 @@ domain and once to a population.
 
 
 ======================================================================
-DATASET LEVEL  (n = 25 datasets, one median each)
+DATASET LEVEL  (n = 26 datasets, one median each)
 The conservative analysis. Recordings within a dataset share participants,
 device and protocol, so the dataset is the independent unit.
 ======================================================================
@@ -16,26 +16,26 @@ Question 1. Quality index across movement domains
 -------------------------------------------------
 
   group                n    median   IQR low  IQR high
-  Fitness             13     0.668     0.609     0.725
-  Rehab                7     0.572     0.509     0.625
+  Fitness             14     0.663     0.619     0.720
+  Rehab                7     0.572     0.512     0.625
   ADL                  5     0.516     0.512     0.530
 
-  Kruskal-Wallis   H = 4.14, df = 2, p = 0.126
-  Effect size      epsilon-squared = 0.0975
-  One-way ANOVA    F = 1.85, p = 0.18   (reported for comparison; the
+  Kruskal-Wallis   H = 4.33, df = 2, p = 0.115
+  Effect size      epsilon-squared = 0.1014
+  One-way ANOVA    F = 1.99, p = 0.159   (reported for comparison; the
                    index is bounded and skewed, so Kruskal-Wallis is
                    the primary test)
 
   Pairwise Mann-Whitney, Holm-corrected:
-    Fitness     vs Rehab        p = 0.183      p_adj = 0.365      Cliff's delta = +0.385 (medium)
-    Fitness     vs ADL          p = 0.0754     p_adj = 0.226      Cliff's delta = +0.569 (large)
+    Fitness     vs Rehab        p = 0.172      p_adj = 0.344      Cliff's delta = +0.388 (medium)
+    Fitness     vs ADL          p = 0.07       p_adj = 0.21       Cliff's delta = +0.571 (large)
     Rehab       vs ADL          p = 0.639      p_adj = 0.639      Cliff's delta = +0.200 (small)
 
 Question 2. Quality index by population
 ---------------------------------------
 
   group                n    median   IQR low  IQR high
-  unimpaired          23     0.648     0.540     0.705
+  unimpaired          24     0.649     0.553     0.705
   impaired             2     0.491     0.472     0.511
 
   Only 2 datasets record impaired participants, so this comparison cannot separate
@@ -45,7 +45,7 @@ Question 2. Quality index by population
 
 
 ======================================================================
-RECORDING LEVEL  (n = 13869 recordings)
+RECORDING LEVEL  (n = 13868 recordings)
 Descriptive only. Recordings within a dataset are not independent, so the
 p-values below are inflated by pseudoreplication; at this sample size a
 negligible difference still reaches p < 0.001. Read the effect sizes.
@@ -55,30 +55,30 @@ Question 1. Quality index across movement domains
 -------------------------------------------------
 
   group                n    median   IQR low  IQR high
-  Fitness           9886     0.686     0.558     0.777
-  Rehab             1480     0.576     0.433     0.725
-  ADL               2503     0.543     0.439     0.658
+  Fitness           9912     0.687     0.562     0.777
+  Rehab             1465     0.578     0.436     0.727
+  ADL               2491     0.543     0.439     0.658
 
-  Kruskal-Wallis   H = 1209.23, df = 2, p = 2.62e-263
-  Effect size      epsilon-squared = 0.0871
-  One-way ANOVA    F = 584.73, p = 1.58e-244   (reported for comparison; the
+  Kruskal-Wallis   H = 1242.29, df = 2, p = 1.73e-270
+  Effect size      epsilon-squared = 0.0895
+  One-way ANOVA    F = 605.83, p = 5.73e-253   (reported for comparison; the
                    index is bounded and skewed, so Kruskal-Wallis is
                    the primary test)
 
   Pairwise Mann-Whitney, Holm-corrected:
-    Fitness     vs Rehab        p = 1.28e-59   p_adj = 2.57e-59   Cliff's delta = +0.262 (small)
-    Fitness     vs ADL          p = 6.08e-241  p_adj = 1.83e-240  Cliff's delta = +0.428 (medium)
-    Rehab       vs ADL          p = 2.13e-10   p_adj = 2.13e-10   Cliff's delta = +0.120 (negligible)
+    Fitness     vs Rehab        p = 1.45e-58   p_adj = 2.9e-58    Cliff's delta = +0.261 (small)
+    Fitness     vs ADL          p = 4.96e-249  p_adj = 1.49e-248  Cliff's delta = +0.436 (medium)
+    Rehab       vs ADL          p = 3.68e-12   p_adj = 3.68e-12   Cliff's delta = +0.132 (negligible)
 
 Question 2. Quality index by population
 ---------------------------------------
 
   group                n    median   IQR low  IQR high
-  unimpaired       13295     0.661     0.515     0.758
+  unimpaired       13294     0.662     0.518     0.759
   impaired           574     0.517     0.441     0.596
 
-  Mann-Whitney U   U = 5457151, p = 2.11e-68
-  Effect size      Cliff's delta = +0.430 (medium)
+  Mann-Whitney U   U = 5486395, p = 7.92e-71
+  Effect size      Cliff's delta = +0.438 (medium)
 
 
 ======================================================================
@@ -86,6 +86,6 @@ HOW TO REPORT
 ======================================================================
 Quote the dataset-level tests. They respect the clustering and are the
 defensible answer to 'do these groups differ'. Where a dataset-level test
-is not significant, say so plainly: with 25 datasets, and 2 of them
+is not significant, say so plainly: with 26 datasets, and 2 of them
 recording impaired participants, ODRA is descriptively imbalanced but
 underpowered for inference about impairment. That is itself the finding.

@@ -21,7 +21,7 @@ import os
 import re
 import sys
 
-# The folder holding the pre-harmonisation JSON pairs. This is a one-off migration that was
+# The folder holding the pre-harmonization JSON pairs. This is a one-off migration that was
 # run once to produce the released files; it is kept for the record rather than for reuse, so
 # the location is supplied rather than hard-coded:
 #     python processing/harmonize_streams.py --source <folder>

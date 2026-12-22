@@ -8,15 +8,15 @@ Two questions, tested separately because the axes are independent and are not cr
 Both are tested at two levels of analysis, and the difference between them matters more than
 any p-value here.
 
-RECORDING LEVEL treats each of the 13,883 recordings as an observation. Recordings within a
+RECORDING LEVEL treats each recording as an observation. Recordings within a
 dataset share participants, a device, a sampling rate and a protocol, so they are not
 independent. At this n almost any difference reaches significance, and the p-values are
 therefore reported as descriptive only. Effect sizes are the informative output.
 
-DATASET LEVEL treats each dataset's median as one observation, n = 25. This respects the
+DATASET LEVEL treats each dataset's median as one observation, n = 26. This respects the
 clustering, at the cost of power. It is the conservative test and the one to quote.
 
-For the population comparison the dataset level has n = 2 against n = 23, which cannot
+For the population comparison the dataset level has n = 2 against n = 24, which cannot
 separate "impaired" from "these two particular datasets". That limitation is reported rather
 than hidden by a recording-level p-value.
 
@@ -200,7 +200,7 @@ def main():
         fh.write("=" * 70 + "\n")
         fh.write("Quote the dataset-level tests. They respect the clustering and are the\n"
                  "defensible answer to 'do these groups differ'. Where a dataset-level test\n"
-                 "is not significant, say so plainly: with 25 datasets, and 2 of them\n"
+                 "is not significant, say so plainly: with 26 datasets, and 2 of them\n"
                  "recording impaired participants, ODRA is descriptively imbalanced but\n"
                  "underpowered for inference about impairment. That is itself the finding.\n")
     print(open(OUT, encoding="utf-8").read())

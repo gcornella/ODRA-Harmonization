@@ -1,0 +1,168 @@
+# Readable task names used in ODRA, for the datasets whose source uses codes, abbreviations,
+# underscores or words run together. Names that were already readable are kept as the source
+# writes them. processing/build/_common.py applies this table when a dataset is rebuilt, and
+# each dataset's cleaning file in docs/cleaning/ repeats its part.
+#
+#   <dataset>:
+#     <name in the source>: <name in ODRA>
+
+RecoFit:
+  AlternatingDumbbellCurl: Alternating dumbbell curl
+  BandPull_DownRow: Band pull-down row
+  BicepCurl: Bicep curl
+  BicepsCurl_band_: Biceps curl (band)
+  ChestPress_rack_: Chest press (rack)
+  DumbbellDeadliftRow: Dumbbell deadlift row
+  DumbbellRow_kneeOnBench__rightArm_: Dumbbell row (knee on bench) (right arm)
+  DumbbellSquat_handsAtSide_: Dumbbell squat (hands at side)
+  JumpingJacks: Jumping jacks
+  KettlebellSwing: Kettlebell swing
+  LateralRaise: Lateral raise
+  Lawnmower_rightArm_: Lawnmower (right arm)
+  Lunge_alternatingBothLegs_WeightOptional_: Lunge (alternating both legs, weight optional)
+  MedicineBallSlam: Medicine ball slam
+  OverheadTricepsExtension: Overhead triceps extension
+  Pushup_kneeOrFootVariation_: Push-up (knee or foot variation)
+  Pushups: Push-ups
+  SeatedBackFly: Seated back fly
+  ShoulderPress_dumbbell_: Shoulder press (dumbbell)
+  Sit_up_handsPositionedBehindHead_: Sit-up (hands positioned behind head)
+  Sit_ups: Sit-ups
+  SquatJump: Squat jump
+  SquatRackShoulderPress: Squat rack shoulder press
+  Squat_armsInFrontOfBody_ParallelToGround_: Squat (arms in front of body, parallel to ground)
+  Squat_handsBehindHead_: Squat (hands behind head)
+  Squat_kettlebell_Goblet_: Squat (kettlebell, goblet)
+  TricepsExtension_lyingDown_: Triceps extension (lying down)
+  TricepsExtension_lyingDown__rightArm_: Triceps extension (lying down) (right arm)
+  TricepsKickback_kneeOnBench__rightArm_: Triceps kickback (knee on bench) (right arm)
+  Two_armDumbbellCurl_bothArms_NotAlternating_: Two-arm dumbbell curl (both arms, not alternating)
+  V_up: V-up
+  WalkingLunge: Walking lunge
+  WallBall: Wall ball
+
+CrossFit:
+  KB Press: Kettlebell press
+  KB Squat press: Kettlebell squat press
+
+MM-Fit:
+  bicep_curls: Bicep curls
+  dumbbell_rows: Dumbbell rows
+  dumbbell_shoulder_press: Dumbbell shoulder press
+  jumping_jacks: Jumping jacks
+  lateral_shoulder_raises: Lateral shoulder raises
+  lunges: Lunges
+  pushups: Push-ups
+  situps: Sit-ups
+  squats: Squats
+  tricep_extensions: Tricep extensions
+
+# Descriptions from Table S1 of the source paper.
+JU-IMU-ROM-ND: &ju
+  ElbFlex: Elbow flexion
+  FrontSupPro: Forearm supination and pronation (arm in front)
+  FrontWrstExt: Wrist extension (arm in front)
+  FrontWrstFlex: Wrist flexion (arm in front)
+  PickCup: Pick up a cup
+  Scaption90: Scaption to 90 degrees
+  ShAbd90: Shoulder abduction to 90 degrees
+  ShExt: Shoulder extension
+  ShFlex90: Shoulder flexion to 90 degrees
+  ShHorAdd: Shoulder horizontal adduction
+  ShRot: Shoulder internal and external rotation
+  SupPro: Forearm supination and pronation
+  WrstExt: Wrist extension
+  WrstFlex: Wrist flexion
+JU-IMU-ROM-Stroke: *ju
+
+uLift:
+  ARM_CURL: Arm curl
+  BACK_SQUAT: Back squat
+  BB_BENT_OVER_ROW: Barbell bent-over row
+  BB_MILITARY_PRESS: Barbell military press
+  BENCH_PRESS: Bench press
+  BURPEE: Burpee
+  DEADLIFT: Deadlift
+  GOOD_MORNING: Good morning
+  JUMPING_JACK: Jumping jack
+  LATERAL_RAISE: Lateral raise
+  LEG_RAISED_CRUNCH: Leg-raised crunch
+  LUNGE: Lunge
+  PUSH_PRESS: Push press
+  PUSH_UP: Push-up
+  SQUAT: Squat
+
+# Definitions from Table I of the source paper.
+IMU-Exercise-Prediction:
+  BulgSq: Bulgarian squat
+  CMJDL: Two-leg countermovement jump
+  CMJSL: One-leg countermovement hop
+  DeclineSq: Decline squat
+  DropJumpDL: Two-leg drop and jump
+  DropJumpSL: One-leg drop and hop
+  DropLandDL: Two-leg drop landing
+  DropLandSL: One-leg drop landing
+  FwHop: One-leg forward hops (regular)
+  FwHopFast: One-leg forward hops (fast)
+  FwJump: Two-leg forward jumps (regular)
+  FwJumpFast: Two-leg forward jumps (fast)
+  HeelRaise: Heel raise
+  LatHop: One-leg lateral hops (regular)
+  LatHopFast: One-leg lateral hops (fast)
+  LatJump: Two-leg lateral jumps (regular)
+  LatJumpFast: Two-leg lateral jumps (fast)
+  MaxHop: One-leg maximal forward hop
+  MaxJump: Two-leg maximal forward jump
+  Pose: Static pose
+  RunCut: Run and cut
+  RunDec: Run and stop
+  SpainSq: Spanish squat
+  SplitJump: Alternating split jumps
+  SportJump: Sports movement jump
+  SqDL: Two-leg squat (full depth)
+  SqHalfDL: Two-leg squat (half depth)
+  SqHalfSL: One-leg squat (half depth)
+  SqSL: One-leg squat (full depth)
+  StepDnH: Step down (high step)
+  StepDnL: Step down (low step)
+  StepUpH: Step up (high step)
+  StepUpL: Step up (low step)
+  SumoSq: Sumo squat
+
+DWC-Fitness:
+  dumbell curl: dumbbell curl
+
+CaRa-Fitness:
+  Bouncingball: Bouncing ball
+  Jumpingjack: Jumping jack
+  Jumpshot: Jump shot
+  Playingbadminton: Playing badminton
+  Pullup: Pull-up
+  Pushup: Push-up
+  Skippingrope: Skipping rope
+
+CaRa-ADL:
+  Brushinghair: Brushing hair
+  Brushingteeth: Brushing teeth
+  Playingcajon: Playing cajon
+  Playingpiano: Playing piano
+  Playingukulele: Playing ukulele
+  Rollingflour: Rolling flour
+  Usingahammer: Using a hammer
+  Usingawrench: Using a wrench
+  Washingdishes: Washing dishes
+
+# The code stays in front, because the paper and its task figure use it.
+RehabSimUCI:
+  A2: A2 - Reach to target 1
+  A4: A4 - Reach to target 2
+  A6: A6 - Wrist supination
+  A7: A7 - Bicep curl
+  A9: A9 - Shoulder abduction
+  A10: A10 - Shoulder rotation
+  C1: C1 - Shoulder shrug
+  C2: C2 - Shoulder scaption
+  C3: C3 - Shoulder abduction and adduction
+  C4: C4 - Wrist extension
+  C5: C5 - Overhead elbow extension
+  C6: C6 - Triceps extension

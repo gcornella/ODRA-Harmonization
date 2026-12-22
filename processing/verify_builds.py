@@ -1,8 +1,8 @@
-"""Rebuild every non-redistributable dataset from its original source and prove the result is
-identical to the file shipped in data/.
+"""Rebuild every dataset that has a build script from its original source and prove the result
+is identical to the file in data/.
 
 This is the guarantee the two-tier release rests on: a user who cannot download a dataset from
-Zenodo, and instead runs processing/build/<script>.py against their own copy of the original,
+ODRA, and instead runs processing/build/<script>.py against their own copy of the original,
 must end up with exactly the file the analysis in this repository used. If that is not true,
 results are not reproducible and the tier split is worthless.
 
@@ -43,6 +43,7 @@ SCRIPTS = {
     "uLift": ["uLift"],
     "DWC": ["DWC-Fitness", "DWC-Rehab", "DWC-ADL"],
     "CaRa": ["CaRa-Fitness", "CaRa-ADL"],
+    "IMU_EMG_RPE": ["IMU-EMG-RPE-Estimation"],
 }
 
 

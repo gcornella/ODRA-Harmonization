@@ -3,146 +3,371 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ODRA — harmonised wearable repetition datasets</title>
+<title>ODRA: Open Dataset for Repetition Analysis</title>
+<meta name="description" content="A harmonized wrist-worn inertial dataset for repetition counting in fitness, daily living and rehabilitation.">
+<meta property="og:title" content="ODRA: Open Dataset for Repetition Analysis">
+<meta property="og:description" content="A harmonized wrist-worn inertial dataset for repetition counting in fitness, daily living and rehabilitation.">
+<meta property="og:image" content="https://gcornella.github.io/ODRA-Harmonization/preview.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='11' width='10' height='32' rx='3' fill='%23e0a126'/%3E%3Crect x='6' y='7' width='20' height='18' rx='5' fill='%2317181b'/%3E%3C/svg%3E">
+<script>try { if (localStorage.getItem("odra-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}</script>
 <style>
   :root{
-    --bg:#fbfaf8; --panel:#ffffff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e3e1dc;
-    --fitness:#3f6fb5; --rehab:#c05b4d; --adl:#5c9e6a; --accent:#1d4e89;
+    --bg:#ffffff; --panel:#ffffff; --soft:#f4f5f7; --ink:#16181d; --muted:#5f646d; --line:#e2e4e9; --band:rgba(22,24,29,.04);
+    --fitness:#2f6bd0; --rehab:#b72c25; --adl:#3aa66b; --watch:#e8ab2a;
+    --ax:#dc0000; --ay:#00ac00; --az:#0000ff; --mark:#8b9099;
+    --font:"Segoe UI Variable Text","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;
+    --display:"Segoe UI Variable Display","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;
   }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --bg:#16171a; --panel:#1e2024; --ink:#e9e9ea; --muted:#9a9aa2; --line:#31343a;
-      --fitness:#6f9ede; --rehab:#e08878; --adl:#84c393; --accent:#8ab4e8;
-    }
+  :root{color-scheme:light}
+  :root[data-theme=dark]{
+    color-scheme:dark;
+    --bg:#131417; --panel:#1b1d21; --soft:#1b1d21; --ink:#ececee; --muted:#a3a7b0; --line:#30333a; --band:rgba(255,255,255,.045);
+    --fitness:#4b86e6; --rehab:#cf3f37; --adl:#4ab587; --ax:#ff3030; --ay:#00f000; --az:#4d74ff; --mark:#7d828c;
   }
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);
-       font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-  .wrap{max-width:1120px;margin:0 auto;padding:32px 20px 80px}
-  header h1{font-size:30px;margin:0 0 6px;letter-spacing:-.02em}
-  .sub{color:var(--muted);max-width:70ch;margin:0 0 4px}
-  .notice{margin:20px 0 28px;padding:14px 16px;border-left:3px solid var(--accent);
-          background:var(--panel);border-radius:0 8px 8px 0}
-  .notice strong{display:block;margin-bottom:4px}
-  .totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 28px}
-  .tot{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-  .tot b{display:block;font-size:26px;letter-spacing:-.02em}
-  .tot span{color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}
+  html{scroll-behavior:smooth;scroll-padding-top:64px}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--font)}
+  .Fitness{--c:var(--fitness)} .Rehab{--c:var(--rehab)} .ADL{--c:var(--adl)}
+  a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--mark)}
+  button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:3px solid var(--watch);outline-offset:2px;border-radius:6px}
+  h1,h2,h3{font-family:var(--display);text-wrap:balance}
+  h2{font-size:clamp(28px,4vw,40px);line-height:1.1;letter-spacing:-.025em;margin:0 0 12px}
+  h3{font-size:18px;margin:0 0 14px;letter-spacing:-.01em}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 20px 72px}
+  main section{padding-top:88px}
+  .sub{color:var(--muted);max-width:66ch;margin:0 0 26px;font-size:17px}
+
+  .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .top .in{max-width:1280px;margin:0 auto;padding:8px 20px;display:flex;gap:24px;align-items:center;font-size:15px}
+  .top a{text-decoration:none;color:var(--muted)} .top a:hover{color:var(--ink)}
+  .top .logo{font-weight:700;color:var(--ink);margin-right:auto;letter-spacing:-.01em}
+
+  .theme{display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:var(--panel);padding:0} .theme:hover{border-color:var(--ink)} .theme svg{width:19px;height:19px}
+  .theme .sun,[data-theme=dark] .theme .moon{display:none} [data-theme=dark] .theme .sun{display:block}
+
+  .hero{text-align:center;padding:52px 20px 20px;max-width:980px;margin:0 auto}
+  .hero h1{font-size:clamp(84px,15vw,172px);line-height:.88;letter-spacing:-.055em;font-weight:700;margin:0}
+  .pun{font:italic 400 clamp(17px,2.1vw,22px)/1.2 Georgia,'Iowan Old Style','Times New Roman',serif;color:var(--muted);margin:0 0 20px}
+  #ring{position:relative;display:inline-block} #ring canvas{display:none} #ring.live .o{visibility:hidden}
+  #ring.live canvas{display:block;position:absolute;width:1.24em;height:1.24em;left:50%;top:50%;transform:translate(-51.5%,-47%)}
+  .full{font:600 clamp(21px,3vw,32px)/1.2 var(--display);letter-spacing:-.02em;margin:18px 0 8px}
+  .lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:62ch;margin:0 auto 24px;text-wrap:balance}
+  .authors{font-size:18px;margin:0 0 6px;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 22px}
+  .aff{font-size:14px;color:var(--muted);max-width:820px;margin:0 auto 26px;display:flex;flex-wrap:wrap;justify-content:center;gap:0 18px}
+  sup{font-size:.68em;line-height:0;margin-left:1px}
+  .links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;gap:8px;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+  a.btn:hover{background:transparent;color:var(--ink)}
+  .btn.off{background:transparent;color:var(--muted);border:1.5px dashed var(--mark)} .btn small{font-weight:400;font-size:13px}
+
+  .strip{position:relative;max-width:1280px;margin:26px auto 0;padding:0 20px}
+  .strip .gl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+  .groups{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .cls{display:flex;align-items:center;gap:9px;margin:0 0 10px;font-weight:600;font-size:17px}
+  .cls i{width:12px;height:12px;border-radius:50%;background:var(--c)} .cls span{margin-left:auto;font-weight:400;font-size:14px;color:var(--muted)}
+  .card{display:block;width:100%;padding:6px 10px 12px;border:3px solid var(--c);border-radius:16px;background:var(--bg);text-align:left}
+  .fig{display:block;height:clamp(230px,25vw,310px)}
+  .trace{display:block;width:100%;height:60px}
+  .row{display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin-top:8px;font-size:15px;line-height:1.25}
+  .name{font-weight:600} .reps{color:var(--muted);font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums} .reps b{color:var(--ink);font-size:17px}
+  .under{color:var(--muted);font-size:15px;margin:18px 0 0;text-align:center;text-wrap:balance;position:relative;z-index:2}
+  .axis{white-space:nowrap;color:var(--ink)} .axis::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin:0 5px 0 4px}
+  .play{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:600;margin-right:8px;min-width:72px}
+  .play:hover{border-color:var(--ink)}
+  .no3d .fig,.no3d .trace,.no3d .reps,.no3d .under{display:none}
+
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .tabs button{display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 15px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font-size:15px}
+  .tabs button::before,.pill::before,.key::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+  .tabs button:hover{border-color:var(--ink)}
+  .tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  #real{background:var(--soft);border-radius:22px;padding:20px;border:0}
+  .more{font-size:17px;margin:18px 0 0} .more a{font-weight:600}
+  #real canvas{display:block;width:100%;height:340px;background:var(--bg);border-radius:14px;touch-action:pan-y} .cap{margin:14px 4px 0;font-size:15px;color:var(--muted)} .cap b{color:var(--ink)}
+
+  .totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px 20px;margin:22px 0 48px}
+  .tot{border-top:1.5px solid var(--ink);padding-top:10px}
+  .tot b{display:block;font:700 clamp(30px,3.6vw,42px)/1.1 var(--display);letter-spacing:-.03em} .tot span{color:var(--muted);font-size:15px}
+  .share{margin-bottom:20px} .share p{display:flex;justify-content:space-between;margin:0 0 6px;font-size:15px} .share p span{color:var(--muted)}
+  .stack{display:flex;gap:2px;height:30px} .stack div{background:var(--c);border-radius:4px;min-width:3px}
+  .vals{display:flex;gap:2px;font-size:13.5px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums} .vals span{white-space:nowrap}
+  .keys{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin-top:4px} .key{display:inline-flex;align-items:center;gap:7px}
+  .tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:5px 10px;border-radius:7px;transform:translate(-50%,calc(-100% - 10px));white-space:nowrap}
+
+  .notice{padding:18px 20px;background:var(--soft);border-radius:14px;max-width:80ch} .notice strong{display:block;margin-bottom:4px}
+  pre{background:var(--soft);border-radius:14px;padding:18px 20px;overflow-x:auto;font:14px/1.6 Consolas,"SF Mono",Menlo,monospace;margin:16px 0 0}
   .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
-  select,input{font:inherit;padding:9px 11px;border:1px solid var(--line);border-radius:8px;
-               background:var(--panel);color:var(--ink);min-width:210px}
-  .pill{font-size:12px;padding:3px 9px;border-radius:999px;color:#fff;white-space:nowrap}
-  .Fitness{background:var(--fitness)} .Rehab{background:var(--rehab)} .ADL{background:var(--adl)}
-  .tier{font-size:12px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
-  .pop{font-size:11.5px;padding:3px 9px;border-radius:999px;border:1px solid currentColor}
-  .unimpaired{color:var(--muted)} .impaired{color:#b8443a;font-weight:600}
-  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:20px}
-  .head{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:2px}
-  .head h2{margin:0;font-size:21px;letter-spacing:-.01em}
-  .meta{color:var(--muted);font-size:13.5px;margin:6px 0 16px}
-  .meta a{color:var(--accent)}
+  select{font:inherit;font-size:15px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);min-width:210px}
+  .pill,.tier,.pop{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:2px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+  .tier,.unimpaired{color:var(--muted)} .impaired{font-weight:600;border-color:currentColor}
+  .controls .count{color:var(--muted);font-size:15px;margin-left:auto}
+  .slot{--cols:minmax(284px,2.9fr) minmax(0,.62fr) minmax(0,1.05fr) minmax(0,1.15fr) minmax(0,.75fr) minmax(0,.62fr) minmax(0,.9fr) minmax(0,.7fr) minmax(0,.65fr) minmax(0,.8fr);display:grid;grid-template-columns:minmax(0,1fr) 74px;column-gap:14px;margin-bottom:20px}
+  .line{display:grid;grid-template-columns:var(--cols);column-gap:12px;align-items:center;padding:0 24px;text-align:right;font-variant-numeric:tabular-nums}
+  .line>:first-child,.line>.kind{text-align:left} .line .pill{font-style:normal} .line u{text-decoration:none}
+  .heads{grid-column:1;padding-bottom:8px} .heads button{text-align:inherit;border:0;background:none;padding:6px 0;font-size:14px;font-weight:600;color:var(--muted);white-space:nowrap} .heads button:hover{color:var(--ink)} .heads small{display:inline-block;width:0;font-size:9px;margin-left:3px}
+  .window{grid-column:1;position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(var(--line),var(--soft) 26%,var(--soft) 74%,var(--line));box-shadow:inset 0 0 0 1px var(--line)}
+  .reel{--row:58px;position:relative;height:320px;cursor:grab;touch-action:none;user-select:none;border-radius:22px;-webkit-mask-image:linear-gradient(transparent,#000 24%,#000 76%,transparent);mask-image:linear-gradient(transparent,#000 24%,#000 76%,transparent)}
+  .reel.held{cursor:grabbing} .reel:focus-visible{outline:none} .window:has(.reel:focus-visible){outline:3px solid var(--watch);outline-offset:2px}
+  .reel .line{position:absolute;left:0;right:0;top:calc(50% - var(--row)/2);height:var(--row);font-size:17px;will-change:transform}
+  .long{font:inherit;letter-spacing:inherit}
+  .reel .line>span{transform:scale(var(--s,1));transform-origin:right center} .reel .line>.name,.reel .line>.kind{transform-origin:left center}
+  .reel .line .name{font-size:20px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .reel .line.on .name{font-size:23px;font-weight:700;letter-spacing:-.015em}
+  .payline{position:absolute;left:8px;right:8px;top:calc(50% - 33px);height:66px;border-radius:14px;background:var(--panel);box-shadow:0 0 0 2.5px var(--ink),0 10px 26px -12px rgba(0,0,0,.45)}
+  .payline::before,.payline::after{content:"";position:absolute;top:50%;margin-top:-9px;border:9px solid transparent} .payline::before{left:-1px;border-left-color:var(--watch)} .payline::after{right:-1px;border-right-color:var(--watch)}
+  .payline.hit{animation:hit .7s ease-out} @keyframes hit{0%{box-shadow:0 0 0 5px var(--watch),0 0 34px var(--watch)}100%{box-shadow:0 0 0 2.5px var(--ink),0 10px 26px -12px rgba(0,0,0,.45)}}
+  .handle{grid-column:2;display:grid;grid-template-rows:1fr 1fr;gap:10px} .handle button{border:1px solid var(--line);border-radius:16px;background:var(--panel);font-size:15px} .handle button:hover{border-color:var(--ink)}
+  .extra{display:none} .panel.all .extra{display:table-row}
+  .full-list{display:block;margin:16px auto 0;border:1px solid var(--line);border-radius:999px;background:var(--panel);padding:10px 22px;font-size:16px;font-weight:600} .full-list:hover{border-color:var(--ink)}
+  .slot.none .payline{display:none} .panel.in{border-top:4px solid var(--c)} .panel.in .head h3{font-size:26px;letter-spacing:-.015em}
+  @media (prefers-reduced-motion:no-preference){.panel.in{animation:in .35s ease-out} @keyframes in{from{opacity:.2;transform:translateY(-8px)}}}
+  @media (prefers-reduced-motion:reduce){.payline.hit{animation:none}}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:20px}
+  .head{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:2px} .head h2{margin:0;font-size:24px;letter-spacing:-.015em} .head h3{margin:0}
+  .meta{color:var(--muted);font-size:14.5px;margin:6px 0 16px}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin-bottom:18px}
-  .cell{border:1px solid var(--line);border-radius:9px;padding:10px 12px}
-  .cell b{display:block;font-size:19px}
-  .cell span{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.05em}
+  .cell{background:var(--soft);border-radius:10px;padding:10px 12px} .cell b{display:block;font-size:19px} .cell span{color:var(--muted);font-size:13px}
   .scroll{overflow-x:auto}
-  table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:620px}
-  th,td{text-align:right;padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
-  th:first-child,td:first-child{text-align:left;white-space:normal}
-  th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em;
-     cursor:pointer;user-select:none}
-  tbody tr:hover{background:rgba(127,127,127,.07)}
-  .bar{display:inline-block;height:7px;border-radius:4px;background:var(--accent);vertical-align:middle;
-       margin-right:7px;opacity:.75}
-  .caveat{color:var(--muted);font-size:13px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
-  footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}
-  footer a{color:var(--accent)}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:620px;font-variant-numeric:tabular-nums}
+  th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap} th:first-child,td:first-child{text-align:left;white-space:normal}
+  th{color:var(--muted);font-weight:600;font-size:13.5px;cursor:pointer;user-select:none} tbody tr:hover{background:var(--soft)}
+  .bar{display:inline-block;height:7px;border-radius:4px;background:var(--mark);vertical-align:middle;margin-right:7px}
+  .caveat{color:var(--muted);font-size:14px;margin-top:14px}
+  footer{color:var(--muted);font-size:14px;margin-top:72px;border-top:1px solid var(--line);padding-top:18px}
+
+  #rehab{position:relative} #rehab .gl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+  #rehab h3{margin:26px 0 12px;font-size:20px} #rehab h3 span{font-weight:400;font-size:16px;color:var(--muted);margin-left:6px}
+  .tasks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+  .task{display:flex;flex-direction:column;padding:4px 6px 12px;border:1.5px solid var(--line);border-radius:16px;background:var(--bg);text-align:center;font-size:16px;line-height:1.25} .task:hover{border-color:var(--c)} .task[aria-pressed=true]{border-color:var(--c);box-shadow:0 0 0 1.5px var(--c)}
+  .task .fig{height:178px} .tname b{display:block;color:var(--muted);font-size:14px;font-weight:600}
+  .tell{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:26px;align-items:center;margin-top:22px;padding:18px 24px 20px 14px;border:3px solid var(--c);border-radius:20px}
+  .tell .fig{height:460px} #rehab .tell h3{font-size:26px;letter-spacing:-.015em;margin:0 0 4px} #rehab .tell .code{font:inherit;color:var(--c);margin:0 4px 0 0} .how{font-size:18px;margin:0 0 12px}
+  .tell canvas{display:block;width:100%;height:250px;touch-action:pan-y} .tell .cap{margin:8px 0 14px} .tell .facts{grid-template-columns:repeat(3,minmax(0,1fr));margin:0}
+  #rehab.no3d .fig{display:none} #rehab.no3d .tell{grid-template-columns:minmax(0,1fr)}
+  @media (max-width:1000px){.tasks{grid-template-columns:repeat(4,minmax(0,1fr))} .tell .fig{height:400px}}
+  @media (max-width:760px){.tasks{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px} .task{font-size:14px;padding:2px 3px 10px;border-radius:12px} .task .fig{height:136px} #rehab h3 span{display:block;margin:2px 0 0} .tell{grid-template-columns:minmax(0,1fr);gap:4px;padding:10px 14px 16px} .tell .fig{height:300px} .tell canvas{height:220px}}
+
+  .name{white-space:nowrap}
+  @media (min-width:901px) and (max-width:1300px){.row{font-size:14px} .card{padding-inline:8px}}
+  @media (min-width:901px) and (max-width:1160px){.row{flex-direction:column;gap:0} .strip{padding:0 14px} .groups{gap:14px} .pair{gap:8px}}
+  @media (max-width:900px){
+    .groups{grid-template-columns:minmax(0,1fr);gap:34px;max-width:520px;margin:0 auto} .card{min-width:0} .fig{height:clamp(230px,62vw,330px)}
+    main section{padding-top:64px}
+  }
+  @media (min-width:761px) and (max-width:1180px){.slot{--cols:minmax(0,1fr) 46px 88px 56px 46px 64px 58px;grid-template-columns:minmax(0,1fr) 52px} .line{padding:0 18px;column-gap:10px} .line .far{display:none} .reel .line{font-size:16px} .reel .line .name{font-size:18px} .reel .line.on .name{font-size:20px} .reel .line .name:has(.long),.reel .line.on .name:has(.long){font-size:16px;letter-spacing:-.02em}}
+  @media (max-width:760px){.slot{--cols:minmax(0,1fr) 12px 48px 56px;grid-template-columns:minmax(0,1fr);row-gap:12px} .line{padding:0 16px;column-gap:6px} .line .wide,.line u{display:none} .line .kind{overflow:hidden;font-size:0} .line .pill{padding:0;border:0} .reel{--row:52px;height:290px} .reel .line{font-size:16px} .reel .line .name{font-size:17px} .reel .line.on .name{font-size:18px} .reel .line .name:has(.long),.reel .line.on .name:has(.long){font-size:min(14px,3.5vw);letter-spacing:-.02em} .payline{top:calc(50% - 29px);height:58px} .handle{grid-column:1;grid-template:46px/1fr 1fr}}
+  @media (max-width:560px){.row{flex-direction:column;gap:0} .top .in{gap:13px;padding:8px 16px;font-size:14px} .top .wide{display:none} #real{padding:12px;border-radius:16px} .hero{padding-top:34px} .aff{font-size:13px} .controls{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.12fr) minmax(0,1.06fr);gap:8px} select{min-width:0;width:100%;font-size:13px;padding:10px 2px 10px 6px;text-overflow:ellipsis} .controls .count{grid-column:1/-1;margin:0} .panel{padding:16px}}
 </style>
 </head>
 <body>
-<div class="wrap">
 
-<header>
-  <h1>ODRA</h1>
-  <p class="sub">A harmonised collection of public wrist- and forearm-worn datasets containing
-  repetitive tasks. Inspect any dataset before you download it.</p>
+<nav class="top"><div class="in">
+  <a class="logo" href="#top">ODRA</a>
+  <a href="#datasets">Datasets</a><a href="#findings">Findings</a><a href="#recordings" class="wide">Recordings</a><a href="#rehab">RehabSimUCI</a><a href="#cite">Cite</a>
+  <button class="theme" id="theme" aria-label="Switch to dark colors"><svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a.6.6 0 0 0-.8-.7 9.6 9.6 0 1 0 12.2 12.2.6.6 0 0 0-.7-.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"/></svg></button>
+</div></nav>
+
+<header class="hero" id="top">
+  <h1 aria-label="ODRA"><span id="ring" aria-hidden="true"><span class="o">O</span><canvas></canvas></span><span aria-hidden="true">DRA</span></h1>
+  <p class="full">Open Dataset for Repetition Analysis</p>
+  <p class="pun">or...One Dataset to Rule them All</p>
+  <p class="lead">A harmonized wrist-worn inertial dataset for repetition counting in fitness, daily living and rehabilitation.</p>
+  <p class="authors"><span>Guillem Cornella-Barba<sup>1,2</sup></span> <span>Shreyas Hingarh<sup>3</sup></span> <span>Tobias Kofman<sup>4</sup></span> <span>David J. Reinkensmeyer<sup>1,2,5</sup></span></p>
+  <p class="aff"><span><sup>1</sup>Mechanical and Aerospace Engineering, UC Irvine</span> <span><sup>2</sup>Physical Medicine and Rehabilitation, UC Irvine</span> <span><sup>3</sup>Academy of the Canyons, Santa Clarita</span> <span><sup>4</sup>Computer Science, UC Irvine</span> <span><sup>5</sup>Anatomy and Neurobiology, UC Irvine</span></p>
+  <div class="links" id="links"></div>
 </header>
 
+<section class="strip" id="strip" aria-label="Six example movements with a watch on the wrist">
+  <canvas class="gl" aria-hidden="true"></canvas>
+  <div class="groups">
+    <div class="group Fitness">
+      <p class="cls"><i></i>Fitness <span data-reps="Fitness"></span></p>
+      <div class="pair">
+      <div class="card Fitness" data-clip="squat" data-cls="Fitness" data-label="Squat">
+        <span class="fig"></span>
+        <canvas class="trace" aria-hidden="true"></canvas>
+        <span class="row"><span class="name">Squat</span><span class="reps"><b class="n">0</b> reps</span></span>
+      </div>
+      <div class="card Fitness" data-clip="curl" data-cls="Fitness" data-label="Bicep curl">
+        <span class="fig"></span>
+        <canvas class="trace" aria-hidden="true"></canvas>
+        <span class="row"><span class="name">Bicep curl</span><span class="reps"><b class="n">0</b> reps</span></span>
+      </div>
+      </div>
+    </div>
+    <div class="group Rehab">
+      <p class="cls"><i></i>Rehabilitation <span data-reps="Rehab"></span></p>
+      <div class="pair">
+      <div class="card Rehab" data-clip="flexion" data-cls="Rehab" data-label="Shoulder flexion">
+        <span class="fig"></span>
+        <canvas class="trace" aria-hidden="true"></canvas>
+        <span class="row"><span class="name">Shoulder flexion</span><span class="reps"><b class="n">0</b> reps</span></span>
+      </div>
+      <div class="card Rehab" data-clip="reach" data-cls="Rehab" data-label="Reach to target">
+        <span class="fig"></span>
+        <canvas class="trace" aria-hidden="true"></canvas>
+        <span class="row"><span class="name">Reach to target</span><span class="reps"><b class="n">0</b> reps</span></span>
+      </div>
+      </div>
+    </div>
+    <div class="group ADL">
+      <p class="cls"><i></i>Daily living <span data-reps="ADL"></span></p>
+      <div class="pair">
+      <div class="card ADL" data-clip="hang" data-cls="ADL" data-label="Hanging clothes">
+        <span class="fig"></span>
+        <canvas class="trace" aria-hidden="true"></canvas>
+        <span class="row"><span class="name">Hanging clothes</span><span class="reps"><b class="n">0</b> reps</span></span>
+      </div>
+      <div class="card ADL" data-clip="wipe" data-cls="ADL" data-label="Wiping a window">
+        <span class="fig"></span>
+        <canvas class="trace" aria-hidden="true"></canvas>
+        <span class="row"><span class="name">Wiping a window</span><span class="reps"><b class="n">0</b> reps</span></span>
+      </div>
+      </div>
+    </div>
+  </div>
+  <p class="under"><button class="play" data-play>Pause</button> The lines under each figure are the simulated acceleration of the gold watch (<span class="axis" style="--c:var(--ax)">ax</span> <span class="axis" style="--c:var(--ay)">ay</span> <span class="axis" style="--c:var(--az)">az</span>): the movement of the wrist, gravity and a little noise. Each bar fills when a repetition is completed.</p>
+</section>
+
+<main class="wrap">
+
+<section id="datasets">
+  <h2>Explore the datasets</h2>
+  <p class="sub">Scroll or drag the wheel. The dataset in the middle is described below. All 26 are here, including those whose files cannot be redistributed.</p>
+  <div class="controls">
+    <select id="cls" aria-label="Class">
+      <option value="">All classes</option>
+      <option value="Fitness">ODRA-Fitness</option>
+      <option value="Rehab">ODRA-Rehab</option>
+      <option value="ADL">ODRA-ADL</option>
+    </select>
+    <select id="pop" aria-label="Population">
+      <option value="">All populations</option>
+      <option value="unimpaired">ODRA-Unimpaired</option>
+      <option value="impaired">ODRA-Impaired</option>
+    </select>
+    <select id="tier" aria-label="Availability">
+      <option value="">All availability</option>
+      <option value="included">Included in the download</option>
+      <option value="permission">Shared with the authors' permission</option>
+      <option value="script">Rebuild script provided</option>
+      <option value="prohibited">License forbids resharing</option>
+    </select>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+  <div class="slot" id="wheel">
+    <div class="line heads" id="heads"></div>
+    <div class="window">
+      <div class="payline" aria-hidden="true"></div>
+      <div class="reel" role="listbox" tabindex="0" aria-label="Datasets. Use the up and down arrow keys."></div>
+    </div>
+    <div class="handle"><button data-up aria-label="Previous dataset">▲</button><button data-down aria-label="Next dataset">▼</button></div>
+  </div>
+  <div id="detail"></div>
+</section>
+
+<section id="findings">
+  <h2>Main findings</h2>
+  <div class="totals" id="totals"></div>
+  <h3>Share of each class</h3>
+  <div id="shares"></div>
+</section>
+
+<section id="recordings">
+  <h2>Three recordings from ODRA</h2>
+  <p class="sub">Real recordings with a known number of repetitions. The dotted lines are the peaks found in the signal, one for each annotated repetition.</p>
+  <div class="panel" id="real">
+    <div class="tabs" role="group" aria-label="Recording"><button data-real="0" class="Fitness">Fitness</button><button data-real="1" class="Rehab">Rehabilitation</button><button data-real="2" class="ADL">Daily living</button></div>
+    <canvas role="img" aria-label="Recorded acceleration along x, y and z with each repetition numbered"></canvas>
+    <p class="cap"></p>
+  </div>
+  <p class="more" id="more"></p>
+</section>
+
+<section id="rehab" class="Rehab">
+  <h2>RehabSimUCI, our own dataset</h2>
+  <p class="sub">The one dataset in ODRA that we recorded ourselves. Twenty healthy young adults wore a smartwatch on the dominant wrist and did twelve seated arm exercises used in rehabilitation. Select one to see a real signal.</p>
+  <canvas class="gl" aria-hidden="true"></canvas>
+  <h3>Arm tasks <span>guided on a screen with FitMi pucks, which also counted the repetitions</span></h3>
+  <div class="tasks">
+    <button class="task" data-task="a2" aria-pressed="false"><span class="fig"></span><span class="tname"><b>A2</b> Reach to target 1</span></button>
+    <button class="task" data-task="a4" aria-pressed="false"><span class="fig"></span><span class="tname"><b>A4</b> Reach to target 2</span></button>
+    <button class="task" data-task="a6" aria-pressed="false"><span class="fig"></span><span class="tname"><b>A6</b> Wrist supination</span></button>
+    <button class="task" data-task="a7" aria-pressed="false"><span class="fig"></span><span class="tname"><b>A7</b> Bicep curl</span></button>
+    <button class="task" data-task="a9" aria-pressed="false"><span class="fig"></span><span class="tname"><b>A9</b> Shoulder abduction</span></button>
+    <button class="task" data-task="a10" aria-pressed="false"><span class="fig"></span><span class="tname"><b>A10</b> Shoulder rotation</span></button>
+  </div>
+  <h3>Clinical exercises <span>chosen with a physical therapist and counted by the experimenter</span></h3>
+  <div class="tasks">
+    <button class="task" data-task="c1" aria-pressed="false"><span class="fig"></span><span class="tname"><b>C1</b> Shoulder shrug</span></button>
+    <button class="task" data-task="c2" aria-pressed="false"><span class="fig"></span><span class="tname"><b>C2</b> Shoulder scaption</span></button>
+    <button class="task" data-task="c3" aria-pressed="false"><span class="fig"></span><span class="tname"><b>C3</b> Shoulder abduction and adduction</span></button>
+    <button class="task" data-task="c4" aria-pressed="false"><span class="fig"></span><span class="tname"><b>C4</b> Wrist extension</span></button>
+    <button class="task" data-task="c5" aria-pressed="false"><span class="fig"></span><span class="tname"><b>C5</b> Overhead elbow extension</span></button>
+    <button class="task" data-task="c6" aria-pressed="false"><span class="fig"></span><span class="tname"><b>C6</b> Triceps extension</span></button>
+  </div>
+  <div class="tell">
+    <span class="fig"></span>
+    <div>
+      <h3></h3>
+      <p class="how"></p>
+      <canvas role="img" aria-label="Recorded acceleration of four repetitions along x, y and z"></canvas>
+      <p class="cap"></p>
+      <div class="facts grid"></div>
+    </div>
+  </div>
+  <p class="under"><button class="play" data-play>Pause</button> The figures are drawings, timed to real recordings. Four hand tasks were also recorded, but they are not released because the wrist barely moves in them.</p>
+</section>
+
+<section id="cite">
+  <h2>Cite</h2>
 <div class="notice">
-  <strong>ODRA is a harmonisation of datasets published by other research groups. It is not our data.</strong>
-  Twenty-four of the twenty-five datasets here were collected and released by other people and remain
+  <strong>ODRA is a harmonization of datasets published by other research groups. It is not our data.</strong>
+  Twenty-five of the twenty-six datasets here were collected and released by other people and remain
   their work; only <em>RehabSimUCI</em> is introduced with this work. Cite the original authors of any
-  dataset you use — every DOI is linked below. If the harmonisation itself was useful, please also cite
+  dataset you use: every DOI is linked above. If the harmonization itself was useful, please also cite
   this work.
 </div>
-
-<div class="totals" id="totals"></div>
-
-<div class="controls">
-  <select id="pick"></select>
-  <select id="cls">
-    <option value="">All classes</option>
-    <option value="Fitness">ODRA-Fitness</option>
-    <option value="Rehab">ODRA-Rehab</option>
-    <option value="ADL">ODRA-ADL</option>
-  </select>
-  <select id="pop">
-    <option value="">All populations</option>
-    <option value="unimpaired">ODRA-Unimpaired</option>
-    <option value="impaired">ODRA-Impaired</option>
-  </select>
-  <select id="tier">
-    <option value="">All availability</option>
-    <option value="included">Included in the download</option>
-    <option value="script">Rebuild script provided</option>
-    <option value="prohibited">Licence forbids resharing</option>
-  </select>
-</div>
-
-<div id="detail"></div>
-
-<div class="panel">
-  <div class="head"><h2>All datasets</h2></div>
-  <p class="meta">Click a column heading to sort. Every dataset is included in the statistics,
-  including those whose files cannot be redistributed.</p>
-  <div class="scroll"><table id="all"><thead></thead><tbody></tbody></table></div>
-</div>
+  <pre id="bib"></pre>
+</section>
 
 <footer>
-  Generated from <code>site/summary.json</code>, which carries statistics only and never signal
-  samples. Code and full cleaning documentation:
-  <a href="https://github.com/gcornella/ODRA-Harmonization">ODRA-Harmonization</a>.
+  Statistics come from <code>site/summary.json</code>. The recorded signals are from datasets with a CC BY 4.0 license.
+  Code and full cleaning documentation: <a href="https://github.com/gcornella/ODRA-Harmonization">ODRA-Harmonization</a>.
+  Body model: <a href="https://github.com/facebookresearch/MHR">MHR</a>, Meta, Apache 2.0. 3D drawing: <a href="https://threejs.org">three.js</a>, MIT.
   <span id="stamp"></span>
 </footer>
 
-</div>
+</main>
 
+<script src="links.js"></script>
 <!-- Loaded as a script, not fetched, so the page also works opened straight from disk. -->
 <script src="summary.js"></script>
+<script src="wheel.js"></script>
+<script src="page.js"></script>
 <script>
 const F = {
-  int: n => n === null || n === undefined ? "—" : n.toLocaleString("en-GB"),
+  int: n => n === null || n === undefined ? "—" : n.toLocaleString("en-US"),
   num: (n, d = 2) => n === null || n === undefined ? "—" : n.toFixed(d),
 };
 const TIER = {
   included: "included in the download",
+  permission: "shared with the authors' permission",
   script: "rebuild script provided",
-  prohibited: "licence forbids resharing",
+  prohibited: "license forbids resharing",
 };
 let DB = null;
 
+let wheel;
+
 function init(){
   document.getElementById("stamp").textContent = DB.generated ? "Data generated " + DB.generated + "." : "";
-  renderTotals();
-  fillPicker();
-  renderAll();
-  document.getElementById("pick").addEventListener("change", renderDetail);
-  // Every filter also refreshes the detail panel: narrowing the list must not leave a
-  // dataset on screen that the filter has just excluded.
-  const refilter = () => { fillPicker(); renderAll(); renderDetail(); };
-  ["cls", "tier", "pop"].forEach(id =>
-    document.getElementById(id).addEventListener("change", refilter));
-  renderDetail();
+  wheel = ODRA_WHEEL(document.getElementById("wheel"), { row: d => COLS.map(c => `<span class="${c[3] || ""}">${c[2](d)}</span>`).join(""), onSelect: renderDetail,
+    onCount: n => { document.getElementById("count").textContent = n + (n === 1 ? " dataset" : " datasets"); } });
+  ["cls", "tier", "pop"].forEach(id => document.getElementById(id).addEventListener("change", fillWheel));
+  fillWheel();
 }
 
 function filtered(){
@@ -155,38 +380,7 @@ function filtered(){
     (!p || d.population === p));
 }
 
-function renderTotals(){
-  const d = DB.datasets;
-  const sum = k => d.reduce((a, x) => a + (x[k] || 0), 0);
-  const cells = [
-    ["Datasets", d.length],
-    ["Participants", sum("participants")],
-    ["Distinct tasks", sum("tasks")],
-    ["Repetitions", sum("repetitions")],
-    ["Hours of signal", Math.round(sum("hours"))],
-  ];
-  const imp = d.filter(x => x.population === "impaired");
-  const impN = imp.reduce((a, x) => a + (x.participants || 0), 0);
-  const impR = imp.reduce((a, x) => a + (x.repetitions || 0), 0);
-  cells.push(["Impaired participants",
-              impN + " of " + sum("participants")]);
-  cells.push(["Impaired repetitions",
-              (100 * impR / sum("repetitions")).toFixed(1) + "%"]);
-  document.getElementById("totals").innerHTML = cells.map(
-    ([k, v]) => `<div class="tot"><b>${typeof v === "number" ? F.int(v) : v}</b>` +
-                `<span>${k}</span></div>`).join("");
-}
-
-function fillPicker(){
-  const sel = document.getElementById("pick"), keep = sel.value;
-  sel.innerHTML = filtered().map(d =>
-    `<option value="${d.key}">${d.display.replace(/[“”]/g, "")} (${d.year})</option>`).join("");
-  if ([...sel.options].some(o => o.value === keep)) sel.value = keep;
-}
-
-function renderDetail(){
-  const key = document.getElementById("pick").value;
-  const d = DB.datasets.find(x => x.key === key);
+function renderDetail(d){
   const box = document.getElementById("detail");
   if (!d){ box.innerHTML = '<div class="panel">No dataset matches these filters.</div>'; return; }
 
@@ -203,9 +397,10 @@ function renderDetail(){
     ["Quality index", F.num(d.quality_index, 3)],
   ];
 
-  const rows = (d.task_table || []).map(t => {
+  const list = d.task_table || [], LIMIT = 20;   // longer task lists open with a button
+  const rows = list.map((t, i) => {
     const w = Math.max(2, Math.round((t.quality_index || 0) * 70));
-    return `<tr><td>${t.task}</td><td>${F.int(t.entries)}</td><td>${F.int(t.repetitions)}</td>
+    return `<tr${i < LIMIT ? "" : ' class="extra"'}><td>${t.task}</td><td>${F.int(t.entries)}</td><td>${F.int(t.repetitions)}</td>
       <td>${F.num(t.median_cadence_s)}</td><td>${F.num(t.median_amplitude)}</td>
       <td>${F.num(t.median_periodicity, 3)}</td>
       <td><span class="bar" style="width:${w}px"></span>${F.num(t.quality_index, 3)}</td></tr>`;
@@ -216,8 +411,11 @@ function renderDetail(){
     caveats.push("Stream keys here are recordings or sessions, not people. The participant "
       + "count comes from the dataset's documentation, so subject-wise splits cannot be made "
       + "from the files alone.");
-  if (d.redistribution !== "included")
-    caveats.push("This dataset is not redistributed: " + d.licence + ". Download the original "
+  if (d.redistribution === "permission")
+    caveats.push("This dataset has no open license that covers this copy. Its authors agreed in "
+      + "writing that ODRA may share it, under the conditions listed in the download.");
+  if (!["included", "permission"].includes(d.redistribution))
+    caveats.push("This dataset is not redistributed: " + d.license + ". Download the original "
       + "and rebuild it with <code>processing/build/</code>; the result is byte-identical to "
       + "the file used for these statistics.");
   if (d.channels && !d.channels.includes("ax"))
@@ -226,14 +424,14 @@ function renderDetail(){
   if (d.introduced_here)
     caveats.push("This is the one dataset introduced with this work.");
 
-  box.innerHTML = `<div class="panel">
+  box.innerHTML = `<div class="panel in ${d.odra_class}">
     <div class="head">
-      <h2>${d.display.replace(/[“”]/g, "")}</h2>
+      <h3>${title(d)}</h3>
       <span class="pill ${d.odra_class}">ODRA-${d.odra_class}</span>
       <span class="tier">${TIER[d.redistribution]}</span>
       <span class="pop ${d.population}">ODRA-${d.population.charAt(0).toUpperCase() + d.population.slice(1)}</span>
     </div>
-    <p class="meta">${d.year} · ${d.licence} · ${doi}
+    <p class="meta">${d.year} · ${d.license} · ${doi}
       ${d.fs_gyro_hz ? " · gyroscope at " + d.fs_gyro_hz + " Hz" : ""}
       · channels ${d.channels.join(", ")}${d.condition ? " · participants: " + d.condition : ""}</p>
     <div class="grid">${cells.map(([k, v]) =>
@@ -242,49 +440,49 @@ function renderDetail(){
       <th>Task</th><th>Entries</th><th>Reps</th><th>s/rep</th>
       <th>Amplitude</th><th>Periodicity</th><th>Quality</th>
     </tr></thead><tbody>${rows}</tbody></table></div>
+    ${list.length > LIMIT ? `<button class="full-list" aria-expanded="false">Show full list (${list.length} rows)</button>` : ""}
     ${caveats.length ? `<div class="caveat">${caveats.join("<br>")}</div>` : ""}
   </div>`;
+  const more = box.querySelector(".full-list");
+  if (more) more.addEventListener("click", () => {
+    const open = box.querySelector(".panel").classList.toggle("all");
+    more.setAttribute("aria-expanded", open);
+    more.textContent = open ? `Show only ${LIMIT} rows` : `Show full list (${list.length} rows)`;
+    if (!open) more.scrollIntoView({ block: "center" });
+  });
 }
 
+// The columns of the wheel: field, name, how it is written, class ("wide" columns hide on phones).
 let sortKey = "year", sortDir = 1;
+const title = d => d.display.replace(/[“”]/g, "");
 const COLS = [
-  ["display", "Dataset"], ["year", "Year"], ["odra_class", "Class"],
-  ["population", "Population"],
-  ["participants", "N"], ["tasks", "Tasks"], ["repetitions", "Reps"],
-  ["hours", "Hours"], ["median_cadence_s", "s/rep"], ["quality_index", "Quality"],
-  ["redistribution", "Data"],
+  ["display", "Dataset", d => (title(d).length > 15 ? `<b class="long">${title(d)}</b>` : title(d)) + (d.introduced_here ? " ★" : ""), "name"],
+  ["year", "Year", d => d.year, "wide"],
+  ["odra_class", "Class", d => `<i class="pill ${d.odra_class}"><u>${d.odra_class}</u></i>`, "kind"],
+  ["population", "Population", d => d.population, "wide far"],
+  ["participants", "People", d => F.int(d.participants)],
+  ["tasks", "Tasks", d => F.int(d.tasks), "wide"],
+  ["repetitions", "Reps", d => F.int(d.repetitions)],
+  ["hours", "Hours", d => F.num(d.hours, 1), "wide far"],
+  ["median_cadence_s", "s/rep", d => F.num(d.median_cadence_s), "wide far"],
+  ["quality_index", "Quality", d => F.num(d.quality_index), "wide"],
 ];
 
-function renderAll(){
-  const t = document.getElementById("all");
-  t.querySelector("thead").innerHTML = "<tr>" + COLS.map(
-    ([k, label]) => `<th data-k="${k}">${label}</th>`).join("") + "</tr>";
-  t.querySelectorAll("th").forEach(th => th.addEventListener("click", () => {
-    const k = th.dataset.k;
-    sortDir = (k === sortKey) ? -sortDir : 1;
-    sortKey = k;
-    renderAll();
+function fillWheel(){
+  const heads = document.getElementById("heads");
+  heads.innerHTML = COLS.map(([k, name,, c]) => `<button class="${c || ""}" data-k="${k}" aria-label="Sort by ${name}">${name}<small>${k === sortKey ? (sortDir > 0 ? "▲" : "▼") : ""}</small></button>`).join("");
+  heads.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+    sortDir = b.dataset.k === sortKey ? -sortDir : 1; sortKey = b.dataset.k; fillWheel();
+    heads.querySelector(`[data-k=${sortKey}]`).focus();
   }));
-
-  const rows = filtered().slice().sort((a, b) => {
+  wheel.set(filtered().sort((a, b) => {
     const x = a[sortKey], y = b[sortKey];
-    if (typeof x === "string") return sortDir * x.localeCompare(y);
-    return sortDir * ((x || 0) - (y || 0));
-  });
-
-  t.querySelector("tbody").innerHTML = rows.map(d => `<tr>
-    <td>${d.display.replace(/[“”]/g, "")}${d.introduced_here ? " ★" : ""}</td>
-    <td>${d.year}</td>
-    <td><span class="pill ${d.odra_class}">${d.odra_class}</span></td>
-    <td><span class="pop ${d.population}">${d.population}</span></td>
-    <td>${F.int(d.participants)}</td><td>${F.int(d.tasks)}</td>
-    <td>${F.int(d.repetitions)}</td><td>${F.num(d.hours, 1)}</td>
-    <td>${F.num(d.median_cadence_s)}</td><td>${F.num(d.quality_index, 3)}</td>
-    <td><span class="tier">${d.redistribution}</span></td>
-  </tr>`).join("");
+    return sortDir * (typeof x === "string" ? x.localeCompare(y) : (x || 0) - (y || 0));
+  }));
 }
+
 // Bootstrap last: summary.js defines ODRA_SUMMARY synchronously, so init() must not run
-// until every const in this script has been initialised.
+// until every const in this script has been initialized.
 if (window.ODRA_SUMMARY) {
   DB = window.ODRA_SUMMARY;
   init();
@@ -298,5 +496,7 @@ if (window.ODRA_SUMMARY) {
     });
 }
 </script>
+<script src="figures-data.js"></script>
+<script src="figures.js"></script>
 </body>
 </html>

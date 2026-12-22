@@ -1,51 +1,52 @@
 ODRA dataset characteristics
-25 datasets described, 13883 entries, 241,537 repetitions
+26 datasets described, 13882 entries, 242,379 repetitions
 
-ODRA is a harmonisation of datasets published by other groups; only RehabSimUCI is introduced with this work.
+ODRA is a harmonization of datasets published by other groups; only RehabSimUCI is introduced with this work.
 
 
 PER POPULATION
 ==============
 population  datasets  participants  tasks  entries  repetitions   hours  median_cadence_s  median_p2p  median_periodicity  quality_index
   impaired         2            33     24      574         2119   1.918             3.017       5.758               0.358          0.491
-unimpaired        23           536    350    13309       201475 127.047             2.174       7.083               0.574          0.648
+unimpaired        24           539    350    13308       202151 128.045             2.218       6.783               0.606          0.649
 
 
 PER CLASS
 =========
 odra_class  datasets  participants  tasks  task_keys  entries  repetitions  hours  median_cadence_s  median_p2p  median_periodicity  quality_index
-       ADL         5           111     81         81     2503        74055 32.956             1.718       6.568               0.414          0.516
-   Fitness        13           325    226        361     9900       108884 81.759             2.346       8.963               0.622          0.668
-     Rehab         7           133     67         83     1480        20655 14.250             2.239       5.141               0.543          0.572
+       ADL         5           110     81         81     2491        73500 32.760             1.718       6.568               0.414          0.516
+   Fitness        14           329    227        364     9926       110265 83.263             2.389       7.723               0.619          0.663
+     Rehab         7           133     66         80     1465        20505 13.940             2.239       5.141               0.543          0.572
 
 
 PER DATASET
 ===========
                 dataset  year odra_class population                       condition redistribution   fs_hz  participants  participants_from_streams  streams  task_keys  tasks  entries  repetitions  repetitions_stored  hours  median_cadence_s  median_amplitude  median_p2p  median_periodicity  median_snr_db  quality_index
-               CaRa-ADL  2025        ADL unimpaired                                         script 100.000            10                       True       42         24     24      820        19460               19460  8.979             1.718             2.026       6.288               0.477         -1.245          0.516
-                DWC-ADL  2024        ADL unimpaired                                         script 100.000            34                       True       34         26     26      732        29506               29506 14.340             1.706             2.652       7.683               0.414         -1.168          0.497
-              HGAG-DATA  2025        ADL unimpaired                                       included 200.000            43                       True       43         11     11      473        23648               23648  8.211             1.250             2.033       5.864               0.771         -1.826          0.693
+               CaRa-ADL  2025        ADL unimpaired                                       included 100.000            10                       True       42         24     24      819        19455               19455  8.974             1.718             2.026       6.282               0.476         -1.244          0.516
+                DWC-ADL  2024        ADL unimpaired                                     permission 100.000            34                       True       34         26     26      732        29506               29506 14.340             1.706             2.652       7.683               0.414         -1.168          0.497
+              HGAG-DATA  2025        ADL unimpaired                                       included 200.000            42                       True       42         11     11      462        23098               23098  8.020             1.250             2.033       5.872               0.776         -1.825          0.695
             uLimb-UZH-C  2021        ADL unimpaired                                       included  60.000             5                       True       10         10     10      100          302                 302  0.253             2.881             2.567       7.323               0.394          4.016          0.512
         uLimb-UZH-alpha  2021        ADL   impaired chronic post-stroke hemiparesis       included  60.000            19                       True       38         10     10      378         1139                1139  1.173             3.631             2.246       6.568               0.406          3.944          0.530
              BodyWeight  2017    Fitness unimpaired                                         script  40.000            23                       True      138          6      6      820         7473               14946 10.337             2.174             1.743       5.643               0.622          1.290          0.609
-           CaRa-Fitness  2025    Fitness unimpaired                                         script 100.000            10                       True       41         11     11      358         6321                6321  4.620             2.431             5.828      17.456               0.498         -2.884          0.503
-               CrossFit  2019    Fitness unimpaired                                         script 100.000            54                      False      446         10     10      446         5461                5461  4.085             2.834             4.492      13.876               0.730          0.204          0.707
-            DWC-Fitness  2024    Fitness unimpaired                                         script 100.000            37                       True       37         11     11      285         8671                8671  5.464             2.106             6.340      19.996               0.549         -0.595          0.565
+           CaRa-Fitness  2025    Fitness unimpaired                                       included 100.000            10                       True       41         11     11      358         6321                6321  4.620             2.431             5.828      17.456               0.498         -2.884          0.503
+               CrossFit  2019    Fitness unimpaired                                     permission 100.000            54                      False      446         10     10      446         5461                5461  4.085             2.834             4.492      13.876               0.730          0.204          0.707
+            DWC-Fitness  2024    Fitness unimpaired                                     permission 100.000            37                       True       37         11     11      285         8671                8671  5.464             2.106             6.340      19.996               0.549         -0.595          0.565
              GymRep-IMU  2025    Fitness unimpaired                                       included 100.000             1                       True       26         21     21      164         1896                1896  3.592             6.194             0.145       0.354               0.195         -0.668          0.350
-IMU-Exercise-Prediction  2024    Fitness unimpaired                                       included 100.000            19                       True       46         37     37     1394         3212                6424  1.850             1.131             7.694      23.991               0.462          5.739          0.648
+ IMU-EMG-RPE-Estimation  2025    Fitness unimpaired                                       included 370.370             5                       True       36          3      1       65          925                 925  0.772             3.192             0.144       0.450               0.615          2.951          0.648
+IMU-Exercise-Prediction  2024    Fitness unimpaired                                       included 100.000            19                       True       46         36     36     1358         3194                6388  1.831             1.107             8.356      26.262               0.466          5.843          0.651
                 MHEALTH  2014    Fitness unimpaired                                       included  50.000            10                       True       10          4      4       40          800                 800  0.541             2.790             2.910       9.640               0.764          6.021          0.761
-                 MM-Fit  2020    Fitness unimpaired                                         script 100.000            10                      False       42          9      9      366         5238               10476  6.293             2.088             2.078       7.056               0.690          3.340          0.725
-                 MyoGym  2017    Fitness unimpaired                                         script  50.000            10                       True       10         30     30      300         3000                3000  2.568             2.943             0.143       0.438               0.629          0.881          0.668
-               REALDISP  2014    Fitness unimpaired                                       included  50.000            17                       True      102        162     27     2346        21860               43720 13.928             1.096             4.637      14.413               0.780          8.062          0.794
+                 MM-Fit  2020    Fitness unimpaired                                     permission 100.000            10                      False       42         10     10      408         5862               11724  7.306             2.196             1.928       6.482               0.700          3.652          0.731
+                 MyoGym  2017    Fitness unimpaired                                     permission  50.000            10                       True       10         30     30      300         3000                3000  2.568             2.943             0.143       0.438               0.629          0.881          0.668
+               REALDISP  2014    Fitness unimpaired                                       included  50.000            17                       True      102        162     27     2322        21860               43280 13.774             1.096             4.694      14.501               0.782          8.103          0.795
                 RecoFit  2018    Fitness unimpaired                                       included  50.000            94                       True       94         35     35      948        20654               20654 13.795             2.346             0.195       0.626               0.689          3.481          0.725
-              SmartLift  2023    Fitness unimpaired                                         script  12.500             5                       True       19         10     10       78          560                 560  0.411             2.720             0.183       0.629               0.574          3.569          0.704
+              SmartLift  2023    Fitness unimpaired                                         script  12.500             4                       True       15         10     10       57          410                 410  0.301             2.848             0.185       0.629               0.596          3.820          0.704
                   uLift  2024    Fitness unimpaired                                         script  60.000            35                       True      160         15     15     2355        23738               23738 14.275             2.093             2.772       8.963               0.508          4.494          0.658
-              DWC-Rehab  2024      Rehab unimpaired                                         script 100.000            31                       True       31          5      5      140         4035                4035  2.650             2.128             4.334      14.066               0.543          2.097          0.566
+              DWC-Rehab  2024      Rehab unimpaired                                     permission 100.000            31                       True       31          5      5      140         4035                4035  2.650             2.128             4.334      14.066               0.543          2.097          0.566
           JU-IMU-ROM-ND  2023      Rehab unimpaired                                     prohibited  80.000            27                       True       27         14     14      378         1890                1890  1.280             2.239             1.559       5.141               0.397          1.646          0.572
       JU-IMU-ROM-Stroke  2023      Rehab   impaired              hemiparetic stroke     prohibited  80.000            14                       True       14         14     14      196          980                 980  0.745             2.404             1.570       4.949               0.309         -1.195          0.452
-            PTExercises  2022      Rehab unimpaired                                       included  25.000             5                       True        5         24      8      120         1200                1200  2.448             6.028             0.880       2.993               0.614        -11.111          0.439
+            PTExercises  2022      Rehab unimpaired                                       included  25.000             5                       True        5         21      7      105         1050                1050  2.138             6.024             1.239       3.638               0.647         -9.866          0.458
             RehabSimUCI  2026      Rehab unimpaired                                       included  50.000            20                       True       20         12     12      238         6310                6310  2.884             1.768             2.135       7.083               0.688          1.266          0.662
-                   SPAR  2018      Rehab unimpaired                                     prohibited  50.000            20                       True       40          7      7      280         5600                5600  3.385             2.100             0.141       0.459               0.664          5.712          0.743
+                   SPAR  2018      Rehab unimpaired                                     permission  50.000            20                       True       40          7      7      280         5600                5600  3.385             2.100             0.141       0.459               0.664          5.712          0.743
                  VIDIMU  2023      Rehab unimpaired                                       included  50.000            16                       True       32          7      7      128          640                 800  0.859             4.452            14.780      44.595               0.441          3.799          0.589
 
 
@@ -55,12 +56,12 @@ RANKINGS, ALL DATASETS
   Most participants
     1. RecoFit                    94
     2. CrossFit                   54
-    3. HGAG-DATA                  43
+    3. HGAG-DATA                  42
     4. DWC-Fitness                37
     5. uLift                      35
 
   Most distinct tasks
-    1. IMU-Exercise-Prediction    37
+    1. IMU-Exercise-Prediction    36
     2. RecoFit                    35
     3. MyoGym                     30
     4. REALDISP                   27
@@ -69,34 +70,34 @@ RANKINGS, ALL DATASETS
   Most repetitions
     1. DWC-ADL                    29,506
     2. uLift                      23,738
-    3. HGAG-DATA                  23,648
+    3. HGAG-DATA                  23,098
     4. REALDISP                   21,860
     5. RecoFit                    20,654
 
   Most hours of signal
     1. DWC-ADL                    14.340
     2. uLift                      14.275
-    3. REALDISP                   13.928
-    4. RecoFit                    13.795
+    3. RecoFit                    13.795
+    4. REALDISP                   13.774
     5. BodyWeight                 10.337
 
   Best data quality index
-    1. REALDISP                   0.794
+    1. REALDISP                   0.795
     2. MHEALTH                    0.761
     3. SPAR                       0.743
-    4. MM-Fit                     0.725
+    4. MM-Fit                     0.731
     5. RecoFit                    0.725
 
   Most repeatable signal
-    1. REALDISP                   0.780
-    2. HGAG-DATA                  0.771
+    1. REALDISP                   0.782
+    2. HGAG-DATA                  0.776
     3. MHEALTH                    0.764
     4. CrossFit                   0.730
-    5. MM-Fit                     0.690
+    5. MM-Fit                     0.700
 
   Fastest cadence
     1. REALDISP                   1.096
-    2. IMU-Exercise-Prediction    1.131
+    2. IMU-Exercise-Prediction    1.107
     3. HGAG-DATA                  1.250
     4. DWC-ADL                    1.706
     5. CaRa-ADL                   1.718
@@ -113,7 +114,7 @@ RANKINGS, ODRA-Fitness
     5. BodyWeight                 23
 
   Most distinct tasks
-    1. IMU-Exercise-Prediction    37
+    1. IMU-Exercise-Prediction    36
     2. RecoFit                    35
     3. MyoGym                     30
     4. REALDISP                   27
@@ -128,31 +129,31 @@ RANKINGS, ODRA-Fitness
 
   Most hours of signal
     1. uLift                      14.275
-    2. REALDISP                   13.928
-    3. RecoFit                    13.795
+    2. RecoFit                    13.795
+    3. REALDISP                   13.774
     4. BodyWeight                 10.337
-    5. MM-Fit                     6.293
+    5. MM-Fit                     7.306
 
   Best data quality index
-    1. REALDISP                   0.794
+    1. REALDISP                   0.795
     2. MHEALTH                    0.761
-    3. MM-Fit                     0.725
+    3. MM-Fit                     0.731
     4. RecoFit                    0.725
     5. CrossFit                   0.707
 
   Most repeatable signal
-    1. REALDISP                   0.780
+    1. REALDISP                   0.782
     2. MHEALTH                    0.764
     3. CrossFit                   0.730
-    4. MM-Fit                     0.690
+    4. MM-Fit                     0.700
     5. RecoFit                    0.689
 
   Fastest cadence
     1. REALDISP                   1.096
-    2. IMU-Exercise-Prediction    1.131
-    3. MM-Fit                     2.088
-    4. uLift                      2.093
-    5. DWC-Fitness                2.106
+    2. IMU-Exercise-Prediction    1.107
+    3. uLift                      2.093
+    4. DWC-Fitness                2.106
+    5. BodyWeight                 2.174
 
 
 RANKINGS, ODRA-Rehab
@@ -169,21 +170,21 @@ RANKINGS, ODRA-Rehab
     1. JU-IMU-ROM-ND              14
     2. JU-IMU-ROM-Stroke          14
     3. RehabSimUCI                12
-    4. PTExercises                8
-    5. SPAR                       7
+    4. SPAR                       7
+    5. PTExercises                7
 
   Most repetitions
     1. RehabSimUCI                6,310
     2. SPAR                       5,600
     3. DWC-Rehab                  4,035
     4. JU-IMU-ROM-ND              1,890
-    5. PTExercises                1,200
+    5. PTExercises                1,050
 
   Most hours of signal
     1. SPAR                       3.385
     2. RehabSimUCI                2.884
     3. DWC-Rehab                  2.650
-    4. PTExercises                2.448
+    4. PTExercises                2.138
     5. JU-IMU-ROM-ND              1.280
 
   Best data quality index
@@ -196,7 +197,7 @@ RANKINGS, ODRA-Rehab
   Most repeatable signal
     1. RehabSimUCI                0.688
     2. SPAR                       0.664
-    3. PTExercises                0.614
+    3. PTExercises                0.647
     4. DWC-Rehab                  0.543
     5. VIDIMU                     0.441
 
@@ -212,7 +213,7 @@ RANKINGS, ODRA-ADL
 ===================
 
   Most participants
-    1. HGAG-DATA                  43
+    1. HGAG-DATA                  42
     2. DWC-ADL                    34
     3. uLimb-UZH-alpha            19
     4. CaRa-ADL                   10
@@ -227,28 +228,28 @@ RANKINGS, ODRA-ADL
 
   Most repetitions
     1. DWC-ADL                    29,506
-    2. HGAG-DATA                  23,648
-    3. CaRa-ADL                   19,460
+    2. HGAG-DATA                  23,098
+    3. CaRa-ADL                   19,455
     4. uLimb-UZH-alpha            1,139
     5. uLimb-UZH-C                302
 
   Most hours of signal
     1. DWC-ADL                    14.340
-    2. CaRa-ADL                   8.979
-    3. HGAG-DATA                  8.211
+    2. CaRa-ADL                   8.974
+    3. HGAG-DATA                  8.020
     4. uLimb-UZH-alpha            1.173
     5. uLimb-UZH-C                0.253
 
   Best data quality index
-    1. HGAG-DATA                  0.693
+    1. HGAG-DATA                  0.695
     2. uLimb-UZH-alpha            0.530
     3. CaRa-ADL                   0.516
     4. uLimb-UZH-C                0.512
     5. DWC-ADL                    0.497
 
   Most repeatable signal
-    1. HGAG-DATA                  0.771
-    2. CaRa-ADL                   0.477
+    1. HGAG-DATA                  0.776
+    2. CaRa-ADL                   0.476
     3. DWC-ADL                    0.414
     4. uLimb-UZH-alpha            0.406
     5. uLimb-UZH-C                0.394

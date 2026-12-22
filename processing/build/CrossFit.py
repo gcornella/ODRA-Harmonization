@@ -1,9 +1,9 @@
 """Rebuild the ODRA pair for CrossFit.
 
-The CrossFit release carries no licence file, so rights to redistribute a reformatted copy
-were never granted. Download the original yourself and run this script.
+The CrossFit release carries no license file. Its authors agreed in writing that ODRA may
+include this pair. This script reproduces it exactly.
 
-    Source: https://drive.google.com/drive/folders/16nTxPOIrvc_9mST9FaizMYjh2fhdrtHc
+    Source: https://drive.google.com/drive/folders/16nTxPOIrvc_9mST9FaizMYjh2fhdrt_X
             (the Sensors_CrossFit_HAR_RepCounting archive)
     Needs:  <source>/HAR_Crossfit_Sensors_Data/data/constrained_workout/preprocessed_numpy_data/
                 np_exercise_data/<Exercise>/<Exercise>_<id>.npy
@@ -81,7 +81,7 @@ def main():
                 dropped += 1
                 continue
             arr = np.load(os.path.join(folder, fname))
-            stream = "Subject %s" % m.group("recording")
+            stream = "Recording %s" % m.group("recording")
             n = counts.get((m.group("exercise"), m.group("recording")), 0)
             data.setdefault(stream, {})[exercise] = {
                 name: arr[row].tolist() for name, row in zip(CHANNELS, WRIST_ROWS)}

@@ -1,6 +1,6 @@
 """Render every figure the paper needs and save them as PNGs, without opening a window.
 
-Runs the visualiser's plotting over a representative entry of each dataset and writes the
+Runs the visualizer's plotting over a representative entry of each dataset and writes the
 results to results/figures/, so the figures can be inspected or pasted into a document
 without anyone running an interactive session.
 
@@ -28,7 +28,7 @@ from odra import io, metadata
 from odra.io import axes, load
 
 FIGURES = os.path.join(metadata.ROOT, "results", "figures", "signals")
-COLOURS = {"Fitness": "#3f6fb5", "Rehab": "#c05b4d", "ADL": "#5c9e6a"}
+COLORS = {"Fitness": "#3f6fb5", "Rehab": "#c05b4d", "ADL": "#5c9e6a"}
 
 
 def representative(data, reps):
@@ -65,7 +65,7 @@ def plot_one(key, ax_top, ax_bottom=None, seconds=25.0):
     ax_top.legend(loc="upper right", ncol=3, fontsize=7, framealpha=.85)
     ax_top.grid(alpha=.25)
     ax_top.tick_params(labelsize=7)
-    ax_top.set_xlabel("time (s)  ·  %g Hz  ·  %s reps labelled"
+    ax_top.set_xlabel("time (s)  ·  %g Hz  ·  %s reps labeled"
                       % (fs, reps[stream][task]), fontsize=8)
     for spine in ("top", "right"):
         ax_top.spines[spine].set_visible(False)
@@ -110,7 +110,7 @@ def main():
                 for line in ax.get_lines():
                     line.set_alpha(.9)
                 ax.set_facecolor("none")
-                ax.title.set_color(COLOURS[cls])
+                ax.title.set_color(COLORS[cls])
             except Exception as exc:                            # noqa: BLE001
                 ax.set_visible(False)
                 print("  overview %s: %s skipped (%s)" % (cls, key, exc))

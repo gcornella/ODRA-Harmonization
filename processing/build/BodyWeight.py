@@ -1,6 +1,6 @@
 """Rebuild the ODRA pair for BodyWeight.
 
-The BodyWeight release carries no licence file; its README says only "The dataset is free to
+The BodyWeight release carries no license file; its README says only "The dataset is free to
 use for anyone, so if you use it please cite it". That is permission to use, not an explicit
 grant to redistribute a modified copy, so ODRA does not reshare it. Download the original
 yourself and run this script.

@@ -1,4 +1,4 @@
-"""Loading the harmonised ODRA JSON pairs.
+"""Loading the harmonized ODRA JSON pairs.
 
 A dataset is two files that share their keys exactly:
 
@@ -7,13 +7,14 @@ A dataset is two files that share their keys exactly:
 
 Streams are named `Subject <id>[ <side>][ trial<n>]`. The side and trial parts are present
 only where the source distinguishes them, so `Subject 3`, `Subject 3 left` and
-`Subject 3 left trial2` are all valid and mean what they say.
+`Subject 3 left trial2` are all valid and mean what they say. Two sources do not say which
+person made a recording, so CrossFit uses `Recording <id>` and MM-Fit `Workout <id> <side>`.
 """
 import json
 import os
 import re
 
-from .metadata import ROOT, dataset
+from .metadata import ROOT, SHIPPED, dataset
 
 DATA_DIR = os.environ.get("ODRA_DATA_DIR") or os.path.join(ROOT, "data")
 
@@ -21,7 +22,7 @@ DATA_DIR = os.environ.get("ODRA_DATA_DIR") or os.path.join(ROOT, "data")
 AXIS_TRIPLETS = (("ax", "ay", "az"), ("roll", "pitch", "yaw"))
 GYRO_TRIPLET = ("gx", "gy", "gz")
 
-STREAM = re.compile(r"^Subject (.+?)(?: (left|right))?(?: trial(\d+))?$")
+STREAM = re.compile(r"^(?:Subject|Recording|Workout) (.+?)(?: (left|right))?(?: trial(\d+))?$")
 
 
 def stream_parts(stream):
@@ -46,12 +47,12 @@ def available():
 def _missing(key):
     meta = dataset(key)
     tier = meta["redistribution"]
-    if tier == "included":
-        return ("%s should be in %s. Download the ODRA archive from Zenodo and unpack it "
-                "there, or set ODRA_DATA_DIR." % (key, DATA_DIR))
-    return ("%s is not redistributed: its licence is %r. Download the original from %s and "
+    if tier in SHIPPED:
+        return ("%s should be in %s. See 'Getting the data' in README.md, or set "
+                "ODRA_DATA_DIR to the folder that holds the ODRA files." % (key, DATA_DIR))
+    return ("%s is not redistributed: its license is %r. Download the original from %s and "
             "run processing/build/%s.py to recreate the pair in %s."
-            % (key, meta["licence"], meta["source_url"], key, DATA_DIR))
+            % (key, meta["license"], meta["source_url"], key, DATA_DIR))
 
 
 def load_reps(key):

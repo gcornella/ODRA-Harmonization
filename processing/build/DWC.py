@@ -1,7 +1,7 @@
 """Rebuild the ODRA pairs for DWC-Fitness, DWC-Rehab and DWC-ADL.
 
-DWC carries no licence, so rights to redistribute a reformatted copy were never granted.
-Download the original yourself and run this script; it reproduces the shared files exactly.
+DWC carries no license. Its authors agreed in writing that ODRA may share these pairs for
+non-commercial research. This script reproduces them exactly.
 One source release yields three ODRA datasets, so this one script builds all three.
 
     Source: https://github.com/cvlab-stonybrook/ExRAC  (archive DWC_v1)
@@ -18,7 +18,7 @@ in ascending path_index order, with the repetition label the sum of their `count
 Actions are numbered rather than named in the source. The names below were assigned during
 adaptation and the number-to-name map is recorded here so the rebuild is exact. The 50 actions
 are partitioned by domain into the three subsets; eight are removed on the criterion in
-docs/dataset-cleaning-instructions.md and so do not appear in this map.
+docs/cleaning/ and so do not appear in this map.
 """
 import csv
 import json

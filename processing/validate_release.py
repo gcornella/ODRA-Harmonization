@@ -7,7 +7,8 @@ tries to break that promise. It runs two passes.
 Structure, per dataset:
   the two files parse, and are objects of objects
   their keys match exactly, stream for stream and task for task
-  every stream key parses as `Subject <id>[ <side>][ trial<n>]`
+  every stream key parses as `Subject <id>[ <side>][ trial<n>]` (Recording in CrossFit,
+  Workout in MM-Fit)
   every entry has a movement triplet, either ax/ay/az or roll/pitch/yaw
   channel names are drawn from the known set and match what datasets.yaml declares
   every channel is a list of finite numbers, non-empty, and not constant
@@ -15,6 +16,8 @@ Structure, per dataset:
   every repetition label is a positive whole number
   no duplicate stream or task keys survived parsing
   the totals agree with datasets.yaml
+  the cleaning instructions are there, agree with the pair, and nothing they list as
+  removed is still in it
 
 Usability, once per dataset: the public API is exercised exactly as a new user would, with
 `ODRA_DATA_DIR` pointed at the release folder and nothing else configured.
@@ -148,6 +151,49 @@ def check_structure(key, data_dir):
     return problems, stats
 
 
+def check_cleaning(key, data_dir):
+    """The cleaning instructions must describe the pair they sit next to."""
+    path = os.path.join(data_dir, metadata.cleaning_name(key))
+    if not os.path.exists(path):
+        return ["missing file %s" % os.path.basename(path)]
+    info = metadata.cleaning(key)
+    with open(path, "rb") as a, open(metadata.cleaning_path(key), "rb") as b:
+        same = a.read() == b.read()
+    with open(os.path.join(data_dir, "%s-ODRAadjusted_reps.json" % key),
+              encoding="utf-8") as fh:
+        reps = json.load(fh)
+    meta = metadata.dataset(key)
+    problems = []
+    if not same:
+        problems.append("the cleaning instructions differ from docs/cleaning/; run "
+                        "processing/sync_cleaning.py")
+
+    stated = info["odra"]
+    for field, actual in (("participants", meta["n_used"]), ("signal_streams", len(reps)),
+                          ("exercises", meta["tasks_used"]),
+                          ("repetitions", meta["reps_used"])):
+        if stated[field].replace(",", "").split()[0] != str(actual):
+            problems.append("the cleaning instructions state %s %s, expected %s"
+                            % (stated[field], field, actual))
+
+    movements = {metadata.movement_of(key, t).lower() for v in reps.values() for t in v}
+    for group in info["removed"]["tasks"]:
+        for name in group["names"]:
+            if name.lower() in movements:
+                problems.append("%r is listed as removed but is in the pair" % name)
+    people = {stream_parts(s)[0] for s in reps}
+    for group in info["removed"]["participants"]:
+        for name in group["names"]:
+            if name in people:
+                problems.append("participant %s is listed as removed but is in the pair" % name)
+    for group in info["removed"]["recordings"]:
+        for name in group["names"]:
+            stream, _, task = name.partition(", ")
+            if stream in reps and (not task or task in reps[stream]):
+                problems.append("%r is listed as removed but is in the pair" % name)
+    return problems
+
+
 def check_usable(key):
     """Exercise the public API the way a new user would."""
     problems = []
@@ -190,6 +236,7 @@ def main():
         problems, stats = check_structure(key, io.DATA_DIR)
         problems = list(problems)
         if not problems:
+            problems += check_cleaning(key, io.DATA_DIR)
             problems += check_usable(key)
         total_problems += len(problems)
         verdict = "ok" if not problems else "%d PROBLEM(S)" % len(problems)

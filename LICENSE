@@ -22,9 +22,9 @@ SOFTWARE.
 
 ---
 
-This licence covers the CODE in this repository only.
+This license covers the CODE in this repository only.
 
-The datasets are not ours to license. Each keeps the licence its own authors chose, recorded
-per dataset in datasets.yaml and in docs/dataset-cleaning-instructions.md. Fourteen of the
-twenty-five are not redistributed here at all, because their licences do not permit sharing a
-modified version. RehabSimUCI, the one dataset introduced with this work, is CC BY 4.0.
+The datasets are not ours to license. Each keeps the license its own authors chose, recorded
+per dataset in datasets.yaml and in docs/cleaning/. Seven of the twenty-six are shared with the
+written permission of their authors, for research, and not under an open license. Five are not
+redistributed at all, because no license or permission allows sharing a modified version. RehabSimUCI, the one dataset introduced with this work, is CC BY 4.0.

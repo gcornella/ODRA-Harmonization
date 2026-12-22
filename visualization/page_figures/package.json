@@ -1,0 +1,10 @@
+{
+  "name": "odra-page-figures",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "esbuild figures.src.js --bundle --minify --format=iife --target=es2021 --legal-comments=inline --outfile=../../site/figures.js"
+  },
+  "dependencies": { "three": "0.188.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

@@ -1,10 +1,14 @@
-# The dataset files live on Zenodo, not in git: the 25 pairs total about 2.4 GB and eight
-# single files exceed GitHub's 100 MB limit. Download the archive into data/, or rebuild a
-# dataset with processing/build/<script>.py.
+# The dataset files are not in git: the 26 datasets total about 2.7 GB and nine single files
+# exceed GitHub's 100 MB limit. Rebuild a dataset with processing/build/<script>.py.
 data/
 
-# The Zenodo package is built from data/ on demand and is ~545 MB. Never commit it.
+# The data package is built from data/ on demand and is 1.9 GB. Never commit it.
 zenodo/upload/
+
+# Notes for filling in the form of the data record, and its DOI until the record is public.
+zenodo/PASTE_INTO_ZENODO.txt
+zenodo/zenodo_template.json
+zenodo/doi.txt
 
 # Local paths to your own copies of the original downloads, used by verify_builds.py.
 # This file names directories on your own machine and must never be published.
@@ -48,3 +52,10 @@ desktop.ini
 # outputs a reader should be able to look at without installing anything or running Python.
 # Only scratch output is left out.
 results/**/*.tmp
+
+# Files needed only to rebuild the 3D figures of the page.
+node_modules/
+visualization/page_figures/assets/
+
+# Local experiments and dataset checks. Never committed.
+testing/

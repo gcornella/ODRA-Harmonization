@@ -1,6 +1,6 @@
 """Rebuild the ODRA pair for SmartLift.
 
-SmartLift carries no licence, so rights to redistribute a reformatted copy were never granted.
+SmartLift carries no license, so rights to redistribute a reformatted copy were never granted.
 Download the original yourself and run this script; it reproduces the shared file exactly.
 
     Source: https://github.com/EfthimiosVlahos/SmartLift-Analysis-Project
@@ -19,7 +19,9 @@ recording entered twice with the date shifted by one day: in `C-row-heavy`, for 
 85 and 19 both run 14:05:37.400 to 14:05:46 with 44 rows, on 14 and 15 January. Counting the
 raw exports avoids inheriting that inflation.
 
-Changes: the six non-exercise `rest` sets are not exported. Sets are grouped into trials, so a
+Changes: the six non-exercise `rest` sets are not exported. The 21 exercise recordings filed
+under participant E are not exported either: each one holds the same samples as a recording of
+A (15) or D (6), so they are not a fifth person. Sets are grouped into trials, so a
 participant's nth set of an exercise lands in `Subject <p> trial<n>` in recording order.
 Repetitions are the protocol figures the intensity implies: 5 per heavy set, 10 per medium.
 """
@@ -39,6 +41,7 @@ FILE = re.compile(r"^(?P<label>.+?)_MetaWear_(?P<stamp>[^_]+)_[^_]+_"
 EXERCISES = {"bench": "Bench press", "ohp": "Overhead press", "squat": "Squat",
              "dead": "Deadlift", "row": "Bent-over row"}
 REPS = {"heavy": 5, "medium": 10}
+COPIED_PARTICIPANT = "E"
 ACC_COLUMNS = ("x-axis (g)", "y-axis (g)", "z-axis (g)")
 GYR_COLUMNS = ("x-axis (deg/s)", "y-axis (deg/s)", "z-axis (deg/s)")
 
@@ -82,10 +85,8 @@ def main():
         else:
             acc_files.append((key, os.path.join(root, fname)))
 
-    # Deduplicate on the samples, within a label and timestamp rather than globally: the
-    # archive also files some of A's and D's recordings under E with identical samples, and
-    # whether E is a distinct participant is the source authors' question, not ours, so those
-    # are kept. Only a re-export of the very same recording is dropped.
+    # Deduplicate on the samples within a label and timestamp, which drops a re-export of the
+    # very same recording. The copies filed under E are dropped further down.
     sets, seen = {}, set()
     for n, (key, path) in enumerate(acc_files):
         digest = (key, hashlib.md5(repr(read(path, ACC_COLUMNS)).encode()).hexdigest())
@@ -97,7 +98,7 @@ def main():
             entry["Gyroscope"] = gyro_by_key[key]
         sets[(key, n)] = entry
 
-    rested, parsed = 0, []
+    rested, copies, parsed = 0, 0, []
     for (label, stamp), files in ((k[0], v) for k, v in sets.items()):
         lm = LABEL.match(label)
         if lm is None:
@@ -105,6 +106,9 @@ def main():
         participant, exercise, intensity = lm.group(1), lm.group(2), lm.group(3)
         if exercise not in EXERCISES or intensity not in REPS:
             rested += 1
+            continue
+        if participant == COPIED_PARTICIPANT:
+            copies += 1
             continue
         parsed.append((participant, stamp, exercise, intensity, files))
 
@@ -122,6 +126,7 @@ def main():
         reps.setdefault(stream, {})[task] = REPS[intensity]
 
     print("non-exercise rest sets not exported: %d" % rested)
+    print("copies filed under participant %s not exported: %d" % (COPIED_PARTICIPANT, copies))
     write_pair(KEY, data, reps, args.out)
 
 

@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-09",
+ "generated": "2026-12-22",
  "classes": [
   "Fitness",
   "Rehab",
@@ -11,10 +11,10 @@
    "display": "CaRa-ADL",
    "year": 2025,
    "odra_class": "ADL",
-   "licence": "none stated",
+   "license": "CC BY 4.0",
    "population": "unimpaired",
    "condition": "",
-   "redistribution": "script",
+   "redistribution": "included",
    "doi": null,
    "source_url": "https://github.com/bbvisual/CaRaCount",
    "introduced_here": false,
@@ -33,22 +33,22 @@
    "streams": 42,
    "task_keys": 24,
    "tasks": 24,
-   "entries": 820,
-   "repetitions": 19460,
-   "repetitions_stored": 19460,
-   "hours": 8.979,
-   "median_cadence_s": 1.7182,
-   "median_amplitude": 2.0256,
-   "median_p2p": 6.2876,
-   "median_periodicity": 0.4771,
-   "median_snr_db": -1.2449,
-   "quality_index": 0.5157,
+   "entries": 819,
+   "repetitions": 19455,
+   "repetitions_stored": 19455,
+   "hours": 8.974,
+   "median_cadence_s": 1.7178,
+   "median_amplitude": 2.0255,
+   "median_p2p": 6.2821,
+   "median_periodicity": 0.476,
+   "median_snr_db": -1.2443,
+   "quality_index": 0.5158,
    "source_n": 10,
    "source_tasks": 39,
    "source_reps": 29107,
    "task_table": [
     {
-     "task": "Brushinghair",
+     "task": "Brushing hair",
      "entries": 36,
      "repetitions": 760,
      "median_cadence_s": 1.6347,
@@ -58,7 +58,7 @@
      "quality_index": 0.5487
     },
     {
-     "task": "Brushingteeth",
+     "task": "Brushing teeth",
      "entries": 36,
      "repetitions": 852,
      "median_cadence_s": 1.5873,
@@ -138,7 +138,7 @@
      "quality_index": 0.6194
     },
     {
-     "task": "Playingcajon",
+     "task": "Playing cajon",
      "entries": 35,
      "repetitions": 828,
      "median_cadence_s": 1.26,
@@ -148,7 +148,7 @@
      "quality_index": 0.5336
     },
     {
-     "task": "Playingpiano",
+     "task": "Playing piano",
      "entries": 33,
      "repetitions": 921,
      "median_cadence_s": 0.977,
@@ -158,7 +158,7 @@
      "quality_index": 0.5012
     },
     {
-     "task": "Playingukulele",
+     "task": "Playing ukulele",
      "entries": 39,
      "repetitions": 865,
      "median_cadence_s": 1.1968,
@@ -168,7 +168,7 @@
      "quality_index": 0.6047
     },
     {
-     "task": "Rollingflour",
+     "task": "Rolling flour",
      "entries": 34,
      "repetitions": 563,
      "median_cadence_s": 2.4289,
@@ -228,17 +228,17 @@
      "quality_index": 0.5301
     },
     {
-     "task": "Usingahammer",
-     "entries": 38,
-     "repetitions": 834,
-     "median_cadence_s": 1.5213,
-     "median_amplitude": 5.0166,
-     "median_p2p": 15.3576,
-     "median_periodicity": 0.7183,
-     "quality_index": 0.5502
+     "task": "Using a hammer",
+     "entries": 37,
+     "repetitions": 829,
+     "median_cadence_s": 1.486,
+     "median_amplitude": 5.0695,
+     "median_p2p": 15.3085,
+     "median_periodicity": 0.7219,
+     "quality_index": 0.5536
     },
     {
-     "task": "Usingawrench",
+     "task": "Using a wrench",
      "entries": 35,
      "repetitions": 645,
      "median_cadence_s": 2.238,
@@ -268,7 +268,7 @@
      "quality_index": 0.5434
     },
     {
-     "task": "Washingdishes",
+     "task": "Washing dishes",
      "entries": 34,
      "repetitions": 488,
      "median_cadence_s": 3.0487,
@@ -294,10 +294,10 @@
    "display": "DWC-ADL",
    "year": 2024,
    "odra_class": "ADL",
-   "licence": "none stated",
+   "license": "none stated",
    "population": "unimpaired",
    "condition": "",
-   "redistribution": "script",
+   "redistribution": "permission",
    "doi": "10.1609/aaai.v38i9.28869",
    "source_url": "https://github.com/cvlab-stonybrook/ExRAC",
    "introduced_here": false,
@@ -597,7 +597,7 @@
    "display": "HGAG-DATA",
    "year": 2025,
    "odra_class": "ADL",
-   "licence": "CC BY 4.0",
+   "license": "CC BY 4.0",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "included",
@@ -614,134 +614,134 @@
     "gy",
     "gz"
    ],
-   "participants": 43,
+   "participants": 42,
    "participants_from_streams": true,
-   "streams": 43,
+   "streams": 42,
    "task_keys": 11,
    "tasks": 11,
-   "entries": 473,
-   "repetitions": 23648,
-   "repetitions_stored": 23648,
-   "hours": 8.211,
+   "entries": 462,
+   "repetitions": 23098,
+   "repetitions_stored": 23098,
+   "hours": 8.02,
    "median_cadence_s": 1.25,
-   "median_amplitude": 2.0329,
-   "median_p2p": 5.8641,
-   "median_periodicity": 0.7708,
-   "median_snr_db": -1.826,
-   "quality_index": 0.6929,
+   "median_amplitude": 2.033,
+   "median_p2p": 5.8719,
+   "median_periodicity": 0.7756,
+   "median_snr_db": -1.8247,
+   "quality_index": 0.6954,
    "source_n": 43,
    "source_tasks": 11,
    "source_reps": 23648,
    "task_table": [
     {
      "task": "Clapping",
-     "entries": 43,
-     "repetitions": 2150,
+     "entries": 42,
+     "repetitions": 2100,
      "median_cadence_s": 1.25,
-     "median_amplitude": 3.1117,
-     "median_p2p": 6.8503,
-     "median_periodicity": 0.7556,
-     "quality_index": 0.6977
+     "median_amplitude": 3.0717,
+     "median_p2p": 6.8225,
+     "median_periodicity": 0.7602,
+     "quality_index": 0.6986
     },
     {
      "task": "Coin Flipping",
-     "entries": 43,
-     "repetitions": 2150,
+     "entries": 42,
+     "repetitions": 2100,
      "median_cadence_s": 1.25,
-     "median_amplitude": 1.9851,
-     "median_p2p": 5.8316,
-     "median_periodicity": 0.8386,
-     "quality_index": 0.7253
+     "median_amplitude": 1.9866,
+     "median_p2p": 5.844,
+     "median_periodicity": 0.8392,
+     "quality_index": 0.7255
     },
     {
      "task": "Finger Snapping",
-     "entries": 43,
-     "repetitions": 2150,
+     "entries": 42,
+     "repetitions": 2100,
      "median_cadence_s": 1.25,
-     "median_amplitude": 2.2093,
-     "median_p2p": 6.0171,
-     "median_periodicity": 0.7672,
-     "quality_index": 0.6712
+     "median_amplitude": 2.2042,
+     "median_p2p": 6.029,
+     "median_periodicity": 0.7688,
+     "quality_index": 0.6796
     },
     {
      "task": "Fist Making",
-     "entries": 43,
-     "repetitions": 2148,
+     "entries": 42,
+     "repetitions": 2098,
      "median_cadence_s": 1.25,
-     "median_amplitude": 1.8884,
-     "median_p2p": 5.5405,
-     "median_periodicity": 0.7111,
-     "quality_index": 0.5542
+     "median_amplitude": 1.8839,
+     "median_p2p": 5.5396,
+     "median_periodicity": 0.7113,
+     "quality_index": 0.5577
     },
     {
      "task": "Horizontal Wrist Extension",
-     "entries": 43,
-     "repetitions": 2150,
+     "entries": 42,
+     "repetitions": 2100,
      "median_cadence_s": 1.25,
-     "median_amplitude": 1.8801,
-     "median_p2p": 5.6366,
-     "median_periodicity": 0.7695,
-     "quality_index": 0.7102
+     "median_amplitude": 1.8827,
+     "median_p2p": 5.6514,
+     "median_periodicity": 0.7756,
+     "quality_index": 0.7121
     },
     {
      "task": "Index Finger Flick",
-     "entries": 43,
-     "repetitions": 2150,
+     "entries": 42,
+     "repetitions": 2100,
      "median_cadence_s": 1.25,
-     "median_amplitude": 2.0159,
-     "median_p2p": 5.9261,
-     "median_periodicity": 0.7781,
-     "quality_index": 0.6951
+     "median_amplitude": 2.0101,
+     "median_p2p": 5.9254,
+     "median_periodicity": 0.7829,
+     "quality_index": 0.697
     },
     {
      "task": "Index Thumb Tap",
-     "entries": 43,
-     "repetitions": 2150,
+     "entries": 42,
+     "repetitions": 2100,
      "median_cadence_s": 1.25,
-     "median_amplitude": 1.9534,
-     "median_p2p": 5.6467,
-     "median_periodicity": 0.7943,
-     "quality_index": 0.7028
+     "median_amplitude": 1.9556,
+     "median_p2p": 5.6653,
+     "median_periodicity": 0.7972,
+     "quality_index": 0.7035
     },
     {
      "task": "Shooting",
-     "entries": 43,
-     "repetitions": 2150,
+     "entries": 42,
+     "repetitions": 2100,
      "median_cadence_s": 1.25,
-     "median_amplitude": 2.1538,
-     "median_p2p": 6.0468,
-     "median_periodicity": 0.7854,
-     "quality_index": 0.6708
+     "median_amplitude": 2.1522,
+     "median_p2p": 6.0334,
+     "median_periodicity": 0.7909,
+     "quality_index": 0.6799
     },
     {
      "task": "Thumb Up",
-     "entries": 43,
-     "repetitions": 2150,
+     "entries": 42,
+     "repetitions": 2100,
      "median_cadence_s": 1.25,
-     "median_amplitude": 2.0114,
-     "median_p2p": 5.6946,
-     "median_periodicity": 0.755,
-     "quality_index": 0.6938
+     "median_amplitude": 2.0122,
+     "median_p2p": 5.6999,
+     "median_periodicity": 0.7596,
+     "quality_index": 0.6957
     },
     {
      "task": "Wrist Extension",
-     "entries": 43,
-     "repetitions": 2150,
+     "entries": 42,
+     "repetitions": 2100,
      "median_cadence_s": 1.25,
-     "median_amplitude": 2.0157,
-     "median_p2p": 5.6189,
-     "median_periodicity": 0.7671,
-     "quality_index": 0.6991
+     "median_amplitude": 2.0132,
+     "median_p2p": 5.6079,
+     "median_periodicity": 0.7659,
+     "quality_index": 0.702
     },
     {
      "task": "Wrist Flexion",
-     "entries": 43,
-     "repetitions": 2150,
+     "entries": 42,
+     "repetitions": 2100,
      "median_cadence_s": 1.25,
-     "median_amplitude": 2.135,
-     "median_p2p": 6.1639,
-     "median_periodicity": 0.8327,
-     "quality_index": 0.7157
+     "median_amplitude": 2.1416,
+     "median_p2p": 6.1705,
+     "median_periodicity": 0.8438,
+     "quality_index": 0.7222
     }
    ]
   },
@@ -750,7 +750,7 @@
    "display": "uLimb-UZH-C",
    "year": 2021,
    "odra_class": "ADL",
-   "licence": "CC0 1.0",
+   "license": "CC0 1.0",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "included",
@@ -890,7 +890,7 @@
    "display": "uLimb-UZH-\u03b1",
    "year": 2021,
    "odra_class": "ADL",
-   "licence": "CC0 1.0",
+   "license": "CC0 1.0",
    "population": "impaired",
    "condition": "chronic post-stroke hemiparesis",
    "redistribution": "included",
@@ -1030,7 +1030,7 @@
    "display": "\u201cBodyWeight\u201d",
    "year": 2017,
    "odra_class": "Fitness",
-   "licence": "none stated",
+   "license": "none stated",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "script",
@@ -1133,10 +1133,10 @@
    "display": "CaRa-Fitness",
    "year": 2025,
    "odra_class": "Fitness",
-   "licence": "none stated",
+   "license": "CC BY 4.0",
    "population": "unimpaired",
    "condition": "",
-   "redistribution": "script",
+   "redistribution": "included",
    "doi": null,
    "source_url": "https://github.com/bbvisual/CaRaCount",
    "introduced_here": false,
@@ -1170,7 +1170,7 @@
    "source_reps": 6336,
    "task_table": [
     {
-     "task": "Bouncingball",
+     "task": "Bouncing ball",
      "entries": 36,
      "repetitions": 814,
      "median_cadence_s": 1.8485,
@@ -1200,17 +1200,7 @@
      "quality_index": 0.4623
     },
     {
-     "task": "Jumpingjack",
-     "entries": 33,
-     "repetitions": 567,
-     "median_cadence_s": 1.8825,
-     "median_amplitude": 14.0968,
-     "median_p2p": 41.3942,
-     "median_periodicity": 0.5495,
-     "quality_index": 0.4761
-    },
-    {
-     "task": "Jumpshot",
+     "task": "Jump shot",
      "entries": 29,
      "repetitions": 385,
      "median_cadence_s": 3.139,
@@ -1218,6 +1208,16 @@
      "median_p2p": 26.9082,
      "median_periodicity": 0.4256,
      "quality_index": 0.5112
+    },
+    {
+     "task": "Jumping jack",
+     "entries": 33,
+     "repetitions": 567,
+     "median_cadence_s": 1.8825,
+     "median_amplitude": 14.0968,
+     "median_p2p": 41.3942,
+     "median_periodicity": 0.5495,
+     "quality_index": 0.4761
     },
     {
      "task": "Lunge",
@@ -1230,7 +1230,7 @@
      "quality_index": 0.5745
     },
     {
-     "task": "Playingbadminton",
+     "task": "Playing badminton",
      "entries": 32,
      "repetitions": 568,
      "median_cadence_s": 2.8461,
@@ -1240,7 +1240,7 @@
      "quality_index": 0.5268
     },
     {
-     "task": "Pullup",
+     "task": "Pull-up",
      "entries": 27,
      "repetitions": 284,
      "median_cadence_s": 3.586,
@@ -1250,7 +1250,7 @@
      "quality_index": 0.4007
     },
     {
-     "task": "Pushup",
+     "task": "Push-up",
      "entries": 35,
      "repetitions": 513,
      "median_cadence_s": 3.678,
@@ -1260,7 +1260,7 @@
      "quality_index": 0.2702
     },
     {
-     "task": "Skippingrope",
+     "task": "Skipping rope",
      "entries": 36,
      "repetitions": 1035,
      "median_cadence_s": 1.1768,
@@ -1286,12 +1286,12 @@
    "display": "CrossFit",
    "year": 2019,
    "odra_class": "Fitness",
-   "licence": "none stated",
+   "license": "none stated",
    "population": "unimpaired",
    "condition": "",
-   "redistribution": "script",
+   "redistribution": "permission",
    "doi": "10.3390/s19030714",
-   "source_url": "https://drive.google.com/drive/folders/16nTxPOIrvc_9mST9FaizMYjh2fhdrtHc",
+   "source_url": "https://drive.google.com/drive/folders/16nTxPOIrvc_9mST9FaizMYjh2fhdrt_X",
    "introduced_here": false,
    "fs_hz": 100,
    "fs_gyro_hz": null,
@@ -1363,7 +1363,7 @@
      "quality_index": 0.771
     },
     {
-     "task": "KB Press",
+     "task": "Kettlebell press",
      "entries": 44,
      "repetitions": 482,
      "median_cadence_s": 2.4985,
@@ -1373,7 +1373,7 @@
      "quality_index": 0.7606
     },
     {
-     "task": "KB Squat press",
+     "task": "Kettlebell squat press",
      "entries": 39,
      "repetitions": 449,
      "median_cadence_s": 2.9942,
@@ -1429,10 +1429,10 @@
    "display": "DWC-Fitness",
    "year": 2024,
    "odra_class": "Fitness",
-   "licence": "none stated",
+   "license": "none stated",
    "population": "unimpaired",
    "condition": "",
-   "redistribution": "script",
+   "redistribution": "permission",
    "doi": "10.1609/aaai.v38i9.28869",
    "source_url": "https://github.com/cvlab-stonybrook/ExRAC",
    "introduced_here": false,
@@ -1466,7 +1466,7 @@
    "source_reps": 9384,
    "task_table": [
     {
-     "task": "dumbell curl",
+     "task": "dumbbell curl",
      "entries": 30,
      "repetitions": 611,
      "median_cadence_s": 2.9598,
@@ -1582,7 +1582,7 @@
    "display": "\u201cGymRep-IMU\u201d",
    "year": 2025,
    "odra_class": "Fitness",
-   "licence": "MIT",
+   "license": "MIT",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "included",
@@ -1619,7 +1619,7 @@
    "source_reps": 1896,
    "task_table": [
     {
-     "task": "30\u00c2\u00b0 Incline Bench Press",
+     "task": "30\u00b0 Incline Bench Press",
      "entries": 2,
      "repetitions": 20,
      "median_cadence_s": 10.7154,
@@ -1629,7 +1629,7 @@
      "quality_index": 0.268
     },
     {
-     "task": "30\u00c2\u00b0 Incline Dumbbell Bench Press",
+     "task": "30\u00b0 Incline Dumbbell Bench Press",
      "entries": 16,
      "repetitions": 186,
      "median_cadence_s": 7.5192,
@@ -1639,7 +1639,7 @@
      "quality_index": 0.3222
     },
     {
-     "task": "45\u00c2\u00b0 Incline Dumbbell Bench Press",
+     "task": "45\u00b0 Incline Dumbbell Bench Press",
      "entries": 4,
      "repetitions": 56,
      "median_cadence_s": 7.9233,
@@ -1649,7 +1649,7 @@
      "quality_index": 0.3126
     },
     {
-     "task": "75\u00c2\u00b0 Dumbbell Shoulder Press",
+     "task": "75\u00b0 Dumbbell Shoulder Press",
      "entries": 7,
      "repetitions": 74,
      "median_cadence_s": 7.0675,
@@ -1831,11 +1831,84 @@
    ]
   },
   {
+   "key": "IMU-EMG-RPE-Estimation",
+   "display": "IMU-EMG-RPE-Estimation",
+   "year": 2025,
+   "odra_class": "Fitness",
+   "license": "CC BY 4.0",
+   "population": "unimpaired",
+   "condition": "",
+   "redistribution": "included",
+   "doi": "10.5281/zenodo.17259404",
+   "source_url": "https://doi.org/10.5281/zenodo.17259404",
+   "introduced_here": false,
+   "fs_hz": 370.3704,
+   "fs_gyro_hz": null,
+   "channels": [
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz"
+   ],
+   "participants": 5,
+   "participants_from_streams": true,
+   "streams": 36,
+   "task_keys": 3,
+   "tasks": 1,
+   "entries": 65,
+   "repetitions": 925,
+   "repetitions_stored": 925,
+   "hours": 0.772,
+   "median_cadence_s": 3.1919,
+   "median_amplitude": 0.1435,
+   "median_p2p": 0.4497,
+   "median_periodicity": 0.6153,
+   "median_snr_db": 2.9509,
+   "quality_index": 0.6476,
+   "source_n": 5,
+   "source_tasks": 1,
+   "source_reps": 1003,
+   "task_table": [
+    {
+     "task": "Bicep curl - 10 kg",
+     "entries": 28,
+     "repetitions": 359,
+     "median_cadence_s": 2.9969,
+     "median_amplitude": 0.1556,
+     "median_p2p": 0.4784,
+     "median_periodicity": 0.6483,
+     "quality_index": 0.6633
+    },
+    {
+     "task": "Bicep curl - 15 kg",
+     "entries": 22,
+     "repetitions": 201,
+     "median_cadence_s": 3.6342,
+     "median_amplitude": 0.1191,
+     "median_p2p": 0.3777,
+     "median_periodicity": 0.4926,
+     "quality_index": 0.6071
+    },
+    {
+     "task": "Bicep curl - 5 kg",
+     "entries": 15,
+     "repetitions": 365,
+     "median_cadence_s": 2.2135,
+     "median_amplitude": 0.2089,
+     "median_p2p": 0.6514,
+     "median_periodicity": 0.7218,
+     "quality_index": 0.745
+    }
+   ]
+  },
+  {
    "key": "IMU-Exercise-Prediction",
    "display": "IMU-Exercise-Prediction",
    "year": 2024,
    "odra_class": "Fitness",
-   "licence": "MIT",
+   "license": "MIT",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "included",
@@ -1855,24 +1928,34 @@
    "participants": 19,
    "participants_from_streams": true,
    "streams": 46,
-   "task_keys": 37,
-   "tasks": 37,
-   "entries": 1394,
-   "repetitions": 3212,
-   "repetitions_stored": 6424,
-   "hours": 1.85,
-   "median_cadence_s": 1.131,
-   "median_amplitude": 7.694,
-   "median_p2p": 23.9915,
-   "median_periodicity": 0.4617,
-   "median_snr_db": 5.7386,
-   "quality_index": 0.6479,
+   "task_keys": 36,
+   "tasks": 36,
+   "entries": 1358,
+   "repetitions": 3194,
+   "repetitions_stored": 6388,
+   "hours": 1.831,
+   "median_cadence_s": 1.1067,
+   "median_amplitude": 8.3563,
+   "median_p2p": 26.2617,
+   "median_periodicity": 0.4665,
+   "median_snr_db": 5.8432,
+   "quality_index": 0.6511,
    "source_n": 19,
    "source_tasks": 37,
    "source_reps": 3212,
    "task_table": [
     {
-     "task": "BulgSq",
+     "task": "Alternating split jumps",
+     "entries": 38,
+     "repetitions": 216,
+     "median_cadence_s": 0.5413,
+     "median_amplitude": 11.1777,
+     "median_p2p": 36.5155,
+     "median_periodicity": 0.4259,
+     "quality_index": 0.6383
+    },
+    {
+     "task": "Bulgarian squat",
      "entries": 38,
      "repetitions": 188,
      "median_cadence_s": 1.858,
@@ -1882,27 +1965,7 @@
      "quality_index": 0.661
     },
     {
-     "task": "CMJDL",
-     "entries": 38,
-     "repetitions": 114,
-     "median_cadence_s": 2.01,
-     "median_amplitude": 25.9787,
-     "median_p2p": 82.224,
-     "median_periodicity": 0.5448,
-     "quality_index": 0.6813
-    },
-    {
-     "task": "CMJSL",
-     "entries": 38,
-     "repetitions": 128,
-     "median_cadence_s": 2.3,
-     "median_amplitude": 23.6956,
-     "median_p2p": 78.1685,
-     "median_periodicity": 0.4774,
-     "quality_index": 0.6476
-    },
-    {
-     "task": "DeclineSq",
+     "task": "Decline squat",
      "entries": 38,
      "repetitions": 122,
      "median_cadence_s": 1.8733,
@@ -1912,87 +1975,7 @@
      "quality_index": 0.4571
     },
     {
-     "task": "DropJumpDL",
-     "entries": 36,
-     "repetitions": 112,
-     "median_cadence_s": 1.4083,
-     "median_amplitude": 24.9172,
-     "median_p2p": 79.7209,
-     "median_periodicity": 0.5054,
-     "quality_index": 0.6993
-    },
-    {
-     "task": "DropJumpSL",
-     "entries": 38,
-     "repetitions": 132,
-     "median_cadence_s": 1.3567,
-     "median_amplitude": 21.9716,
-     "median_p2p": 68.9785,
-     "median_periodicity": 0.4292,
-     "quality_index": 0.6458
-    },
-    {
-     "task": "DropLandDL",
-     "entries": 38,
-     "repetitions": 118,
-     "median_cadence_s": 1.3767,
-     "median_amplitude": 4.9081,
-     "median_p2p": 16.5311,
-     "median_periodicity": 0.4948,
-     "quality_index": 0.6861
-    },
-    {
-     "task": "DropLandSL",
-     "entries": 38,
-     "repetitions": 120,
-     "median_cadence_s": 1.7067,
-     "median_amplitude": 5.1879,
-     "median_p2p": 17.9256,
-     "median_periodicity": 0.333,
-     "quality_index": 0.4816
-    },
-    {
-     "task": "FwHop",
-     "entries": 40,
-     "repetitions": 330,
-     "median_cadence_s": 0.29,
-     "median_amplitude": 19.025,
-     "median_p2p": 57.9806,
-     "median_periodicity": 0.6508,
-     "quality_index": 0.7761
-    },
-    {
-     "task": "FwHopFast",
-     "entries": 38,
-     "repetitions": 340,
-     "median_cadence_s": 0.23,
-     "median_amplitude": 18.2555,
-     "median_p2p": 56.4256,
-     "median_periodicity": 0.6241,
-     "quality_index": 0.7572
-    },
-    {
-     "task": "FwJump",
-     "entries": 38,
-     "repetitions": 236,
-     "median_cadence_s": 0.2986,
-     "median_amplitude": 26.1887,
-     "median_p2p": 76.8346,
-     "median_periodicity": 0.5469,
-     "quality_index": 0.7172
-    },
-    {
-     "task": "FwJumpFast",
-     "entries": 36,
-     "repetitions": 228,
-     "median_cadence_s": 0.2068,
-     "median_amplitude": 24.5997,
-     "median_p2p": 76.6243,
-     "median_periodicity": 0.5869,
-     "quality_index": 0.7426
-    },
-    {
-     "task": "HeelRaise",
+     "task": "Heel raise",
      "entries": 38,
      "repetitions": 396,
      "median_cadence_s": 1.1725,
@@ -2000,46 +1983,6 @@
      "median_p2p": 5.9181,
      "median_periodicity": 0.3556,
      "quality_index": 0.572
-    },
-    {
-     "task": "LatHop",
-     "entries": 38,
-     "repetitions": 228,
-     "median_cadence_s": 0.3875,
-     "median_amplitude": 17.0895,
-     "median_p2p": 54.1963,
-     "median_periodicity": 0.3547,
-     "quality_index": 0.5215
-    },
-    {
-     "task": "LatHopFast",
-     "entries": 38,
-     "repetitions": 232,
-     "median_cadence_s": 0.2917,
-     "median_amplitude": 17.0262,
-     "median_p2p": 52.8417,
-     "median_periodicity": 0.3319,
-     "quality_index": 0.4941
-    },
-    {
-     "task": "LatJump",
-     "entries": 38,
-     "repetitions": 208,
-     "median_cadence_s": 0.3883,
-     "median_amplitude": 15.5298,
-     "median_p2p": 47.61,
-     "median_periodicity": 0.4341,
-     "quality_index": 0.6442
-    },
-    {
-     "task": "LatJumpFast",
-     "entries": 36,
-     "repetitions": 196,
-     "median_cadence_s": 0.2512,
-     "median_amplitude": 16.5944,
-     "median_p2p": 49.8356,
-     "median_periodicity": 0.3883,
-     "quality_index": 0.5142
     },
     {
      "task": "Lunge",
@@ -2052,7 +1995,77 @@
      "quality_index": 0.5809
     },
     {
-     "task": "MaxHop",
+     "task": "One-leg countermovement hop",
+     "entries": 38,
+     "repetitions": 128,
+     "median_cadence_s": 2.3,
+     "median_amplitude": 23.6956,
+     "median_p2p": 78.1685,
+     "median_periodicity": 0.4774,
+     "quality_index": 0.6476
+    },
+    {
+     "task": "One-leg drop and hop",
+     "entries": 38,
+     "repetitions": 132,
+     "median_cadence_s": 1.3567,
+     "median_amplitude": 21.9716,
+     "median_p2p": 68.9785,
+     "median_periodicity": 0.4292,
+     "quality_index": 0.6458
+    },
+    {
+     "task": "One-leg drop landing",
+     "entries": 38,
+     "repetitions": 120,
+     "median_cadence_s": 1.7067,
+     "median_amplitude": 5.1879,
+     "median_p2p": 17.9256,
+     "median_periodicity": 0.333,
+     "quality_index": 0.4816
+    },
+    {
+     "task": "One-leg forward hops (fast)",
+     "entries": 38,
+     "repetitions": 340,
+     "median_cadence_s": 0.23,
+     "median_amplitude": 18.2555,
+     "median_p2p": 56.4256,
+     "median_periodicity": 0.6241,
+     "quality_index": 0.7572
+    },
+    {
+     "task": "One-leg forward hops (regular)",
+     "entries": 40,
+     "repetitions": 330,
+     "median_cadence_s": 0.29,
+     "median_amplitude": 19.025,
+     "median_p2p": 57.9806,
+     "median_periodicity": 0.6508,
+     "quality_index": 0.7761
+    },
+    {
+     "task": "One-leg lateral hops (fast)",
+     "entries": 38,
+     "repetitions": 232,
+     "median_cadence_s": 0.2917,
+     "median_amplitude": 17.0262,
+     "median_p2p": 52.8417,
+     "median_periodicity": 0.3319,
+     "quality_index": 0.4941
+    },
+    {
+     "task": "One-leg lateral hops (regular)",
+     "entries": 38,
+     "repetitions": 228,
+     "median_cadence_s": 0.3875,
+     "median_amplitude": 17.0895,
+     "median_p2p": 54.1963,
+     "median_periodicity": 0.3547,
+     "quality_index": 0.5215
+    },
+    {
+     "task": "One-leg maximal forward hop",
      "entries": 38,
      "repetitions": 126,
      "median_cadence_s": 0.8033,
@@ -2062,24 +2075,24 @@
      "quality_index": 0.5802
     },
     {
-     "task": "MaxJump",
+     "task": "One-leg squat (full depth)",
      "entries": 38,
-     "repetitions": 118,
-     "median_cadence_s": 0.6975,
-     "median_amplitude": 10.9344,
-     "median_p2p": 34.0411,
-     "median_periodicity": 0.3607,
-     "quality_index": 0.5686
+     "repetitions": 198,
+     "median_cadence_s": 1.708,
+     "median_amplitude": 2.246,
+     "median_p2p": 7.2759,
+     "median_periodicity": 0.384,
+     "quality_index": 0.6011
     },
     {
-     "task": "Pose",
-     "entries": 36,
-     "repetitions": 36,
-     "median_cadence_s": 1.48,
-     "median_amplitude": 0.0595,
-     "median_p2p": 0.1887,
-     "median_periodicity": 0.2106,
-     "quality_index": 0.3315
+     "task": "One-leg squat (half depth)",
+     "entries": 38,
+     "repetitions": 196,
+     "median_cadence_s": 1.66,
+     "median_amplitude": 1.3069,
+     "median_p2p": 4.1062,
+     "median_periodicity": 0.3957,
+     "quality_index": 0.5903
     },
     {
      "task": "Run",
@@ -2092,7 +2105,7 @@
      "quality_index": 0.7603
     },
     {
-     "task": "RunCut",
+     "task": "Run and cut",
      "entries": 38,
      "repetitions": 118,
      "median_cadence_s": 0.2233,
@@ -2102,7 +2115,7 @@
      "quality_index": 0.6423
     },
     {
-     "task": "RunDec",
+     "task": "Run and stop",
      "entries": 40,
      "repetitions": 142,
      "median_cadence_s": 0.75,
@@ -2112,7 +2125,7 @@
      "quality_index": 0.5022
     },
     {
-     "task": "SpainSq",
+     "task": "Spanish squat",
      "entries": 36,
      "repetitions": 110,
      "median_cadence_s": 1.01,
@@ -2122,17 +2135,7 @@
      "quality_index": 0.3961
     },
     {
-     "task": "SplitJump",
-     "entries": 38,
-     "repetitions": 216,
-     "median_cadence_s": 0.5413,
-     "median_amplitude": 11.1777,
-     "median_p2p": 36.5155,
-     "median_periodicity": 0.4259,
-     "quality_index": 0.6383
-    },
-    {
-     "task": "SportJump",
+     "task": "Sports movement jump",
      "entries": 38,
      "repetitions": 124,
      "median_cadence_s": 0.7567,
@@ -2142,47 +2145,7 @@
      "quality_index": 0.6196
     },
     {
-     "task": "SqDL",
-     "entries": 38,
-     "repetitions": 196,
-     "median_cadence_s": 1.492,
-     "median_amplitude": 3.3316,
-     "median_p2p": 10.4499,
-     "median_periodicity": 0.5799,
-     "quality_index": 0.7192
-    },
-    {
-     "task": "SqHalfDL",
-     "entries": 38,
-     "repetitions": 194,
-     "median_cadence_s": 1.514,
-     "median_amplitude": 1.4768,
-     "median_p2p": 4.9676,
-     "median_periodicity": 0.4892,
-     "quality_index": 0.6632
-    },
-    {
-     "task": "SqHalfSL",
-     "entries": 38,
-     "repetitions": 196,
-     "median_cadence_s": 1.66,
-     "median_amplitude": 1.3069,
-     "median_p2p": 4.1062,
-     "median_periodicity": 0.3957,
-     "quality_index": 0.5903
-    },
-    {
-     "task": "SqSL",
-     "entries": 38,
-     "repetitions": 198,
-     "median_cadence_s": 1.708,
-     "median_amplitude": 2.246,
-     "median_p2p": 7.2759,
-     "median_periodicity": 0.384,
-     "quality_index": 0.6011
-    },
-    {
-     "task": "StepDnH",
+     "task": "Step down (high step)",
      "entries": 34,
      "repetitions": 102,
      "median_cadence_s": 1.3733,
@@ -2192,7 +2155,7 @@
      "quality_index": 0.6366
     },
     {
-     "task": "StepDnL",
+     "task": "Step down (low step)",
      "entries": 36,
      "repetitions": 110,
      "median_cadence_s": 1.1733,
@@ -2202,7 +2165,7 @@
      "quality_index": 0.6639
     },
     {
-     "task": "StepUpH",
+     "task": "Step up (high step)",
      "entries": 38,
      "repetitions": 114,
      "median_cadence_s": 1.2633,
@@ -2212,7 +2175,7 @@
      "quality_index": 0.7208
     },
     {
-     "task": "StepUpL",
+     "task": "Step up (low step)",
      "entries": 38,
      "repetitions": 116,
      "median_cadence_s": 1.1933,
@@ -2222,7 +2185,7 @@
      "quality_index": 0.7
     },
     {
-     "task": "SumoSq",
+     "task": "Sumo squat",
      "entries": 38,
      "repetitions": 190,
      "median_cadence_s": 1.586,
@@ -2230,6 +2193,106 @@
      "median_p2p": 8.7534,
      "median_periodicity": 0.5871,
      "quality_index": 0.7271
+    },
+    {
+     "task": "Two-leg countermovement jump",
+     "entries": 38,
+     "repetitions": 114,
+     "median_cadence_s": 2.01,
+     "median_amplitude": 25.9787,
+     "median_p2p": 82.224,
+     "median_periodicity": 0.5448,
+     "quality_index": 0.6813
+    },
+    {
+     "task": "Two-leg drop and jump",
+     "entries": 36,
+     "repetitions": 112,
+     "median_cadence_s": 1.4083,
+     "median_amplitude": 24.9172,
+     "median_p2p": 79.7209,
+     "median_periodicity": 0.5054,
+     "quality_index": 0.6993
+    },
+    {
+     "task": "Two-leg drop landing",
+     "entries": 38,
+     "repetitions": 118,
+     "median_cadence_s": 1.3767,
+     "median_amplitude": 4.9081,
+     "median_p2p": 16.5311,
+     "median_periodicity": 0.4948,
+     "quality_index": 0.6861
+    },
+    {
+     "task": "Two-leg forward jumps (fast)",
+     "entries": 36,
+     "repetitions": 228,
+     "median_cadence_s": 0.2068,
+     "median_amplitude": 24.5997,
+     "median_p2p": 76.6243,
+     "median_periodicity": 0.5869,
+     "quality_index": 0.7426
+    },
+    {
+     "task": "Two-leg forward jumps (regular)",
+     "entries": 38,
+     "repetitions": 236,
+     "median_cadence_s": 0.2986,
+     "median_amplitude": 26.1887,
+     "median_p2p": 76.8346,
+     "median_periodicity": 0.5469,
+     "quality_index": 0.7172
+    },
+    {
+     "task": "Two-leg lateral jumps (fast)",
+     "entries": 36,
+     "repetitions": 196,
+     "median_cadence_s": 0.2512,
+     "median_amplitude": 16.5944,
+     "median_p2p": 49.8356,
+     "median_periodicity": 0.3883,
+     "quality_index": 0.5142
+    },
+    {
+     "task": "Two-leg lateral jumps (regular)",
+     "entries": 38,
+     "repetitions": 208,
+     "median_cadence_s": 0.3883,
+     "median_amplitude": 15.5298,
+     "median_p2p": 47.61,
+     "median_periodicity": 0.4341,
+     "quality_index": 0.6442
+    },
+    {
+     "task": "Two-leg maximal forward jump",
+     "entries": 38,
+     "repetitions": 118,
+     "median_cadence_s": 0.6975,
+     "median_amplitude": 10.9344,
+     "median_p2p": 34.0411,
+     "median_periodicity": 0.3607,
+     "quality_index": 0.5686
+    },
+    {
+     "task": "Two-leg squat (full depth)",
+     "entries": 38,
+     "repetitions": 196,
+     "median_cadence_s": 1.492,
+     "median_amplitude": 3.3316,
+     "median_p2p": 10.4499,
+     "median_periodicity": 0.5799,
+     "quality_index": 0.7192
+    },
+    {
+     "task": "Two-leg squat (half depth)",
+     "entries": 38,
+     "repetitions": 194,
+     "median_cadence_s": 1.514,
+     "median_amplitude": 1.4768,
+     "median_p2p": 4.9676,
+     "median_periodicity": 0.4892,
+     "quality_index": 0.6632
     },
     {
      "task": "Walk",
@@ -2248,7 +2311,7 @@
    "display": "MHEALTH",
    "year": 2014,
    "odra_class": "Fitness",
-   "licence": "CC BY 4.0",
+   "license": "CC BY 4.0",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "included",
@@ -2331,10 +2394,10 @@
    "display": "MM-Fit",
    "year": 2020,
    "odra_class": "Fitness",
-   "licence": "none stated for the inertial data",
+   "license": "none stated for the inertial data",
    "population": "unimpaired",
    "condition": "",
-   "redistribution": "script",
+   "redistribution": "permission",
    "doi": "10.1145/3432701",
    "source_url": "https://mmfit.github.io",
    "introduced_here": false,
@@ -2351,24 +2414,24 @@
    "participants": 10,
    "participants_from_streams": false,
    "streams": 42,
-   "task_keys": 9,
-   "tasks": 9,
-   "entries": 366,
-   "repetitions": 5238,
-   "repetitions_stored": 10476,
-   "hours": 6.293,
-   "median_cadence_s": 2.088,
-   "median_amplitude": 2.0779,
-   "median_p2p": 7.0563,
-   "median_periodicity": 0.6905,
-   "median_snr_db": 3.3402,
-   "quality_index": 0.7248,
+   "task_keys": 10,
+   "tasks": 10,
+   "entries": 408,
+   "repetitions": 5862,
+   "repetitions_stored": 11724,
+   "hours": 7.306,
+   "median_cadence_s": 2.1963,
+   "median_amplitude": 1.9281,
+   "median_p2p": 6.4823,
+   "median_periodicity": 0.6999,
+   "median_snr_db": 3.6519,
+   "quality_index": 0.7309,
    "source_n": 10,
    "source_tasks": 10,
    "source_reps": 6160,
    "task_table": [
     {
-     "task": "bicep_curls",
+     "task": "Bicep curls",
      "entries": 42,
      "repetitions": 602,
      "median_cadence_s": 3.932,
@@ -2378,7 +2441,7 @@
      "quality_index": 0.7031
     },
     {
-     "task": "dumbbell_rows",
+     "task": "Dumbbell rows",
      "entries": 42,
      "repetitions": 1288,
      "median_cadence_s": 1.8391,
@@ -2388,7 +2451,7 @@
      "quality_index": 0.8054
     },
     {
-     "task": "dumbbell_shoulder_press",
+     "task": "Dumbbell shoulder press",
      "entries": 40,
      "repetitions": 1196,
      "median_cadence_s": 2.6033,
@@ -2398,7 +2461,7 @@
      "quality_index": 0.7607
     },
     {
-     "task": "jumping_jacks",
+     "task": "Jumping jacks",
      "entries": 36,
      "repetitions": 1126,
      "median_cadence_s": 1.0929,
@@ -2408,7 +2471,7 @@
      "quality_index": 0.7263
     },
     {
-     "task": "lateral_shoulder_raises",
+     "task": "Lateral shoulder raises",
      "entries": 38,
      "repetitions": 1118,
      "median_cadence_s": 2.3588,
@@ -2418,7 +2481,17 @@
      "quality_index": 0.8196
     },
     {
-     "task": "pushups",
+     "task": "Lunges",
+     "entries": 42,
+     "repetitions": 1248,
+     "median_cadence_s": 2.9682,
+     "median_amplitude": 1.4759,
+     "median_p2p": 4.7632,
+     "median_periodicity": 0.7458,
+     "quality_index": 0.7644
+    },
+    {
+     "task": "Push-ups",
      "entries": 42,
      "repetitions": 1298,
      "median_cadence_s": 1.6125,
@@ -2428,7 +2501,7 @@
      "quality_index": 0.4794
     },
     {
-     "task": "situps",
+     "task": "Sit-ups",
      "entries": 42,
      "repetitions": 1280,
      "median_cadence_s": 2.7343,
@@ -2438,7 +2511,7 @@
      "quality_index": 0.6875
     },
     {
-     "task": "squats",
+     "task": "Squats",
      "entries": 42,
      "repetitions": 1278,
      "median_cadence_s": 2.0237,
@@ -2448,7 +2521,7 @@
      "quality_index": 0.7413
     },
     {
-     "task": "tricep_extensions",
+     "task": "Tricep extensions",
      "entries": 42,
      "repetitions": 1290,
      "median_cadence_s": 2.2089,
@@ -2464,10 +2537,10 @@
    "display": "MyoGym",
    "year": 2017,
    "odra_class": "Fitness",
-   "licence": "none stated",
+   "license": "none stated",
    "population": "unimpaired",
    "condition": "",
-   "redistribution": "script",
+   "redistribution": "permission",
    "doi": "10.1145/3123024.3124400",
    "source_url": "https://github.com/lok63/HAR-for-fitness-data",
    "introduced_here": false,
@@ -2807,7 +2880,7 @@
    "display": "REALDISP",
    "year": 2014,
    "odra_class": "Fitness",
-   "licence": "CC BY 4.0",
+   "license": "CC BY 4.0",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "included",
@@ -2829,16 +2902,16 @@
    "streams": 102,
    "task_keys": 162,
    "tasks": 27,
-   "entries": 2346,
+   "entries": 2322,
    "repetitions": 21860,
-   "repetitions_stored": 43720,
-   "hours": 13.928,
+   "repetitions_stored": 43280,
+   "hours": 13.774,
    "median_cadence_s": 1.096,
-   "median_amplitude": 4.6369,
-   "median_p2p": 14.4128,
-   "median_periodicity": 0.7801,
-   "median_snr_db": 8.0619,
-   "quality_index": 0.7938,
+   "median_amplitude": 4.694,
+   "median_p2p": 14.5009,
+   "median_periodicity": 0.7823,
+   "median_snr_db": 8.1026,
+   "quality_index": 0.7953,
    "source_n": 17,
    "source_tasks": 33,
    "source_reps": 23480,
@@ -2885,13 +2958,13 @@
     },
     {
      "task": "Arms frontal crossing - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 1.473,
-     "median_amplitude": 3.6563,
-     "median_p2p": 11.7288,
-     "median_periodicity": 0.5658,
-     "quality_index": 0.6603
+     "median_amplitude": 3.8976,
+     "median_p2p": 12.6052,
+     "median_periodicity": 0.6925,
+     "quality_index": 0.7239
     },
     {
      "task": "Arms frontal crossing - self placement",
@@ -2945,13 +3018,13 @@
     },
     {
      "task": "Arms frontal elevation - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 1.377,
-     "median_amplitude": 3.3049,
-     "median_p2p": 9.7502,
-     "median_periodicity": 0.8023,
-     "quality_index": 0.8301
+     "median_amplitude": 3.3142,
+     "median_p2p": 9.9438,
+     "median_periodicity": 0.8035,
+     "quality_index": 0.832
     },
     {
      "task": "Arms frontal elevation - self placement",
@@ -3005,13 +3078,13 @@
     },
     {
      "task": "Arms inner rotation - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 0.638,
-     "median_amplitude": 2.8814,
-     "median_p2p": 9.4684,
-     "median_periodicity": 0.4945,
-     "quality_index": 0.6652
+     "median_amplitude": 3.2216,
+     "median_p2p": 10.7911,
+     "median_periodicity": 0.5471,
+     "quality_index": 0.6738
     },
     {
      "task": "Arms inner rotation - self placement",
@@ -3065,13 +3138,13 @@
     },
     {
      "task": "Arms lateral elevation - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 1.533,
-     "median_amplitude": 4.4017,
-     "median_p2p": 15.0838,
-     "median_periodicity": 0.7749,
-     "quality_index": 0.7983
+     "median_amplitude": 4.7152,
+     "median_p2p": 16.276,
+     "median_periodicity": 0.8293,
+     "quality_index": 0.8273
     },
     {
      "task": "Arms lateral elevation - self placement",
@@ -3125,13 +3198,13 @@
     },
     {
      "task": "Frontal hand claps - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 1.161,
-     "median_amplitude": 2.2318,
-     "median_p2p": 6.442,
-     "median_periodicity": 0.489,
-     "quality_index": 0.6116
+     "median_amplitude": 2.3117,
+     "median_p2p": 7.0053,
+     "median_periodicity": 0.5021,
+     "quality_index": 0.6124
     },
     {
      "task": "Frontal hand claps - self placement",
@@ -3185,13 +3258,13 @@
     },
     {
      "task": "Heels alternately to the backside - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 0.374,
-     "median_amplitude": 10.0703,
-     "median_p2p": 29.1311,
-     "median_periodicity": 0.8331,
-     "quality_index": 0.8715
+     "median_amplitude": 10.0533,
+     "median_p2p": 27.8105,
+     "median_periodicity": 0.864,
+     "quality_index": 0.8748
     },
     {
      "task": "Heels alternately to the backside - self placement",
@@ -3545,13 +3618,13 @@
     },
     {
      "task": "Knees alternately bending forward - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 2.576,
-     "median_amplitude": 3.1706,
-     "median_p2p": 9.8947,
-     "median_periodicity": 0.7012,
-     "quality_index": 0.5769
+     "median_amplitude": 2.8399,
+     "median_p2p": 9.205,
+     "median_periodicity": 0.7546,
+     "quality_index": 0.5783
     },
     {
      "task": "Knees alternately bending forward - self placement",
@@ -3605,13 +3678,13 @@
     },
     {
      "task": "Knees alternately to the breast - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 0.378,
-     "median_amplitude": 9.5977,
-     "median_p2p": 28.7098,
-     "median_periodicity": 0.8536,
-     "quality_index": 0.8255
+     "median_amplitude": 9.6511,
+     "median_p2p": 30.0093,
+     "median_periodicity": 0.8568,
+     "quality_index": 0.8333
     },
     {
      "task": "Knees alternately to the breast - self placement",
@@ -3665,13 +3738,13 @@
     },
     {
      "task": "Knees bending (crouching) - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 1.385,
-     "median_amplitude": 4.1277,
-     "median_p2p": 12.0302,
-     "median_periodicity": 0.795,
-     "quality_index": 0.819
+     "median_amplitude": 4.1917,
+     "median_p2p": 12.2294,
+     "median_periodicity": 0.8074,
+     "quality_index": 0.8357
     },
     {
      "task": "Knees bending (crouching) - self placement",
@@ -3725,13 +3798,13 @@
     },
     {
      "task": "Lateral bend - mutual placement (7 sensors displaced)",
-     "entries": 12,
-     "repetitions": 120,
-     "median_cadence_s": 0.913,
-     "median_amplitude": 0.8854,
-     "median_p2p": 2.5349,
-     "median_periodicity": 0.8003,
-     "quality_index": 0.8517
+     "entries": 10,
+     "repetitions": 100,
+     "median_cadence_s": 0.934,
+     "median_amplitude": 1.4474,
+     "median_p2p": 4.0843,
+     "median_periodicity": 0.8198,
+     "quality_index": 0.8549
     },
     {
      "task": "Lateral bend - self placement",
@@ -3785,13 +3858,13 @@
     },
     {
      "task": "Lateral bend with arm up - mutual placement (7 sensors displaced)",
-     "entries": 12,
-     "repetitions": 120,
-     "median_cadence_s": 1.179,
-     "median_amplitude": 1.5409,
-     "median_p2p": 4.763,
-     "median_periodicity": 0.6784,
-     "quality_index": 0.7329
+     "entries": 10,
+     "repetitions": 100,
+     "median_cadence_s": 1.194,
+     "median_amplitude": 2.1281,
+     "median_p2p": 6.8222,
+     "median_periodicity": 0.7057,
+     "quality_index": 0.7605
     },
     {
      "task": "Lateral bend with arm up - self placement",
@@ -3845,13 +3918,13 @@
     },
     {
      "task": "Reach heels backwards - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 1.316,
-     "median_amplitude": 2.2301,
-     "median_p2p": 7.1467,
-     "median_periodicity": 0.8236,
-     "quality_index": 0.8052
+     "median_amplitude": 2.5143,
+     "median_p2p": 8.2401,
+     "median_periodicity": 0.8256,
+     "quality_index": 0.8355
     },
     {
      "task": "Reach heels backwards - self placement",
@@ -3905,13 +3978,13 @@
     },
     {
      "task": "Repetitive forward stretching - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 0.717,
-     "median_amplitude": 4.0458,
-     "median_p2p": 11.4635,
-     "median_periodicity": 0.9048,
-     "quality_index": 0.9478
+     "median_amplitude": 4.1297,
+     "median_p2p": 11.4878,
+     "median_periodicity": 0.9055,
+     "quality_index": 0.9506
     },
     {
      "task": "Repetitive forward stretching - self placement",
@@ -3965,13 +4038,13 @@
     },
     {
      "task": "Rotation on the knees - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 0.742,
-     "median_amplitude": 1.8165,
-     "median_p2p": 5.4021,
-     "median_periodicity": 0.8282,
-     "quality_index": 0.8425
+     "median_amplitude": 1.7556,
+     "median_p2p": 5.254,
+     "median_periodicity": 0.8309,
+     "quality_index": 0.852
     },
     {
      "task": "Rotation on the knees - self placement",
@@ -4025,13 +4098,13 @@
     },
     {
      "task": "Shoulders high-amplitude rotation - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 0.968,
-     "median_amplitude": 6.8002,
-     "median_p2p": 20.7965,
-     "median_periodicity": 0.8977,
-     "quality_index": 0.8902
+     "median_amplitude": 7.8365,
+     "median_p2p": 24.2208,
+     "median_periodicity": 0.9013,
+     "quality_index": 0.8997
     },
     {
      "task": "Shoulders high-amplitude rotation - self placement",
@@ -4085,13 +4158,13 @@
     },
     {
      "task": "Shoulders low-amplitude rotation - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 0.638,
-     "median_amplitude": 4.8898,
-     "median_p2p": 14.5676,
-     "median_periodicity": 0.8439,
-     "quality_index": 0.8813
+     "median_amplitude": 5.0839,
+     "median_p2p": 15.1724,
+     "median_periodicity": 0.865,
+     "quality_index": 0.8921
     },
     {
      "task": "Shoulders low-amplitude rotation - self placement",
@@ -4145,13 +4218,13 @@
     },
     {
      "task": "Trunk twist (arms outstretched) - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 2.257,
-     "median_amplitude": 1.1665,
-     "median_p2p": 3.6573,
-     "median_periodicity": 0.6345,
-     "quality_index": 0.719
+     "median_amplitude": 1.3162,
+     "median_p2p": 3.986,
+     "median_periodicity": 0.6351,
+     "quality_index": 0.7313
     },
     {
      "task": "Trunk twist (arms outstretched) - self placement",
@@ -4205,13 +4278,13 @@
     },
     {
      "task": "Trunk twist (elbows bent) - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 1.693,
-     "median_amplitude": 0.5677,
-     "median_p2p": 1.789,
-     "median_periodicity": 0.4343,
-     "quality_index": 0.5803
+     "median_amplitude": 0.6804,
+     "median_p2p": 2.1433,
+     "median_periodicity": 0.2706,
+     "quality_index": 0.497
     },
     {
      "task": "Trunk twist (elbows bent) - self placement",
@@ -4265,13 +4338,13 @@
     },
     {
      "task": "Upper trunk and lower body opposite twist - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 1.444,
-     "median_amplitude": 2.4609,
-     "median_p2p": 7.9906,
-     "median_periodicity": 0.7108,
-     "quality_index": 0.673
+     "median_amplitude": 1.944,
+     "median_p2p": 6.3932,
+     "median_periodicity": 0.6741,
+     "quality_index": 0.6096
     },
     {
      "task": "Upper trunk and lower body opposite twist - self placement",
@@ -4325,13 +4398,13 @@
     },
     {
      "task": "Waist bends (reach foot with opposite hand) - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 1.618,
-     "median_amplitude": 4.6412,
-     "median_p2p": 15.0596,
-     "median_periodicity": 0.6057,
-     "quality_index": 0.7132
+     "median_amplitude": 4.674,
+     "median_p2p": 15.4341,
+     "median_periodicity": 0.7193,
+     "quality_index": 0.7683
     },
     {
      "task": "Waist bends (reach foot with opposite hand) - self placement",
@@ -4385,13 +4458,13 @@
     },
     {
      "task": "Waist bends forward - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 1.98,
-     "median_amplitude": 3.5043,
-     "median_p2p": 11.5622,
-     "median_periodicity": 0.7398,
-     "quality_index": 0.8168
+     "median_amplitude": 3.6538,
+     "median_p2p": 11.866,
+     "median_periodicity": 0.7414,
+     "quality_index": 0.8187
     },
     {
      "task": "Waist bends forward - self placement",
@@ -4445,13 +4518,13 @@
     },
     {
      "task": "Waist rotation - mutual placement (7 sensors displaced)",
-     "entries": 6,
-     "repetitions": 120,
+     "entries": 5,
+     "repetitions": 100,
      "median_cadence_s": 0.97,
-     "median_amplitude": 1.3573,
-     "median_p2p": 4.4883,
-     "median_periodicity": 0.7992,
-     "quality_index": 0.8325
+     "median_amplitude": 1.8289,
+     "median_p2p": 6.088,
+     "median_periodicity": 0.8143,
+     "quality_index": 0.8446
     },
     {
      "task": "Waist rotation - self placement",
@@ -4470,7 +4543,7 @@
    "display": "RecoFit",
    "year": 2018,
    "odra_class": "Fitness",
-   "licence": "CDLA-Permissive-2.0",
+   "license": "CDLA-Permissive-2.0",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "included",
@@ -4507,7 +4580,7 @@
    "source_reps": 28807,
    "task_table": [
     {
-     "task": "AlternatingDumbbellCurl",
+     "task": "Alternating dumbbell curl",
      "entries": 1,
      "repetitions": 20,
      "median_cadence_s": 3.526,
@@ -4517,7 +4590,7 @@
      "quality_index": 0.5657
     },
     {
-     "task": "BandPull_DownRow",
+     "task": "Band pull-down row",
      "entries": 21,
      "repetitions": 572,
      "median_cadence_s": 1.9862,
@@ -4527,7 +4600,7 @@
      "quality_index": 0.7241
     },
     {
-     "task": "BicepCurl",
+     "task": "Bicep curl",
      "entries": 25,
      "repetitions": 761,
      "median_cadence_s": 2.24,
@@ -4537,7 +4610,7 @@
      "quality_index": 0.7465
     },
     {
-     "task": "BicepsCurl_band_",
+     "task": "Biceps curl (band)",
      "entries": 22,
      "repetitions": 549,
      "median_cadence_s": 2.398,
@@ -4547,7 +4620,7 @@
      "quality_index": 0.6739
     },
     {
-     "task": "ChestPress_rack_",
+     "task": "Chest press (rack)",
      "entries": 21,
      "repetitions": 495,
      "median_cadence_s": 2.4867,
@@ -4567,7 +4640,7 @@
      "quality_index": 0.6709
     },
     {
-     "task": "DumbbellDeadliftRow",
+     "task": "Dumbbell deadlift row",
      "entries": 25,
      "repetitions": 689,
      "median_cadence_s": 2.449,
@@ -4577,7 +4650,7 @@
      "quality_index": 0.8027
     },
     {
-     "task": "DumbbellRow_kneeOnBench__rightArm_",
+     "task": "Dumbbell row (knee on bench) (right arm)",
      "entries": 15,
      "repetitions": 228,
      "median_cadence_s": 1.8067,
@@ -4587,7 +4660,7 @@
      "quality_index": 0.8223
     },
     {
-     "task": "DumbbellSquat_handsAtSide_",
+     "task": "Dumbbell squat (hands at side)",
      "entries": 30,
      "repetitions": 682,
      "median_cadence_s": 2.7421,
@@ -4597,7 +4670,7 @@
      "quality_index": 0.7756
     },
     {
-     "task": "JumpingJacks",
+     "task": "Jumping jacks",
      "entries": 25,
      "repetitions": 743,
      "median_cadence_s": 0.9793,
@@ -4607,7 +4680,7 @@
      "quality_index": 0.8046
     },
     {
-     "task": "KettlebellSwing",
+     "task": "Kettlebell swing",
      "entries": 30,
      "repetitions": 621,
      "median_cadence_s": 2.1825,
@@ -4617,7 +4690,7 @@
      "quality_index": 0.8561
     },
     {
-     "task": "LateralRaise",
+     "task": "Lateral raise",
      "entries": 30,
      "repetitions": 504,
      "median_cadence_s": 2.6692,
@@ -4627,7 +4700,7 @@
      "quality_index": 0.7234
     },
     {
-     "task": "Lawnmower_rightArm_",
+     "task": "Lawnmower (right arm)",
      "entries": 21,
      "repetitions": 414,
      "median_cadence_s": 2.31,
@@ -4637,7 +4710,7 @@
      "quality_index": 0.7847
     },
     {
-     "task": "Lunge_alternatingBothLegs_WeightOptional_",
+     "task": "Lunge (alternating both legs, weight optional)",
      "entries": 43,
      "repetitions": 875,
      "median_cadence_s": 2.8858,
@@ -4647,7 +4720,7 @@
      "quality_index": 0.7583
     },
     {
-     "task": "MedicineBallSlam",
+     "task": "Medicine ball slam",
      "entries": 22,
      "repetitions": 515,
      "median_cadence_s": 2.4598,
@@ -4657,7 +4730,7 @@
      "quality_index": 0.6727
     },
     {
-     "task": "OverheadTricepsExtension",
+     "task": "Overhead triceps extension",
      "entries": 41,
      "repetitions": 731,
      "median_cadence_s": 2.328,
@@ -4667,7 +4740,7 @@
      "quality_index": 0.6862
     },
     {
-     "task": "Pushup_kneeOrFootVariation_",
+     "task": "Push-up (knee or foot variation)",
      "entries": 44,
      "repetitions": 780,
      "median_cadence_s": 1.515,
@@ -4677,7 +4750,7 @@
      "quality_index": 0.5707
     },
     {
-     "task": "Pushups",
+     "task": "Push-ups",
      "entries": 25,
      "repetitions": 487,
      "median_cadence_s": 1.4973,
@@ -4687,7 +4760,7 @@
      "quality_index": 0.6093
     },
     {
-     "task": "SeatedBackFly",
+     "task": "Seated back fly",
      "entries": 30,
      "repetitions": 544,
      "median_cadence_s": 2.493,
@@ -4697,7 +4770,7 @@
      "quality_index": 0.7161
     },
     {
-     "task": "ShoulderPress_dumbbell_",
+     "task": "Shoulder press (dumbbell)",
      "entries": 43,
      "repetitions": 758,
      "median_cadence_s": 2.1267,
@@ -4707,7 +4780,7 @@
      "quality_index": 0.7731
     },
     {
-     "task": "Sit_up_handsPositionedBehindHead_",
+     "task": "Sit-up (hands positioned behind head)",
      "entries": 43,
      "repetitions": 775,
      "median_cadence_s": 2.463,
@@ -4717,7 +4790,7 @@
      "quality_index": 0.6373
     },
     {
-     "task": "Sit_ups",
+     "task": "Sit-ups",
      "entries": 25,
      "repetitions": 729,
      "median_cadence_s": 2.5854,
@@ -4737,27 +4810,7 @@
      "quality_index": 0.7894
     },
     {
-     "task": "SquatJump",
-     "entries": 25,
-     "repetitions": 630,
-     "median_cadence_s": 1.7774,
-     "median_amplitude": 0.9772,
-     "median_p2p": 2.9084,
-     "median_periodicity": 0.6962,
-     "quality_index": 0.7399
-    },
-    {
-     "task": "SquatRackShoulderPress",
-     "entries": 29,
-     "repetitions": 505,
-     "median_cadence_s": 3.6747,
-     "median_amplitude": 0.1012,
-     "median_p2p": 0.3192,
-     "median_periodicity": 0.6928,
-     "quality_index": 0.6841
-    },
-    {
-     "task": "Squat_armsInFrontOfBody_ParallelToGround_",
+     "task": "Squat (arms in front of body, parallel to ground)",
      "entries": 43,
      "repetitions": 1028,
      "median_cadence_s": 2.224,
@@ -4767,7 +4820,7 @@
      "quality_index": 0.7961
     },
     {
-     "task": "Squat_handsBehindHead_",
+     "task": "Squat (hands behind head)",
      "entries": 21,
      "repetitions": 471,
      "median_cadence_s": 2.457,
@@ -4777,7 +4830,7 @@
      "quality_index": 0.7498
     },
     {
-     "task": "Squat_kettlebell_Goblet_",
+     "task": "Squat (kettlebell, goblet)",
      "entries": 21,
      "repetitions": 453,
      "median_cadence_s": 2.613,
@@ -4787,7 +4840,27 @@
      "quality_index": 0.8274
     },
     {
-     "task": "TricepsExtension_lyingDown_",
+     "task": "Squat jump",
+     "entries": 25,
+     "repetitions": 630,
+     "median_cadence_s": 1.7774,
+     "median_amplitude": 0.9772,
+     "median_p2p": 2.9084,
+     "median_periodicity": 0.6962,
+     "quality_index": 0.7399
+    },
+    {
+     "task": "Squat rack shoulder press",
+     "entries": 29,
+     "repetitions": 505,
+     "median_cadence_s": 3.6747,
+     "median_amplitude": 0.1012,
+     "median_p2p": 0.3192,
+     "median_periodicity": 0.6928,
+     "quality_index": 0.6841
+    },
+    {
+     "task": "Triceps extension (lying down)",
      "entries": 22,
      "repetitions": 485,
      "median_cadence_s": 2.9105,
@@ -4797,7 +4870,7 @@
      "quality_index": 0.6687
     },
     {
-     "task": "TricepsExtension_lyingDown__rightArm_",
+     "task": "Triceps extension (lying down) (right arm)",
      "entries": 1,
      "repetitions": 8,
      "median_cadence_s": 3.555,
@@ -4807,7 +4880,7 @@
      "quality_index": 0.5943
     },
     {
-     "task": "TricepsKickback_kneeOnBench__rightArm_",
+     "task": "Triceps kickback (knee on bench) (right arm)",
      "entries": 14,
      "repetitions": 206,
      "median_cadence_s": 2.123,
@@ -4817,7 +4890,7 @@
      "quality_index": 0.5997
     },
     {
-     "task": "Two_armDumbbellCurl_bothArms_NotAlternating_",
+     "task": "Two-arm dumbbell curl (both arms, not alternating)",
      "entries": 44,
      "repetitions": 839,
      "median_cadence_s": 2.4193,
@@ -4827,7 +4900,7 @@
      "quality_index": 0.7739
     },
     {
-     "task": "V_up",
+     "task": "V-up",
      "entries": 43,
      "repetitions": 704,
      "median_cadence_s": 2.752,
@@ -4837,7 +4910,7 @@
      "quality_index": 0.5735
     },
     {
-     "task": "WalkingLunge",
+     "task": "Walking lunge",
      "entries": 25,
      "repetitions": 741,
      "median_cadence_s": 2.6633,
@@ -4847,7 +4920,7 @@
      "quality_index": 0.7737
     },
     {
-     "task": "WallBall",
+     "task": "Wall ball",
      "entries": 23,
      "repetitions": 494,
      "median_cadence_s": 2.0867,
@@ -4863,7 +4936,7 @@
    "display": "SmartLift",
    "year": 2023,
    "odra_class": "Fitness",
-   "licence": "none stated",
+   "license": "none stated",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "script",
@@ -4880,20 +4953,20 @@
     "gy",
     "gz"
    ],
-   "participants": 5,
+   "participants": 4,
    "participants_from_streams": true,
-   "streams": 19,
+   "streams": 15,
    "task_keys": 10,
    "tasks": 10,
-   "entries": 78,
-   "repetitions": 560,
-   "repetitions_stored": 560,
-   "hours": 0.411,
-   "median_cadence_s": 2.72,
-   "median_amplitude": 0.1826,
+   "entries": 57,
+   "repetitions": 410,
+   "repetitions_stored": 410,
+   "hours": 0.301,
+   "median_cadence_s": 2.848,
+   "median_amplitude": 0.1849,
    "median_p2p": 0.6285,
-   "median_periodicity": 0.5737,
-   "median_snr_db": 3.5688,
+   "median_periodicity": 0.5961,
+   "median_snr_db": 3.8205,
    "quality_index": 0.7038,
    "source_n": 5,
    "source_tasks": 10,
@@ -4901,8 +4974,8 @@
    "task_table": [
     {
      "task": "Bench press - heavy (5 repetitions)",
-     "entries": 13,
-     "repetitions": 65,
+     "entries": 9,
+     "repetitions": 45,
      "median_cadence_s": 2.848,
      "median_amplitude": 0.1643,
      "median_p2p": 0.5756,
@@ -4911,8 +4984,8 @@
     },
     {
      "task": "Bench press - medium (10 repetitions)",
-     "entries": 6,
-     "repetitions": 60,
+     "entries": 3,
+     "repetitions": 30,
      "median_cadence_s": 2.32,
      "median_amplitude": 0.1755,
      "median_p2p": 0.6554,
@@ -4921,28 +4994,28 @@
     },
     {
      "task": "Bent-over row - heavy (5 repetitions)",
-     "entries": 6,
-     "repetitions": 30,
-     "median_cadence_s": 1.696,
-     "median_amplitude": 0.2571,
-     "median_p2p": 0.8292,
-     "median_periodicity": 0.622,
+     "entries": 4,
+     "repetitions": 20,
+     "median_cadence_s": 1.712,
+     "median_amplitude": 0.2879,
+     "median_p2p": 0.9758,
+     "median_periodicity": 0.6321,
      "quality_index": 0.763
     },
     {
      "task": "Bent-over row - medium (10 repetitions)",
-     "entries": 7,
-     "repetitions": 70,
-     "median_cadence_s": 2.08,
-     "median_amplitude": 0.2449,
-     "median_p2p": 0.8847,
-     "median_periodicity": 0.7602,
-     "quality_index": 0.8484
+     "entries": 4,
+     "repetitions": 40,
+     "median_cadence_s": 2.016,
+     "median_amplitude": 0.2557,
+     "median_p2p": 0.9065,
+     "median_periodicity": 0.7727,
+     "quality_index": 0.8538
     },
     {
      "task": "Deadlift - heavy (5 repetitions)",
-     "entries": 2,
-     "repetitions": 10,
+     "entries": 1,
+     "repetitions": 5,
      "median_cadence_s": 3.232,
      "median_amplitude": 0.1538,
      "median_p2p": 0.4611,
@@ -4951,23 +5024,23 @@
     },
     {
      "task": "Deadlift - medium (10 repetitions)",
-     "entries": 9,
-     "repetitions": 90,
-     "median_cadence_s": 2.944,
-     "median_amplitude": 0.1803,
-     "median_p2p": 0.5984,
-     "median_periodicity": 0.699,
-     "quality_index": 0.7485
+     "entries": 6,
+     "repetitions": 60,
+     "median_cadence_s": 2.976,
+     "median_amplitude": 0.1748,
+     "median_p2p": 0.5754,
+     "median_periodicity": 0.7203,
+     "quality_index": 0.7505
     },
     {
      "task": "Overhead press - heavy (5 repetitions)",
-     "entries": 14,
-     "repetitions": 70,
-     "median_cadence_s": 2.976,
-     "median_amplitude": 0.1668,
-     "median_p2p": 0.568,
-     "median_periodicity": 0.5682,
-     "quality_index": 0.6717
+     "entries": 11,
+     "repetitions": 55,
+     "median_cadence_s": 3.008,
+     "median_amplitude": 0.1683,
+     "median_p2p": 0.5924,
+     "median_periodicity": 0.5102,
+     "quality_index": 0.6395
     },
     {
      "task": "Overhead press - medium (10 repetitions)",
@@ -4981,11 +5054,11 @@
     },
     {
      "task": "Squat - heavy (5 repetitions)",
-     "entries": 9,
-     "repetitions": 45,
-     "median_cadence_s": 3.872,
-     "median_amplitude": 0.1152,
-     "median_p2p": 0.3935,
+     "entries": 7,
+     "repetitions": 35,
+     "median_cadence_s": 3.488,
+     "median_amplitude": 0.1691,
+     "median_p2p": 0.5989,
      "median_periodicity": 0.5243,
      "quality_index": 0.6332
     },
@@ -5006,7 +5079,7 @@
    "display": "uLift",
    "year": 2024,
    "odra_class": "Fitness",
-   "licence": "none stated",
+   "license": "none stated",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "script",
@@ -5040,7 +5113,7 @@
    "source_reps": 23738,
    "task_table": [
     {
-     "task": "ARM_CURL",
+     "task": "Arm curl",
      "entries": 157,
      "repetitions": 1593,
      "median_cadence_s": 2.245,
@@ -5050,7 +5123,7 @@
      "quality_index": 0.7058
     },
     {
-     "task": "BACK_SQUAT",
+     "task": "Back squat",
      "entries": 157,
      "repetitions": 1560,
      "median_cadence_s": 2.21,
@@ -5060,7 +5133,7 @@
      "quality_index": 0.73
     },
     {
-     "task": "BB_BENT_OVER_ROW",
+     "task": "Barbell bent-over row",
      "entries": 156,
      "repetitions": 1580,
      "median_cadence_s": 1.8596,
@@ -5070,7 +5143,7 @@
      "quality_index": 0.7179
     },
     {
-     "task": "BB_MILITARY_PRESS",
+     "task": "Barbell military press",
      "entries": 156,
      "repetitions": 1502,
      "median_cadence_s": 2.1883,
@@ -5080,7 +5153,7 @@
      "quality_index": 0.674
     },
     {
-     "task": "BENCH_PRESS",
+     "task": "Bench press",
      "entries": 157,
      "repetitions": 1575,
      "median_cadence_s": 2.1833,
@@ -5090,7 +5163,7 @@
      "quality_index": 0.7082
     },
     {
-     "task": "BURPEE",
+     "task": "Burpee",
      "entries": 158,
      "repetitions": 1540,
      "median_cadence_s": 2.9575,
@@ -5100,7 +5173,7 @@
      "quality_index": 0.5698
     },
     {
-     "task": "DEADLIFT",
+     "task": "Deadlift",
      "entries": 157,
      "repetitions": 1567,
      "median_cadence_s": 2.6717,
@@ -5110,7 +5183,7 @@
      "quality_index": 0.7514
     },
     {
-     "task": "GOOD_MORNING",
+     "task": "Good morning",
      "entries": 157,
      "repetitions": 1575,
      "median_cadence_s": 2.52,
@@ -5120,7 +5193,7 @@
      "quality_index": 0.709
     },
     {
-     "task": "JUMPING_JACK",
+     "task": "Jumping jack",
      "entries": 158,
      "repetitions": 1733,
      "median_cadence_s": 0.9561,
@@ -5130,7 +5203,7 @@
      "quality_index": 0.4262
     },
     {
-     "task": "LATERAL_RAISE",
+     "task": "Lateral raise",
      "entries": 157,
      "repetitions": 1599,
      "median_cadence_s": 1.905,
@@ -5140,7 +5213,7 @@
      "quality_index": 0.7558
     },
     {
-     "task": "LEG_RAISED_CRUNCH",
+     "task": "Leg-raised crunch",
      "entries": 157,
      "repetitions": 1598,
      "median_cadence_s": 1.5567,
@@ -5150,7 +5223,7 @@
      "quality_index": 0.6129
     },
     {
-     "task": "LUNGE",
+     "task": "Lunge",
      "entries": 157,
      "repetitions": 1576,
      "median_cadence_s": 2.5933,
@@ -5160,7 +5233,7 @@
      "quality_index": 0.6251
     },
     {
-     "task": "PUSH_PRESS",
+     "task": "Push press",
      "entries": 157,
      "repetitions": 1559,
      "median_cadence_s": 1.9983,
@@ -5170,7 +5243,7 @@
      "quality_index": 0.6269
     },
     {
-     "task": "PUSH_UP",
+     "task": "Push-up",
      "entries": 157,
      "repetitions": 1593,
      "median_cadence_s": 1.497,
@@ -5180,7 +5253,7 @@
      "quality_index": 0.4001
     },
     {
-     "task": "SQUAT",
+     "task": "Squat",
      "entries": 157,
      "repetitions": 1588,
      "median_cadence_s": 1.9967,
@@ -5196,10 +5269,10 @@
    "display": "DWC-Rehab",
    "year": 2024,
    "odra_class": "Rehab",
-   "licence": "none stated",
+   "license": "none stated",
    "population": "unimpaired",
    "condition": "",
-   "redistribution": "script",
+   "redistribution": "permission",
    "doi": "10.1609/aaai.v38i9.28869",
    "source_url": "https://github.com/cvlab-stonybrook/ExRAC",
    "introduced_here": false,
@@ -5289,7 +5362,7 @@
    "display": "JU-IMU-ROM-ND",
    "year": 2023,
    "odra_class": "Rehab",
-   "licence": "CC BY-NC-ND 4.0",
+   "license": "CC BY-NC-ND 4.0",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "prohibited",
@@ -5326,7 +5399,7 @@
    "source_reps": 1890,
    "task_table": [
     {
-     "task": "ElbFlex",
+     "task": "Elbow flexion",
      "entries": 27,
      "repetitions": 135,
      "median_cadence_s": 2.0025,
@@ -5336,107 +5409,7 @@
      "quality_index": 0.7032
     },
     {
-     "task": "FrontSupPro",
-     "entries": 27,
-     "repetitions": 135,
-     "median_cadence_s": 2.3875,
-     "median_amplitude": 1.3416,
-     "median_p2p": 4.4119,
-     "median_periodicity": 0.4141,
-     "quality_index": 0.5736
-    },
-    {
-     "task": "FrontWrstExt",
-     "entries": 27,
-     "repetitions": 135,
-     "median_cadence_s": 1.2775,
-     "median_amplitude": 0.761,
-     "median_p2p": 2.2757,
-     "median_periodicity": 0.2247,
-     "quality_index": 0.3896
-    },
-    {
-     "task": "FrontWrstFlex",
-     "entries": 27,
-     "repetitions": 135,
-     "median_cadence_s": 1.42,
-     "median_amplitude": 0.7238,
-     "median_p2p": 2.1547,
-     "median_periodicity": 0.2288,
-     "quality_index": 0.3782
-    },
-    {
-     "task": "PickCup",
-     "entries": 27,
-     "repetitions": 135,
-     "median_cadence_s": 3.4975,
-     "median_amplitude": 3.109,
-     "median_p2p": 10.1113,
-     "median_periodicity": 0.48,
-     "quality_index": 0.586
-    },
-    {
-     "task": "Scaption90",
-     "entries": 27,
-     "repetitions": 135,
-     "median_cadence_s": 1.725,
-     "median_amplitude": 4.2445,
-     "median_p2p": 13.0785,
-     "median_periodicity": 0.6525,
-     "quality_index": 0.7631
-    },
-    {
-     "task": "ShAbd90",
-     "entries": 27,
-     "repetitions": 135,
-     "median_cadence_s": 2.2775,
-     "median_amplitude": 3.962,
-     "median_p2p": 11.3096,
-     "median_periodicity": 0.6144,
-     "quality_index": 0.727
-    },
-    {
-     "task": "ShExt",
-     "entries": 27,
-     "repetitions": 135,
-     "median_cadence_s": 2.415,
-     "median_amplitude": 1.5248,
-     "median_p2p": 5.182,
-     "median_periodicity": 0.5658,
-     "quality_index": 0.644
-    },
-    {
-     "task": "ShFlex90",
-     "entries": 27,
-     "repetitions": 135,
-     "median_cadence_s": 2.1925,
-     "median_amplitude": 3.8945,
-     "median_p2p": 12.0836,
-     "median_periodicity": 0.614,
-     "quality_index": 0.7541
-    },
-    {
-     "task": "ShHorAdd",
-     "entries": 27,
-     "repetitions": 135,
-     "median_cadence_s": 2.9075,
-     "median_amplitude": 1.0931,
-     "median_p2p": 3.3121,
-     "median_periodicity": 0.345,
-     "quality_index": 0.4761
-    },
-    {
-     "task": "ShRot",
-     "entries": 27,
-     "repetitions": 135,
-     "median_cadence_s": 3.0975,
-     "median_amplitude": 1.1912,
-     "median_p2p": 3.757,
-     "median_periodicity": 0.3618,
-     "quality_index": 0.5192
-    },
-    {
-     "task": "SupPro",
+     "task": "Forearm supination and pronation",
      "entries": 27,
      "repetitions": 135,
      "median_cadence_s": 2.455,
@@ -5446,7 +5419,87 @@
      "quality_index": 0.4934
     },
     {
-     "task": "WrstExt",
+     "task": "Forearm supination and pronation (arm in front)",
+     "entries": 27,
+     "repetitions": 135,
+     "median_cadence_s": 2.3875,
+     "median_amplitude": 1.3416,
+     "median_p2p": 4.4119,
+     "median_periodicity": 0.4141,
+     "quality_index": 0.5736
+    },
+    {
+     "task": "Pick up a cup",
+     "entries": 27,
+     "repetitions": 135,
+     "median_cadence_s": 3.4975,
+     "median_amplitude": 3.109,
+     "median_p2p": 10.1113,
+     "median_periodicity": 0.48,
+     "quality_index": 0.586
+    },
+    {
+     "task": "Scaption to 90 degrees",
+     "entries": 27,
+     "repetitions": 135,
+     "median_cadence_s": 1.725,
+     "median_amplitude": 4.2445,
+     "median_p2p": 13.0785,
+     "median_periodicity": 0.6525,
+     "quality_index": 0.7631
+    },
+    {
+     "task": "Shoulder abduction to 90 degrees",
+     "entries": 27,
+     "repetitions": 135,
+     "median_cadence_s": 2.2775,
+     "median_amplitude": 3.962,
+     "median_p2p": 11.3096,
+     "median_periodicity": 0.6144,
+     "quality_index": 0.727
+    },
+    {
+     "task": "Shoulder extension",
+     "entries": 27,
+     "repetitions": 135,
+     "median_cadence_s": 2.415,
+     "median_amplitude": 1.5248,
+     "median_p2p": 5.182,
+     "median_periodicity": 0.5658,
+     "quality_index": 0.644
+    },
+    {
+     "task": "Shoulder flexion to 90 degrees",
+     "entries": 27,
+     "repetitions": 135,
+     "median_cadence_s": 2.1925,
+     "median_amplitude": 3.8945,
+     "median_p2p": 12.0836,
+     "median_periodicity": 0.614,
+     "quality_index": 0.7541
+    },
+    {
+     "task": "Shoulder horizontal adduction",
+     "entries": 27,
+     "repetitions": 135,
+     "median_cadence_s": 2.9075,
+     "median_amplitude": 1.0931,
+     "median_p2p": 3.3121,
+     "median_periodicity": 0.345,
+     "quality_index": 0.4761
+    },
+    {
+     "task": "Shoulder internal and external rotation",
+     "entries": 27,
+     "repetitions": 135,
+     "median_cadence_s": 3.0975,
+     "median_amplitude": 1.1912,
+     "median_p2p": 3.757,
+     "median_periodicity": 0.3618,
+     "quality_index": 0.5192
+    },
+    {
+     "task": "Wrist extension",
      "entries": 27,
      "repetitions": 135,
      "median_cadence_s": 1.45,
@@ -5456,7 +5509,17 @@
      "quality_index": 0.3425
     },
     {
-     "task": "WrstFlex",
+     "task": "Wrist extension (arm in front)",
+     "entries": 27,
+     "repetitions": 135,
+     "median_cadence_s": 1.2775,
+     "median_amplitude": 0.761,
+     "median_p2p": 2.2757,
+     "median_periodicity": 0.2247,
+     "quality_index": 0.3896
+    },
+    {
+     "task": "Wrist flexion",
      "entries": 27,
      "repetitions": 135,
      "median_cadence_s": 1.5375,
@@ -5464,6 +5527,16 @@
      "median_p2p": 2.7221,
      "median_periodicity": 0.2336,
      "quality_index": 0.4545
+    },
+    {
+     "task": "Wrist flexion (arm in front)",
+     "entries": 27,
+     "repetitions": 135,
+     "median_cadence_s": 1.42,
+     "median_amplitude": 0.7238,
+     "median_p2p": 2.1547,
+     "median_periodicity": 0.2288,
+     "quality_index": 0.3782
     }
    ]
   },
@@ -5472,7 +5545,7 @@
    "display": "JU-IMU-ROM-Stroke",
    "year": 2023,
    "odra_class": "Rehab",
-   "licence": "CC BY-NC-ND 4.0",
+   "license": "CC BY-NC-ND 4.0",
    "population": "impaired",
    "condition": "hemiparetic stroke",
    "redistribution": "prohibited",
@@ -5509,7 +5582,7 @@
    "source_reps": 980,
    "task_table": [
     {
-     "task": "ElbFlex",
+     "task": "Elbow flexion",
      "entries": 14,
      "repetitions": 70,
      "median_cadence_s": 2.3312,
@@ -5519,107 +5592,7 @@
      "quality_index": 0.6155
     },
     {
-     "task": "FrontSupPro",
-     "entries": 14,
-     "repetitions": 70,
-     "median_cadence_s": 3.0287,
-     "median_amplitude": 1.1213,
-     "median_p2p": 3.5415,
-     "median_periodicity": 0.2818,
-     "quality_index": 0.3562
-    },
-    {
-     "task": "FrontWrstExt",
-     "entries": 14,
-     "repetitions": 70,
-     "median_cadence_s": 1.5688,
-     "median_amplitude": 0.8675,
-     "median_p2p": 2.812,
-     "median_periodicity": 0.2128,
-     "quality_index": 0.3753
-    },
-    {
-     "task": "FrontWrstFlex",
-     "entries": 14,
-     "repetitions": 70,
-     "median_cadence_s": 1.7875,
-     "median_amplitude": 1.0539,
-     "median_p2p": 3.2174,
-     "median_periodicity": 0.2411,
-     "quality_index": 0.4473
-    },
-    {
-     "task": "PickCup",
-     "entries": 14,
-     "repetitions": 70,
-     "median_cadence_s": 4.595,
-     "median_amplitude": 1.8962,
-     "median_p2p": 5.7145,
-     "median_periodicity": 0.3616,
-     "quality_index": 0.4167
-    },
-    {
-     "task": "Scaption90",
-     "entries": 14,
-     "repetitions": 70,
-     "median_cadence_s": 1.8075,
-     "median_amplitude": 3.9642,
-     "median_p2p": 12.2437,
-     "median_periodicity": 0.6025,
-     "quality_index": 0.7205
-    },
-    {
-     "task": "ShAbd90",
-     "entries": 14,
-     "repetitions": 70,
-     "median_cadence_s": 2.5675,
-     "median_amplitude": 2.7577,
-     "median_p2p": 9.1267,
-     "median_periodicity": 0.4641,
-     "quality_index": 0.646
-    },
-    {
-     "task": "ShExt",
-     "entries": 14,
-     "repetitions": 70,
-     "median_cadence_s": 2.0888,
-     "median_amplitude": 1.4817,
-     "median_p2p": 4.7719,
-     "median_periodicity": 0.496,
-     "quality_index": 0.541
-    },
-    {
-     "task": "ShFlex90",
-     "entries": 14,
-     "repetitions": 70,
-     "median_cadence_s": 2.2375,
-     "median_amplitude": 3.3945,
-     "median_p2p": 10.2411,
-     "median_periodicity": 0.4812,
-     "quality_index": 0.6674
-    },
-    {
-     "task": "ShHorAdd",
-     "entries": 14,
-     "repetitions": 70,
-     "median_cadence_s": 3.6625,
-     "median_amplitude": 1.292,
-     "median_p2p": 4.0672,
-     "median_periodicity": 0.2415,
-     "quality_index": 0.4251
-    },
-    {
-     "task": "ShRot",
-     "entries": 14,
-     "repetitions": 70,
-     "median_cadence_s": 3.5513,
-     "median_amplitude": 1.0119,
-     "median_p2p": 3.4282,
-     "median_periodicity": 0.2637,
-     "quality_index": 0.3903
-    },
-    {
-     "task": "SupPro",
+     "task": "Forearm supination and pronation",
      "entries": 14,
      "repetitions": 70,
      "median_cadence_s": 2.9162,
@@ -5629,7 +5602,87 @@
      "quality_index": 0.3444
     },
     {
-     "task": "WrstExt",
+     "task": "Forearm supination and pronation (arm in front)",
+     "entries": 14,
+     "repetitions": 70,
+     "median_cadence_s": 3.0287,
+     "median_amplitude": 1.1213,
+     "median_p2p": 3.5415,
+     "median_periodicity": 0.2818,
+     "quality_index": 0.3562
+    },
+    {
+     "task": "Pick up a cup",
+     "entries": 14,
+     "repetitions": 70,
+     "median_cadence_s": 4.595,
+     "median_amplitude": 1.8962,
+     "median_p2p": 5.7145,
+     "median_periodicity": 0.3616,
+     "quality_index": 0.4167
+    },
+    {
+     "task": "Scaption to 90 degrees",
+     "entries": 14,
+     "repetitions": 70,
+     "median_cadence_s": 1.8075,
+     "median_amplitude": 3.9642,
+     "median_p2p": 12.2437,
+     "median_periodicity": 0.6025,
+     "quality_index": 0.7205
+    },
+    {
+     "task": "Shoulder abduction to 90 degrees",
+     "entries": 14,
+     "repetitions": 70,
+     "median_cadence_s": 2.5675,
+     "median_amplitude": 2.7577,
+     "median_p2p": 9.1267,
+     "median_periodicity": 0.4641,
+     "quality_index": 0.646
+    },
+    {
+     "task": "Shoulder extension",
+     "entries": 14,
+     "repetitions": 70,
+     "median_cadence_s": 2.0888,
+     "median_amplitude": 1.4817,
+     "median_p2p": 4.7719,
+     "median_periodicity": 0.496,
+     "quality_index": 0.541
+    },
+    {
+     "task": "Shoulder flexion to 90 degrees",
+     "entries": 14,
+     "repetitions": 70,
+     "median_cadence_s": 2.2375,
+     "median_amplitude": 3.3945,
+     "median_p2p": 10.2411,
+     "median_periodicity": 0.4812,
+     "quality_index": 0.6674
+    },
+    {
+     "task": "Shoulder horizontal adduction",
+     "entries": 14,
+     "repetitions": 70,
+     "median_cadence_s": 3.6625,
+     "median_amplitude": 1.292,
+     "median_p2p": 4.0672,
+     "median_periodicity": 0.2415,
+     "quality_index": 0.4251
+    },
+    {
+     "task": "Shoulder internal and external rotation",
+     "entries": 14,
+     "repetitions": 70,
+     "median_cadence_s": 3.5513,
+     "median_amplitude": 1.0119,
+     "median_p2p": 3.4282,
+     "median_periodicity": 0.2637,
+     "quality_index": 0.3903
+    },
+    {
+     "task": "Wrist extension",
      "entries": 14,
      "repetitions": 70,
      "median_cadence_s": 1.6738,
@@ -5639,7 +5692,17 @@
      "quality_index": 0.421
     },
     {
-     "task": "WrstFlex",
+     "task": "Wrist extension (arm in front)",
+     "entries": 14,
+     "repetitions": 70,
+     "median_cadence_s": 1.5688,
+     "median_amplitude": 0.8675,
+     "median_p2p": 2.812,
+     "median_periodicity": 0.2128,
+     "quality_index": 0.3753
+    },
+    {
+     "task": "Wrist flexion",
      "entries": 14,
      "repetitions": 70,
      "median_cadence_s": 1.8887,
@@ -5647,6 +5710,16 @@
      "median_p2p": 4.8843,
      "median_periodicity": 0.3007,
      "quality_index": 0.4271
+    },
+    {
+     "task": "Wrist flexion (arm in front)",
+     "entries": 14,
+     "repetitions": 70,
+     "median_cadence_s": 1.7875,
+     "median_amplitude": 1.0539,
+     "median_p2p": 3.2174,
+     "median_periodicity": 0.2411,
+     "quality_index": 0.4473
     }
    ]
   },
@@ -5655,7 +5728,7 @@
    "display": "\u201cPTExercises\u201d",
    "year": 2022,
    "odra_class": "Rehab",
-   "licence": "CC BY 4.0",
+   "license": "CC BY 4.0",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "included",
@@ -5675,24 +5748,24 @@
    "participants": 5,
    "participants_from_streams": true,
    "streams": 5,
-   "task_keys": 24,
-   "tasks": 8,
-   "entries": 120,
-   "repetitions": 1200,
-   "repetitions_stored": 1200,
-   "hours": 2.448,
-   "median_cadence_s": 6.028,
-   "median_amplitude": 0.8799,
-   "median_p2p": 2.9932,
-   "median_periodicity": 0.6137,
-   "median_snr_db": -11.1113,
-   "quality_index": 0.4389,
+   "task_keys": 21,
+   "tasks": 7,
+   "entries": 105,
+   "repetitions": 1050,
+   "repetitions_stored": 1050,
+   "hours": 2.138,
+   "median_cadence_s": 6.024,
+   "median_amplitude": 1.2392,
+   "median_p2p": 3.6376,
+   "median_periodicity": 0.6474,
+   "median_snr_db": -9.8655,
+   "quality_index": 0.4583,
    "source_n": 5,
    "source_tasks": 8,
    "source_reps": 1200,
    "task_table": [
     {
-     "task": "Prone elbow extension_correct",
+     "task": "Prone elbow extension - correct",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 10.0,
@@ -5702,7 +5775,7 @@
      "quality_index": 0.3636
     },
     {
-     "task": "Prone elbow extension_fast",
+     "task": "Prone elbow extension - fast",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 6.0,
@@ -5712,7 +5785,7 @@
      "quality_index": 0.4347
     },
     {
-     "task": "Prone elbow extension_low amplitude",
+     "task": "Prone elbow extension - low amplitude",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 6.028,
@@ -5722,7 +5795,7 @@
      "quality_index": 0.4347
     },
     {
-     "task": "Prone right leg raise_correct",
+     "task": "Prone right leg raise - correct",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 10.0,
@@ -5732,7 +5805,7 @@
      "quality_index": 0.3811
     },
     {
-     "task": "Prone right leg raise_fast",
+     "task": "Prone right leg raise - fast",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 6.0,
@@ -5742,7 +5815,7 @@
      "quality_index": 0.4405
     },
     {
-     "task": "Prone right leg raise_low amplitude",
+     "task": "Prone right leg raise - low amplitude",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 5.916,
@@ -5752,37 +5825,7 @@
      "quality_index": 0.4432
     },
     {
-     "task": "Seated forward trunk bend_correct",
-     "entries": 5,
-     "repetitions": 50,
-     "median_cadence_s": 10.0,
-     "median_amplitude": 0.0356,
-     "median_p2p": 0.1023,
-     "median_periodicity": 0.202,
-     "quality_index": 0.1989
-    },
-    {
-     "task": "Seated forward trunk bend_fast",
-     "entries": 5,
-     "repetitions": 50,
-     "median_cadence_s": 6.0,
-     "median_amplitude": 0.1043,
-     "median_p2p": 0.2774,
-     "median_periodicity": 0.2794,
-     "quality_index": 0.2486
-    },
-    {
-     "task": "Seated forward trunk bend_low amplitude",
-     "entries": 5,
-     "repetitions": 50,
-     "median_cadence_s": 6.432,
-     "median_amplitude": 0.0362,
-     "median_p2p": 0.1089,
-     "median_periodicity": 0.2036,
-     "quality_index": 0.2136
-    },
-    {
-     "task": "Seated right knee extension_correct",
+     "task": "Seated right knee extension - correct",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 10.0,
@@ -5792,7 +5835,7 @@
      "quality_index": 0.3931
     },
     {
-     "task": "Seated right knee extension_fast",
+     "task": "Seated right knee extension - fast",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 6.0,
@@ -5802,7 +5845,7 @@
      "quality_index": 0.4586
     },
     {
-     "task": "Seated right knee extension_low amplitude",
+     "task": "Seated right knee extension - low amplitude",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 6.104,
@@ -5812,7 +5855,7 @@
      "quality_index": 0.5345
     },
     {
-     "task": "Seated weighted elbow flexion_correct",
+     "task": "Seated weighted elbow flexion - correct",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 10.0,
@@ -5822,7 +5865,7 @@
      "quality_index": 0.3926
     },
     {
-     "task": "Seated weighted elbow flexion_fast",
+     "task": "Seated weighted elbow flexion - fast",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 6.0,
@@ -5832,7 +5875,7 @@
      "quality_index": 0.4917
     },
     {
-     "task": "Seated weighted elbow flexion_low amplitude",
+     "task": "Seated weighted elbow flexion - low amplitude",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 5.404,
@@ -5842,7 +5885,7 @@
      "quality_index": 0.5779
     },
     {
-     "task": "Side-lying right leg raise_correct",
+     "task": "Side-lying right leg raise - correct",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 10.0,
@@ -5852,7 +5895,7 @@
      "quality_index": 0.3732
     },
     {
-     "task": "Side-lying right leg raise_fast",
+     "task": "Side-lying right leg raise - fast",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 6.0,
@@ -5862,7 +5905,7 @@
      "quality_index": 0.5127
     },
     {
-     "task": "Side-lying right leg raise_low amplitude",
+     "task": "Side-lying right leg raise - low amplitude",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 6.304,
@@ -5872,7 +5915,7 @@
      "quality_index": 0.4945
     },
     {
-     "task": "Standing weighted shoulder abduction_correct",
+     "task": "Standing weighted shoulder abduction - correct",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 10.0,
@@ -5882,7 +5925,7 @@
      "quality_index": 0.4605
     },
     {
-     "task": "Standing weighted shoulder abduction_fast",
+     "task": "Standing weighted shoulder abduction - fast",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 6.0,
@@ -5892,7 +5935,7 @@
      "quality_index": 0.5059
     },
     {
-     "task": "Standing weighted shoulder abduction_low amplitude",
+     "task": "Standing weighted shoulder abduction - low amplitude",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 5.44,
@@ -5902,7 +5945,7 @@
      "quality_index": 0.6105
     },
     {
-     "task": "Supine right straight-leg raise_correct",
+     "task": "Supine right straight-leg raise - correct",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 10.0,
@@ -5912,7 +5955,7 @@
      "quality_index": 0.4387
     },
     {
-     "task": "Supine right straight-leg raise_fast",
+     "task": "Supine right straight-leg raise - fast",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 6.0,
@@ -5922,7 +5965,7 @@
      "quality_index": 0.4391
     },
     {
-     "task": "Supine right straight-leg raise_low amplitude",
+     "task": "Supine right straight-leg raise - low amplitude",
      "entries": 5,
      "repetitions": 50,
      "median_cadence_s": 6.024,
@@ -5938,7 +5981,7 @@
    "display": "RehabSimUCI",
    "year": 2026,
    "odra_class": "Rehab",
-   "licence": "CC BY 4.0",
+   "license": "CC BY 4.0",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "included",
@@ -5971,11 +6014,11 @@
    "median_snr_db": 1.2662,
    "quality_index": 0.6619,
    "source_n": 20,
-   "source_tasks": 12,
-   "source_reps": 6310,
+   "source_tasks": 16,
+   "source_reps": 9088,
    "task_table": [
     {
-     "task": "A10",
+     "task": "A10 - Shoulder rotation",
      "entries": 20,
      "repetitions": 547,
      "median_cadence_s": 2.0459,
@@ -5985,7 +6028,7 @@
      "quality_index": 0.456
     },
     {
-     "task": "A2",
+     "task": "A2 - Reach to target 1",
      "entries": 19,
      "repetitions": 880,
      "median_cadence_s": 1.2125,
@@ -5995,7 +6038,7 @@
      "quality_index": 0.4796
     },
     {
-     "task": "A4",
+     "task": "A4 - Reach to target 2",
      "entries": 20,
      "repetitions": 970,
      "median_cadence_s": 1.158,
@@ -6005,7 +6048,7 @@
      "quality_index": 0.48
     },
     {
-     "task": "A6",
+     "task": "A6 - Wrist supination",
      "entries": 20,
      "repetitions": 485,
      "median_cadence_s": 2.3095,
@@ -6015,7 +6058,7 @@
      "quality_index": 0.5736
     },
     {
-     "task": "A7",
+     "task": "A7 - Bicep curl",
      "entries": 20,
      "repetitions": 1110,
      "median_cadence_s": 1.5623,
@@ -6025,7 +6068,7 @@
      "quality_index": 0.7067
     },
     {
-     "task": "A9",
+     "task": "A9 - Shoulder abduction",
      "entries": 20,
      "repetitions": 475,
      "median_cadence_s": 2.1829,
@@ -6035,7 +6078,7 @@
      "quality_index": 0.7715
     },
     {
-     "task": "C1",
+     "task": "C1 - Shoulder shrug",
      "entries": 20,
      "repetitions": 321,
      "median_cadence_s": 1.4762,
@@ -6045,7 +6088,7 @@
      "quality_index": 0.7059
     },
     {
-     "task": "C2",
+     "task": "C2 - Shoulder scaption",
      "entries": 20,
      "repetitions": 278,
      "median_cadence_s": 2.0333,
@@ -6055,7 +6098,7 @@
      "quality_index": 0.8515
     },
     {
-     "task": "C3",
+     "task": "C3 - Shoulder abduction and adduction",
      "entries": 19,
      "repetitions": 323,
      "median_cadence_s": 2.06,
@@ -6065,7 +6108,7 @@
      "quality_index": 0.6993
     },
     {
-     "task": "C4",
+     "task": "C4 - Wrist extension",
      "entries": 20,
      "repetitions": 318,
      "median_cadence_s": 1.5092,
@@ -6075,7 +6118,7 @@
      "quality_index": 0.4531
     },
     {
-     "task": "C5",
+     "task": "C5 - Overhead elbow extension",
      "entries": 20,
      "repetitions": 296,
      "median_cadence_s": 1.8021,
@@ -6085,7 +6128,7 @@
      "quality_index": 0.7659
     },
     {
-     "task": "C6",
+     "task": "C6 - Triceps extension",
      "entries": 20,
      "repetitions": 307,
      "median_cadence_s": 1.6521,
@@ -6101,10 +6144,10 @@
    "display": "SPAR",
    "year": 2018,
    "odra_class": "Rehab",
-   "licence": "GPL-3.0",
+   "license": "GPL-3.0",
    "population": "unimpaired",
    "condition": "",
-   "redistribution": "prohibited",
+   "redistribution": "permission",
    "doi": "10.1088/1361-6579/aacfd9",
    "source_url": "https://github.com/dmbee/SPAR-dataset",
    "introduced_here": false,
@@ -6214,7 +6257,7 @@
    "display": "VIDIMU",
    "year": 2023,
    "odra_class": "Rehab",
-   "licence": "CC BY 4.0",
+   "license": "CC BY 4.0",
    "population": "unimpaired",
    "condition": "",
    "redistribution": "included",
@@ -6245,7 +6288,7 @@
    "quality_index": 0.5888,
    "source_n": 16,
    "source_tasks": 13,
-   "source_reps": 800,
+   "source_reps": 880,
    "task_table": [
     {
      "task": "Drink from Bottle (Left)",
@@ -6340,28 +6383,28 @@
   },
   {
    "population": "unimpaired",
-   "datasets": 23,
-   "participants": 536,
+   "datasets": 24,
+   "participants": 539,
    "tasks": 350,
-   "entries": 13309,
-   "repetitions": 201475,
-   "hours": 127.047,
-   "median_cadence_s": 2.174,
-   "median_p2p": 7.083,
-   "median_periodicity": 0.574,
-   "quality_index": 0.648
+   "entries": 13308,
+   "repetitions": 202151,
+   "hours": 128.045,
+   "median_cadence_s": 2.218,
+   "median_p2p": 6.783,
+   "median_periodicity": 0.606,
+   "quality_index": 0.649
   }
  ],
  "by_class": [
   {
    "odra_class": "ADL",
    "datasets": 5,
-   "participants": 111,
+   "participants": 110,
    "tasks": 81,
    "task_keys": 81,
-   "entries": 2503,
-   "repetitions": 74055,
-   "hours": 32.956,
+   "entries": 2491,
+   "repetitions": 73500,
+   "hours": 32.76,
    "median_cadence_s": 1.718,
    "median_p2p": 6.568,
    "median_periodicity": 0.414,
@@ -6369,27 +6412,27 @@
   },
   {
    "odra_class": "Fitness",
-   "datasets": 13,
-   "participants": 325,
-   "tasks": 226,
-   "task_keys": 361,
-   "entries": 9900,
-   "repetitions": 108884,
-   "hours": 81.759,
-   "median_cadence_s": 2.346,
-   "median_p2p": 8.963,
-   "median_periodicity": 0.622,
-   "quality_index": 0.668
+   "datasets": 14,
+   "participants": 329,
+   "tasks": 227,
+   "task_keys": 364,
+   "entries": 9926,
+   "repetitions": 110265,
+   "hours": 83.263,
+   "median_cadence_s": 2.389,
+   "median_p2p": 7.723,
+   "median_periodicity": 0.619,
+   "quality_index": 0.663
   },
   {
    "odra_class": "Rehab",
    "datasets": 7,
    "participants": 133,
-   "tasks": 67,
-   "task_keys": 83,
-   "entries": 1480,
-   "repetitions": 20655,
-   "hours": 14.25,
+   "tasks": 66,
+   "task_keys": 80,
+   "entries": 1465,
+   "repetitions": 20505,
+   "hours": 13.94,
    "median_cadence_s": 2.239,
    "median_p2p": 5.141,
    "median_periodicity": 0.543,

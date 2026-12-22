@@ -85,7 +85,7 @@ def dataset_summary(key, rows):
         "population": meta.get("population", "unimpaired"),
         "condition": meta.get("condition") or "",
         "redistribution": meta["redistribution"],
-        "licence": meta["licence"],
+        "license": meta["license"],
         "fs_hz": meta["fs"],
         "participants": meta["n_used"] if not meta.get("n_from_streams", True) else derived_n,
         "participants_from_streams": bool(meta.get("n_from_streams", True)),
@@ -164,7 +164,7 @@ def figure_class_totals(summary, path):
     import matplotlib.pyplot as plt
 
     classes = list(metadata.CLASSES)
-    colours = {"Fitness": "#3f6fb5", "Rehab": "#c05b4d", "ADL": "#5c9e6a"}
+    colors = {"Fitness": "#3f6fb5", "Rehab": "#c05b4d", "ADL": "#5c9e6a"}
     fields = [("participants", "Participants"), ("tasks", "Distinct tasks"),
               ("repetitions", "Repetitions")]
 
@@ -176,7 +176,7 @@ def figure_class_totals(summary, path):
         # wedge percentages, which sit at 0.78 of the radius, running into them.
         wedges, _, autotexts = ax.pie(
             vals, labels=None, autopct=lambda p: "%.0f%%" % p, startangle=90,
-            pctdistance=0.82, colors=[colours[c] for c in classes],
+            pctdistance=0.82, colors=[colors[c] for c in classes],
             wedgeprops=dict(width=0.36, edgecolor="white"))
         for t in autotexts:
             t.set_color("white")
@@ -221,7 +221,7 @@ def _grouped_bars(ax, entries, col, label, annotate_fmt="%.2f", fs=1.0):
 
     bars = ax.bar(xpos, meds, color=[g[3] for g in GROUPS], width=.72,
                   edgecolor="white", linewidth=.8, zorder=2)
-    # Population bars are hatched: ODRA-Rehab and ODRA-Impaired are close in hue, and colour
+    # Population bars are hatched: ODRA-Rehab and ODRA-Impaired are close in hue, and color
     # alone would suggest they are comparable members of one set rather than two groupings.
     for bar, (field, _, _, _) in zip(bars, GROUPS):
         if field == "population":
@@ -270,7 +270,7 @@ def figure_population_totals(summary, path):
     import matplotlib.pyplot as plt
 
     pops = list(metadata.POPULATIONS)
-    colours = {"unimpaired": "#8a919c", "impaired": "#b8443a"}
+    colors = {"unimpaired": "#8a919c", "impaired": "#b8443a"}
     fields = [("datasets", "Datasets"), ("participants", "Participants"),
               ("tasks", "Distinct tasks"), ("repetitions", "Repetitions")]
 
@@ -288,7 +288,7 @@ def figure_population_totals(summary, path):
     for pop in pops:
         share = np.array([100.0 * totals[pop][col] / grand[col] if grand[col] else 0
                           for col, _ in fields])
-        ax.barh(ypos, share, left=left, height=.6, color=colours[pop],
+        ax.barh(ypos, share, left=left, height=.6, color=colors[pop],
                 label="ODRA-%s" % pop.capitalize(), edgecolor="white", linewidth=.8)
         for y, w, l, (col, _) in zip(ypos, share, left, fields):
             n = totals[pop][col]
@@ -296,9 +296,9 @@ def figure_population_totals(summary, path):
                 ax.text(l + w / 2, y, "%s   %.1f%%" % (format(int(n), ","), w),
                         va="center", ha="center", color="white", fontsize=12)
             else:
-                # The impaired slice is too thin to label inside, so it is labelled outside.
+                # The impaired slice is too thin to label inside, so it is labeled outside.
                 ax.text(101.5, y, "%s   %.1f%%" % (format(int(n), ","), w),
-                        va="center", ha="left", color=colours[pop],
+                        va="center", ha="left", color=colors[pop],
                         fontsize=12, fontweight="bold")
         left = left + share
 
@@ -349,7 +349,7 @@ def figure_quality_by_dataset(entries, path):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
-    colours = {"Fitness": "#3f6fb5", "Rehab": "#c05b4d", "ADL": "#5c9e6a"}
+    colors = {"Fitness": "#3f6fb5", "Rehab": "#c05b4d", "ADL": "#5c9e6a"}
     order = (entries.groupby("dataset")["quality_index"].median()
              .sort_values().index.tolist())
     cls = entries.groupby("dataset")["odra_class"].first()
@@ -363,7 +363,7 @@ def figure_quality_by_dataset(entries, path):
     except TypeError:
         bp = ax.boxplot(parts, vert=False, **kw)
     for patch, d in zip(bp["boxes"], order):
-        patch.set_facecolor(colours[cls[d]])
+        patch.set_facecolor(colors[cls[d]])
         patch.set_alpha(0.75)
     for m in bp["medians"]:
         m.set_color("black")
@@ -383,7 +383,7 @@ def figure_quality_by_dataset(entries, path):
     ax.grid(axis="x", alpha=0.25)
     for spine in ("top", "right"):
         ax.spines[spine].set_visible(False)
-    handles = [plt.Rectangle((0, 0), 1, 1, color=colours[c]) for c in metadata.CLASSES]
+    handles = [plt.Rectangle((0, 0), 1, 1, color=colors[c]) for c in metadata.CLASSES]
     handles.append(plt.Line2D([], [], marker="D", linestyle="none", color="#b8443a",
                               markersize=9))
     # Below the axis: at this font size an in-axes legend covers the lowest-scoring boxes.
@@ -427,13 +427,13 @@ def figure_rankings(summary, path):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
-    colours = {"Fitness": "#3f6fb5", "Rehab": "#c05b4d", "ADL": "#5c9e6a"}
+    colors = {"Fitness": "#3f6fb5", "Rehab": "#c05b4d", "ADL": "#5c9e6a"}
     # Top row is what each dataset contributes, bottom row is how its signals behave. The
     # quality index is not repeated here: it is the primary outcome and has its own figures.
     # Peak-to-peak excursion is deliberately not one of the bottom-row panels. Sources publish
     # accelerometry in g or in m/s2 and VIDIMU in degrees, and the registry records no unit,
     # so ranking datasets on excursion would rank unit conventions. The three panels used here
-    # are all unit-free or in seconds, and so are comparable across all 25 datasets.
+    # are all unit-free or in seconds, and so are comparable across all datasets.
     cols = [("participants", "Participants"),
             ("tasks", "Distinct tasks"),
             ("repetitions", "Repetitions"),
@@ -444,7 +444,7 @@ def figure_rankings(summary, path):
     for n, (ax, (col, label)) in enumerate(zip(axs.ravel(), cols)):
         s = summary.dropna(subset=[col]).sort_values(col)
         ax.barh(s["dataset"], s[col],
-                color=[colours[c] for c in s["odra_class"]])
+                color=[colors[c] for c in s["odra_class"]])
         ax.set_xlabel("(%s) %s" % ("ABCDEF"[n], label), fontsize=18, labelpad=14)
         ax.tick_params(axis="y", labelsize=11)
         ax.tick_params(axis="x", labelsize=13)
@@ -457,7 +457,7 @@ def figure_rankings(summary, path):
             # This is the only panel that goes negative, and 0 dB is the meaningful boundary:
             # below it more power sits outside the repetition band than inside it.
             ax.axvline(0, color="#444", linewidth=1.0)
-    handles = [plt.Rectangle((0, 0), 1, 1, color=colours[c]) for c in metadata.CLASSES]
+    handles = [plt.Rectangle((0, 0), 1, 1, color=colors[c]) for c in metadata.CLASSES]
     fig.legend(handles, ["ODRA-" + c for c in metadata.CLASSES], loc="lower center",
                ncol=3, frameon=False, fontsize=17)
     # wspace has to clear the longest dataset name, which is drawn into the gap on its left.
@@ -537,14 +537,14 @@ def main():
                  % (len(summary), len(entries), format(int(entries["reps"].sum()), ",")))
         if missing:
             fh.write("not present locally, so not described: %s\n" % ", ".join(missing))
-        fh.write("\nODRA is a harmonisation of datasets published by other groups; only "
+        fh.write("\nODRA is a harmonization of datasets published by other groups; only "
                  "RehabSimUCI is introduced with this work.\n")
         fh.write("\n\nPER POPULATION\n==============\n")
         fh.write(by_population.to_string(index=False, float_format=lambda v: "%.3f" % v))
         fh.write("\n\n\nPER CLASS\n=========\n")
         fh.write(by_class.to_string(index=False, float_format=lambda v: "%.3f" % v))
         fh.write("\n\n\nPER DATASET\n===========\n")
-        fh.write(summary.drop(columns=["display", "licence"]).to_string(
+        fh.write(summary.drop(columns=["display", "license"]).to_string(
             index=False, float_format=lambda v: "%.3f" % v))
         write_rankings(fh, summary, "\n\nRANKINGS, ALL DATASETS")
         for c in metadata.CLASSES:
@@ -564,7 +564,7 @@ def main():
         tasks = per_task[per_task["dataset"] == row["dataset"]]
         payload["datasets"].append({
             "key": row["dataset"], "display": meta["display"], "year": meta["year"],
-            "odra_class": row["odra_class"], "licence": meta["licence"],
+            "odra_class": row["odra_class"], "license": meta["license"],
             "population": row["population"], "condition": row["condition"],
             "redistribution": meta["redistribution"], "doi": meta.get("doi"),
             "source_url": meta.get("source_url"),

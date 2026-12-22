@@ -1,7 +1,7 @@
 """Rebuild the ODRA pair for MM-Fit.
 
-MM-Fit states no licence for the inertial data, so rights to redistribute a reformatted copy
-were never granted. Download the original yourself and run this script.
+MM-Fit states no license for the inertial data. Its authors agreed in writing that ODRA may
+share this pair for research. This script reproduces it exactly.
 
     Source: https://mmfit.github.io
     Needs:  <source>/w<NN>/w<NN>_sw_<l|r>_acc.npy, _gyr.npy and w<NN>_labels.csv
@@ -13,14 +13,11 @@ both smartphones, heart rate and the 2D and 3D pose streams are not used.
 
 Changes:
 
-`lunges` is removed, deleting one entry per session per wrist. The wrist barely leads the
-movement, so it fails the same criterion applied elsewhere in ODRA.
-
 `bicep_curls` counts are halved, with odd totals rounded up so 31 becomes 16. The paper
 specifies "bicep curls (alternating arms)", so a watch on one wrist sees one movement cycle
 per two annotated repetitions. The other nine exercises keep their summed source labels.
 
-Streams are sessions crossed with wrists, `Subject w00 left` and `Subject w00 right`, not
+Streams are sessions crossed with wrists, `Workout w00 left` and `Workout w00 right`, not
 participants: ten people recorded the twenty-one sessions and the mapping is published on the
 dataset site rather than in the files, so participant identity cannot be recovered from the
 data. `datasets.yaml` records the participant count as 10 and marks it as not derivable from
@@ -37,7 +34,6 @@ from _common import parse_args, require, write_pair
 
 KEY = "MM-Fit"
 SIDES = {"l": "left", "r": "right"}
-EXCLUDE = {"lunges"}
 HALVED = {"bicep_curls"}
 
 
@@ -54,7 +50,6 @@ def main():
         require(os.path.join(root, "w00"), "the session folders")
 
     data, reps_out = {}, {}
-    dropped = 0
     for session in sessions:
         folder = os.path.join(root, session)
         with open(os.path.join(folder, "%s_labels.csv" % session), newline="") as fh:
@@ -67,13 +62,10 @@ def main():
                 continue
             acc = np.load(acc_path)
             gyr = np.load(gyr_path) if os.path.exists(gyr_path) else None
-            stream = "Subject %s %s" % (session, side)
+            stream = "Workout %s %s" % (session, side)
 
             by_exercise = {}
             for start, end, reps, exercise in labels:
-                if exercise in EXCLUDE:
-                    dropped += 1
-                    continue
                 sel = (acc[:, 0] >= start) & (acc[:, 0] <= end)
                 block = acc[sel][:, 2:5]
                 gblock = None
@@ -101,7 +93,6 @@ def main():
                 reps_out.setdefault(stream, {})[exercise] = n
         print("  %s done" % session, flush=True)
 
-    print("\nlunges entries not exported: %d" % dropped)
     write_pair(KEY, data, reps_out, args.out)
 
 

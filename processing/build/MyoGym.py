@@ -1,7 +1,7 @@
 """Rebuild the ODRA pair for MyoGym.
 
-MyoGym carries no licence, so rights to redistribute a reformatted copy were never granted.
-Download the original yourself and run this script; it reproduces the shared file exactly.
+MyoGym carries no license. A co-author agreed in writing that ODRA may use it. This script
+reproduces the shared pair exactly.
 
     Source: https://github.com/lok63/HAR-for-fitness-data
     Needs:  <source>/data/MyoGym/MyoGym.mat
@@ -12,10 +12,10 @@ raw_data_labels holds the exercise in column 1 (1-30, or 99 for NULL) and the pa
 column 2 (1-10). A Myo armband on the right forearm at 50 Hz. Each participant performed each
 of the 30 exercises as one set of ten repetitions.
 
-Changes: rows labelled 99 are the rest between sets and are dropped; the EMG channels and the
+Changes: rows labeled 99 are the rest between sets and are dropped; the EMG channels and the
 timestamps are not exported, the timestamps because they start at zero, are not monotonic and
 wrap at a signed 32-bit boundary. Two participant-and-exercise pairs were interrupted by a
-labelled rest and occupy two runs of rows; those runs are concatenated, because the label of
+labeled rest and occupy two runs of rows; those runs are concatenated, because the label of
 ten repetitions covers the whole set.
 """
 import os

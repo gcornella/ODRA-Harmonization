@@ -1,9 +1,7 @@
 """Rebuild the ODRA pair for SPAR.
 
-SPAR is GPL-3.0. That licence does permit modification and redistribution, but it is
-copyleft: distributing a derived file would attach GPL obligations to everything shipped
-alongside it. ODRA therefore does not redistribute it. Download the original yourself and run
-this script; it reproduces the shared file exactly.
+SPAR is GPL-3.0 in its repository. Its authors agreed in writing that ODRA may share this pair
+for research. This script reproduces it exactly.
 
     Source: https://github.com/dmbee/SPAR-dataset
     Needs:  <source>/csv/S<n>_E<e>_<L|R>.csv
