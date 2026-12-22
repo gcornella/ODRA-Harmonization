@@ -75,6 +75,6 @@ data["Subject 1"]["Squat"]["gx"]    # gyroscope, where the original has it
 reps["Subject 1"]["Squat"]          # one whole number
 ```
 
-Units and sampling rates are those of the original dataset. The sampling rates are in `datasets.yaml`. In SmartLift the gyroscope was sampled at 25 Hz and the accelerometer at 12.5 Hz, so its gyroscope lists are about twice as long.
+Units and sampling rates are those of the original dataset. Both are in `datasets.yaml`. In SmartLift the gyroscope was sampled at 25 Hz and the accelerometer at 12.5 Hz, so its gyroscope lists are about twice as long.
 
 VIDIMU recorded orientation only. Its files hold `roll`, `pitch` and `yaw` in degrees instead of `ax`, `ay` and `az`. The function `axes()` in `odra/io.py` returns the right three signals for every dataset.

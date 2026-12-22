@@ -266,7 +266,7 @@ ODRA_reps.json   reps[dataset][stream][task] -> repetitions performed
 
 The first key is the name of the dataset, because a name such as `Subject 1` is a different person
 in each one. The values are the same as in the separate files. The zip also holds
-`datasets.yaml`, with the sampling rate of every dataset, the licenses and citations, and the
+`datasets.yaml`, with the units and sampling rate of every dataset, the licenses and citations, and the
 cleaning instructions.
 
 ```python
@@ -284,7 +284,7 @@ for dataset, streams in reps.items():
 ```
 
 `ODRA_data.json` needs about 11 GB of memory to open. On a smaller computer, use the zips of the
-separate datasets. Units and sampling rates differ between datasets.
+separate datasets. Units and sampling rates differ between datasets; both are in `datasets.yaml`.
 
 ### Which datasets are shared
 
@@ -471,7 +471,7 @@ for stream, tasks in data.items():
 
 ```
 ODRA-Harmonization/
-├── datasets.yaml              registry: license, DOI, class, sampling rate, published figures
+├── datasets.yaml              registry: license, DOI, class, units, sampling rate, published figures
 ├── requirements.txt
 ├── odra/                      the package
 │   ├── io.py                  loading, stream parsing, channel resolution

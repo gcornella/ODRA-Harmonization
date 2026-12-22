@@ -12,6 +12,11 @@
 #                repo ships processing/build/<key>.py to rebuild the identical pair locally
 #   prohibited - the license forbids redistribution of derivatives; script only
 #
+# units: acc is the unit of ax, ay, az; gyro is the unit of gx, gy, gz; angle is the unit of
+#   roll, pitch, yaw. ODRA keeps the units of the source and converts nothing. Where a source
+#   does not state its units, they were identified from the signals: the acceleration from its
+#   size at rest, and the rotation rate from its size and how fast the direction of gravity turns.
+#
 # What was removed from each dataset, and why, is in docs/cleaning/.
 #
 # n / tasks / reps are the published source figures; *_used are what the ODRA pair contains.
@@ -35,6 +40,7 @@ datasets:
     population: unimpaired
     fs: 50
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: CC BY 4.0
     redistribution: included
     doi: 10.24432/C5GP6D
@@ -57,6 +63,8 @@ datasets:
     population: unimpaired
     fs: 50
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: deg/s}
+    units_note: "deg/s is the unit stated by the source, but the released gyroscope values have a nearly constant length of about 1.1, like a direction, so do not use them as a rotation rate"
     license: CC BY 4.0
     redistribution: included
     doi: 10.24432/C5TW22
@@ -78,6 +86,8 @@ datasets:
     population: unimpaired
     fs: 40
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: deg/s}
+    units_note: "the paper of the source states g for these sensors, but the released values are in m/s^2"
     license: none stated
     redistribution: script
     doi: null
@@ -98,6 +108,7 @@ datasets:
     population: unimpaired
     fs: 50
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: g, gyro: deg/s}
     license: none stated
     redistribution: permission
     terms: research use, with citation of the source paper
@@ -119,6 +130,7 @@ datasets:
     population: unimpaired
     fs: 50
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: g, gyro: rad/s}
     license: GPL-3.0
     redistribution: permission
     terms: research purposes, with citation of the source paper
@@ -141,6 +153,7 @@ datasets:
     population: unimpaired
     fs: 50
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: g, gyro: deg/s}
     license: CDLA-Permissive-2.0
     redistribution: included
     doi: 10.1145/2556288.2557116
@@ -161,6 +174,7 @@ datasets:
     population: unimpaired
     fs: 100
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: none stated
     redistribution: permission
     terms: research use, with citation of the source paper
@@ -184,6 +198,7 @@ datasets:
     population: unimpaired
     fs: 100
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: none stated for the inertial data
     redistribution: permission
     terms: research purposes, with citation of the source paper
@@ -207,6 +222,8 @@ datasets:
     population: unimpaired
     fs: 60
     channels: [ax, ay, az]
+    units: {acc: m/s^2}
+    units_note: "the source removed gravity from the acceleration"
     license: CC0 1.0
     redistribution: included
     doi: 10.7910/DVN/FU3QZ9
@@ -230,6 +247,8 @@ datasets:
     condition: chronic post-stroke hemiparesis
     fs: 60
     channels: [ax, ay, az]
+    units: {acc: m/s^2}
+    units_note: "the source removed gravity from the acceleration"
     license: CC0 1.0
     redistribution: included
     doi: 10.7910/DVN/FU3QZ9
@@ -252,6 +271,7 @@ datasets:
     population: unimpaired
     fs: 25
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: CC BY 4.0
     redistribution: included
     doi: 10.24432/C5JK60
@@ -275,6 +295,7 @@ datasets:
     population: unimpaired
     fs: 50
     channels: [roll, pitch, yaw]
+    units: {angle: deg}
     license: CC BY 4.0
     redistribution: included
     doi: 10.5281/zenodo.8210563
@@ -297,6 +318,7 @@ datasets:
     fs: 12.5
     fs_gyro: 25
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: g, gyro: deg/s}
     license: none stated
     redistribution: script
     doi: null
@@ -321,6 +343,7 @@ datasets:
     population: unimpaired
     fs: 80
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: CC BY-NC-ND 4.0
     redistribution: prohibited
     redistribution_reason: >-
@@ -345,6 +368,7 @@ datasets:
     condition: hemiparetic stroke
     fs: 80
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: CC BY-NC-ND 4.0
     redistribution: prohibited
     redistribution_reason: >-
@@ -368,6 +392,7 @@ datasets:
     population: unimpaired
     fs: 60
     channels: [ax, ay, az]
+    units: {acc: m/s^2}
     license: none stated
     redistribution: script
     doi: 10.1109/ACCESS.2024.3363437
@@ -388,6 +413,7 @@ datasets:
     population: unimpaired
     fs: 100
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: MIT
     redistribution: included
     doi: null
@@ -408,6 +434,7 @@ datasets:
     population: unimpaired
     fs: 100
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: none stated
     redistribution: permission
     terms: non-commercial research purposes, with citation of the source papers
@@ -429,6 +456,7 @@ datasets:
     population: unimpaired
     fs: 100
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: none stated
     redistribution: permission
     terms: non-commercial research purposes, with citation of the source papers
@@ -450,6 +478,7 @@ datasets:
     population: unimpaired
     fs: 100
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: none stated
     redistribution: permission
     terms: non-commercial research purposes, with citation of the source papers
@@ -471,6 +500,8 @@ datasets:
     population: unimpaired
     fs: 200
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
+    units_note: "the source band-passed the signals to 30-90 Hz, so the acceleration holds no gravity"
     license: CC BY 4.0
     redistribution: included
     doi: 10.17632/mkhn7kxjvy.3
@@ -491,6 +522,8 @@ datasets:
     population: unimpaired
     fs: 100
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: g, gyro: rad/s}
+    units_note: "the source removed gravity from the acceleration"
     license: MIT
     redistribution: included
     doi: null
@@ -511,6 +544,7 @@ datasets:
     population: unimpaired
     fs: 100
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: CC BY 4.0
     redistribution: included
     doi: null
@@ -531,6 +565,7 @@ datasets:
     population: unimpaired
     fs: 100
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: CC BY 4.0
     redistribution: included
     doi: null
@@ -551,6 +586,7 @@ datasets:
     population: unimpaired
     fs: 370.3704
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: g, gyro: deg/s}
     license: CC BY 4.0
     redistribution: included
     doi: 10.5281/zenodo.17259404
@@ -574,6 +610,7 @@ datasets:
     population: unimpaired
     fs: 50
     channels: [ax, ay, az, gx, gy, gz]
+    units: {acc: m/s^2, gyro: rad/s}
     license: CC BY 4.0
     redistribution: included
     doi: null
