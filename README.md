@@ -97,7 +97,7 @@ values shown here.
 | [uLimb-UZH-C](https://doi.org/10.7910/DVN/FU3QZ9) | 2021 | 5 | 10 | 302 | ADL | included |
 | [uLimb-UZH-α](https://doi.org/10.7910/DVN/FU3QZ9) | 2021 | 19 | 10 | 1,139 | ADL | included |
 | [“PTExercises”](https://doi.org/10.24432/C5JK60) | 2022 | 5 | 7 | 1,050 | Rehab | included |
-| [VIDIMU](https://doi.org/10.5281/zenodo.8210563) | 2023 | 16 | 7 | 640 | Rehab | included |
+| [VIDIMU](https://doi.org/10.5281/zenodo.7681316) | 2023 | 16 | 7 | 640 | Rehab | included |
 | [SmartLift](https://github.com/EfthimiosVlahos/SmartLift-Analysis-Project) | 2023 | 4 | 10 | 410 | Fitness | script |
 | [JU-IMU-ROM-ND](https://doi.org/10.3390/s24010210) | 2023 | 27 | 14 | 1,890 | Rehab | prohibited |
 | [JU-IMU-ROM-Stroke](https://doi.org/10.3390/s24010210) | 2023 | 14 | 14 | 980 | Rehab | prohibited |
@@ -285,6 +285,13 @@ for dataset, streams in reps.items():
 
 `ODRA_data.json` needs about 11 GB of memory to open. On a smaller computer, use the zips of the
 separate datasets. Units and sampling rates differ between datasets; both are in `datasets.yaml`.
+
+### The datasets that did not qualify
+
+`landscape_catalogue.csv` lists the other 118 datasets that were reviewed and are not in ODRA, those of
+Tables 2–5 of the paper: one row per dataset, with its participants, tasks, sensors, the reason it is
+not in ODRA, its reference and its DOI or web address. It comes with the data,
+and is in the repository as [docs/landscape_catalogue.csv](docs/landscape_catalogue.csv).
 
 ### Which datasets are shared
 
@@ -498,6 +505,7 @@ ODRA-Harmonization/
 ├── docs/
 │   ├── cleaning/              one .md per dataset: what was removed or changed, and why
 │   ├── dataset-cleaning-instructions.md   overview of those files
+│   ├── landscape_catalogue.csv            the 118 reviewed datasets that are not in ODRA
 │   └── licenses/              license texts that must travel with the data
 ├── results/                   generated reports and figures
 ├── site/                      the ODRA page, served from this folder

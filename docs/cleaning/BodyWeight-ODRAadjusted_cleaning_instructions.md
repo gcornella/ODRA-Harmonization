@@ -8,12 +8,14 @@ Files: `BodyWeight-ODRAadjusted_data.json` (sensor signals) and `BodyWeight-ODRA
 
 ## Citation
 
+- Ebert, A., Marouane, C., Ungnadner, C., & Klein, A. (2018). "An Open, Labeled Dataset for Analysis and Assessment of Human Motion." Wireless Mobile Communication and Healthcare (MobiHealth 2017), 99-106. doi: 10.1007/978-3-319-98551-0_12
 - Ebert, A., Beck, M. T., Mattausch, A., Belzner, L., & Linnhoff-Popien, C. (2017). "Qualitative assessment of recurrent human motion." 25th European Signal Processing Conference (EUSIPCO). doi: 10.23919/EUSIPCO.2017.8081218
 
 Where it comes from:
 
 - Original data: <https://github.com/andrebert/body-weight-exercises>
-- Released: Repository release 1.0; associated paper published 2017.
+- DOI: 10.1007/978-3-319-98551-0_12 (paper)
+- Released: On GitHub in 2017, last changed 13 November 2017; dataset paper published 2018.
 
 ## License
 

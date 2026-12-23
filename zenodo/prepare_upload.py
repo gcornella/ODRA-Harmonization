@@ -10,7 +10,8 @@ HGAG-DATA at 740 MB. A zip holds the data, the repetitions and the cleaning inst
 which include the license and the citation. One more zip, ODRA-all-21-datasets.zip, holds the same
 data together: ODRA_data.json has the signals and ODRA_reps.json the repetitions, with the name of
 the dataset as the first key. Alongside the zips go the registry, a page with every
-license and citation, and a manifest listing every file with its size and SHA-256.
+license and citation, the catalogue of the reviewed datasets that are not in ODRA, and a manifest
+listing every file with its size and SHA-256.
 
 A zip that already holds the current files is kept, so running this again is fast.
 
@@ -37,6 +38,7 @@ REPO = "https://github.com/gcornella/ODRA-Harmonization"
 DEFAULT_OUT = os.path.join(ROOT, "zenodo", "upload")
 COMBINED = "ODRA-all-21-datasets.zip"
 OVERVIEW = os.path.join("zenodo", "ODRA_overview.png")   # the picture shown on the record
+CATALOGUE = os.path.join("docs", "landscape_catalogue.csv")   # Tables 2-5 of the paper
 DOI = os.path.join(ROOT, "zenodo", "doi.txt")   # the DOI of the record; not in git
 CDLA = os.path.join(ROOT, "docs", "licenses", "CDLA-Permissive-2.0.md")
 
@@ -197,7 +199,7 @@ def main():
             "source_url": meta.get("source_url"),
             "rebuild_with": "processing/build/"})
 
-    for extra in ("datasets.yaml", "LICENSE", OVERVIEW):
+    for extra in ("datasets.yaml", "LICENSE", OVERVIEW, CATALOGUE):
         with open(os.path.join(ROOT, extra), "rb") as a, \
                 open(os.path.join(args.out, os.path.basename(extra)), "wb") as b:
             b.write(a.read())
@@ -221,7 +223,7 @@ def main():
     print("\n%d zips, %.0f MB total, written to %s" % (len(entries), total / 1e6, args.out))
     print("Withheld, rebuild scripts provided instead: %s" % ", ".join(withheld))
     expected = {f["file"] for f in entries} | {COMBINED, "datasets.yaml", "README.md", "LICENSE",
-                                               os.path.basename(OVERVIEW),
+                                               os.path.basename(OVERVIEW), os.path.basename(CATALOGUE),
                                                "LICENSES-AND-CITATIONS.md", "MANIFEST.json"}
     stale = sorted(set(os.listdir(args.out)) - expected)
     if stale:

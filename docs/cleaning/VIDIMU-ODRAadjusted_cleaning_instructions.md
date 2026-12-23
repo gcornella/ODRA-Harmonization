@@ -12,13 +12,13 @@ Files: `VIDIMU-ODRAadjusted_data.json` (sensor signals) and `VIDIMU-ODRAadjusted
 
 Requests and notes from the authors:
 
-- The data deposit should also be cited: Martínez-Zarzuela, M., et al. (2023). VIDIMU [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.8210563
+- The data deposit should also be cited: Martínez-Zarzuela, M., et al. (2023). VIDIMU (version 2.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.7681316
 
 Where it comes from:
 
 - Original data: <https://zenodo.org/records/15075076>
 - Paper: <https://www.nature.com/articles/s41597-023-02554-9>
-- DOI: 10.1038/s41597-023-02554-9 (paper), 10.5281/zenodo.8210563 (data)
+- DOI: 10.1038/s41597-023-02554-9 (paper), 10.5281/zenodo.7681316 (data)
 - Released: Zenodo version v2.0.0, 22 September 2023.
 
 ## License
