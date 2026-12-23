@@ -289,7 +289,7 @@ separate datasets. Units and sampling rates differ between datasets; both are in
 ### The datasets that did not qualify
 
 `landscape_catalogue.csv` lists the other 118 datasets that were reviewed and are not in ODRA, those of
-Tables 2–5 of the paper: one row per dataset, with its participants, tasks, sensors, the reason it is
+Tables 2–6 of the paper: one row per dataset, with its participants, tasks, sensors, the reason it is
 not in ODRA, its reference and its DOI or web address. It comes with the data,
 and is in the repository as [docs/landscape_catalogue.csv](docs/landscape_catalogue.csv).
 

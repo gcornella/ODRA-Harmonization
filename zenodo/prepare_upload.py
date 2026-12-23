@@ -38,7 +38,7 @@ REPO = "https://github.com/gcornella/ODRA-Harmonization"
 DEFAULT_OUT = os.path.join(ROOT, "zenodo", "upload")
 COMBINED = "ODRA-all-21-datasets.zip"
 OVERVIEW = os.path.join("zenodo", "ODRA_overview.png")   # the picture shown on the record
-CATALOGUE = os.path.join("docs", "landscape_catalogue.csv")   # Tables 2-5 of the paper
+CATALOGUE = os.path.join("docs", "landscape_catalogue.csv")   # Tables 2-6 of the paper
 DOI = os.path.join(ROOT, "zenodo", "doi.txt")   # the DOI of the record; not in git
 CDLA = os.path.join(ROOT, "docs", "licenses", "CDLA-Permissive-2.0.md")
 
