@@ -78,7 +78,7 @@ The study uses codes. ODRA adds the name of the movement and keeps the code in f
 
 ### Sensor and signal
 
-A Samsung Galaxy Watch4 on the dominant wrist, sampling at approximately 50 Hz through a custom Wear OS application built in Android Studio for Android 13. Twenty healthy young adults, 25.5 ± 2.2 years, 6 female, 1 left-handed, with no neurological deficits, simulated structured upper-limb rehabilitation tasks. The study met UC Irvine's Self-Determined Exemption criteria and all participants gave informed consent.
+A Samsung Galaxy Watch4 on the right wrist, sampling at approximately 50 Hz through a custom Wear OS application built in Android Studio for Android 13. Twenty healthy young adults, 25.5 ± 2.2 years, 6 female, 1 left-handed, with no neurological deficits, simulated structured upper-limb rehabilitation tasks. The study met UC Irvine's Self-Determined Exemption criteria and all participants gave informed consent.
 
 ### What the original download contains
 

@@ -1,7 +1,7 @@
 """The twelve tasks of RehabSimUCI, drawn after Figure 2 of the paper. All are done seated.
 
 They are written for the left arm, like the other movements, and the page mirrors them, because
-the watch was on the dominant wrist and 19 of the 20 participants are right-handed. The turn of
+every participant wore the watch on the right wrist. The turn of
 the hand and the size of each movement follow the direction of gravity in the recordings.
 q goes from 0 (start) to 1 (end of the way out).
 """
